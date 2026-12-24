@@ -1,0 +1,22 @@
+# Dependencies & virtualenvs
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Build artifacts
+target/
+dist/
+build/
+
+# Runtime uploads & local env secrets
+uploads/
+.env
+*.log
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

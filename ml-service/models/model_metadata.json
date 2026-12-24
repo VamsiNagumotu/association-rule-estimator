@@ -1,0 +1,652 @@
+{
+  "model_version": "v20261224_040608",
+  "trained_at": "2026-12-24T04:06:08.334365+00:00",
+  "total_samples": 108,
+  "train_samples": 84,
+  "test_samples": 24,
+  "dataset_count": 18,
+  "split_strategy": "dataset_group_split_80_20 (unseen test datasets)",
+  "feature_columns": [
+    "total_transactions",
+    "unique_items",
+    "avg_transaction_length",
+    "max_transaction_length",
+    "density",
+    "min_support",
+    "min_confidence"
+  ],
+  "target_columns": [
+    "runtime_ms",
+    "memory_peak_mb",
+    "candidate_itemsets",
+    "frequent_itemsets"
+  ],
+  "target_transform": "log1p / expm1 (non-negative skewed cost targets; metrics evaluated in original units)",
+  "feature_ranges": {
+    "total_transactions": {
+      "min": 100.0,
+      "max": 2500.0,
+      "mean": 890.0
+    },
+    "unique_items": {
+      "min": 12.0,
+      "max": 55.0,
+      "mean": 29.444444
+    },
+    "avg_transaction_length": {
+      "min": 2.66,
+      "max": 5.7472,
+      "mean": 4.557789
+    },
+    "max_transaction_length": {
+      "min": 6.0,
+      "max": 9.0,
+      "mean": 8.055556
+    },
+    "density": {
+      "min": 0.0833,
+      "max": 0.348056,
+      "mean": 0.184717
+    },
+    "min_support": {
+      "min": 0.04,
+      "max": 0.38,
+      "mean": 0.154444
+    },
+    "min_confidence": {
+      "min": 0.4,
+      "max": 0.8,
+      "mean": 0.6
+    }
+  },
+  "evaluations": [
+    {
+      "model_name": "Linear Regression",
+      "target_name": "runtime_ms",
+      "mae": 4.765952,
+      "rmse": 7.890436,
+      "r2_score": 0.793,
+      "train_samples": 84,
+      "test_samples": 24,
+      "dataset_count": 18,
+      "feature_importance": [
+        {
+          "feature": "min_support",
+          "importance": 0.4524,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "density",
+          "importance": 0.3181,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "avg_transaction_length",
+          "importance": 0.0725,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "unique_items",
+          "importance": 0.063,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "min_confidence",
+          "importance": 0.0549,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "total_transactions",
+          "importance": 0.0302,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "max_transaction_length",
+          "importance": 0.0088,
+          "method": "normalized_abs_coefficient"
+        }
+      ],
+      "model_version": "v20261224_040608",
+      "trained_at": "2026-12-24T04:06:08.334365+00:00"
+    },
+    {
+      "model_name": "Decision Tree Regressor",
+      "target_name": "runtime_ms",
+      "mae": 10.633112,
+      "rmse": 21.418224,
+      "r2_score": -0.5256,
+      "train_samples": 84,
+      "test_samples": 24,
+      "dataset_count": 18,
+      "feature_importance": [
+        {
+          "feature": "min_support",
+          "importance": 0.6663,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "density",
+          "importance": 0.2333,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "avg_transaction_length",
+          "importance": 0.0302,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "max_transaction_length",
+          "importance": 0.0293,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "min_confidence",
+          "importance": 0.0166,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "unique_items",
+          "importance": 0.0146,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "total_transactions",
+          "importance": 0.0096,
+          "method": "gini_impurity_importance"
+        }
+      ],
+      "model_version": "v20261224_040608",
+      "trained_at": "2026-12-24T04:06:08.334365+00:00"
+    },
+    {
+      "model_name": "Random Forest Regressor",
+      "target_name": "runtime_ms",
+      "mae": 6.454596,
+      "rmse": 9.466964,
+      "r2_score": 0.702,
+      "train_samples": 84,
+      "test_samples": 24,
+      "dataset_count": 18,
+      "feature_importance": [
+        {
+          "feature": "min_support",
+          "importance": 0.663,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "density",
+          "importance": 0.1364,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "unique_items",
+          "importance": 0.0743,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "avg_transaction_length",
+          "importance": 0.0458,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "max_transaction_length",
+          "importance": 0.0449,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "min_confidence",
+          "importance": 0.0189,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "total_transactions",
+          "importance": 0.0167,
+          "method": "gini_impurity_importance"
+        }
+      ],
+      "model_version": "v20261224_040608",
+      "trained_at": "2026-12-24T04:06:08.334365+00:00"
+    },
+    {
+      "model_name": "Linear Regression",
+      "target_name": "memory_peak_mb",
+      "mae": 0.071104,
+      "rmse": 0.077961,
+      "r2_score": 0.3968,
+      "train_samples": 84,
+      "test_samples": 24,
+      "dataset_count": 18,
+      "feature_importance": [
+        {
+          "feature": "min_support",
+          "importance": 0.2679,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "total_transactions",
+          "importance": 0.2566,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "density",
+          "importance": 0.1785,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "unique_items",
+          "importance": 0.1442,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "avg_transaction_length",
+          "importance": 0.0914,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "min_confidence",
+          "importance": 0.0508,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "max_transaction_length",
+          "importance": 0.0106,
+          "method": "normalized_abs_coefficient"
+        }
+      ],
+      "model_version": "v20261224_040608",
+      "trained_at": "2026-12-24T04:06:08.334365+00:00"
+    },
+    {
+      "model_name": "Decision Tree Regressor",
+      "target_name": "memory_peak_mb",
+      "mae": 0.076318,
+      "rmse": 0.106674,
+      "r2_score": -0.1294,
+      "train_samples": 84,
+      "test_samples": 24,
+      "dataset_count": 18,
+      "feature_importance": [
+        {
+          "feature": "total_transactions",
+          "importance": 0.5098,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "min_support",
+          "importance": 0.3718,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "avg_transaction_length",
+          "importance": 0.0643,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "min_confidence",
+          "importance": 0.0224,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "density",
+          "importance": 0.0202,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "max_transaction_length",
+          "importance": 0.0067,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "unique_items",
+          "importance": 0.0047,
+          "method": "gini_impurity_importance"
+        }
+      ],
+      "model_version": "v20261224_040608",
+      "trained_at": "2026-12-24T04:06:08.334365+00:00"
+    },
+    {
+      "model_name": "Random Forest Regressor",
+      "target_name": "memory_peak_mb",
+      "mae": 0.055153,
+      "rmse": 0.072841,
+      "r2_score": 0.4734,
+      "train_samples": 84,
+      "test_samples": 24,
+      "dataset_count": 18,
+      "feature_importance": [
+        {
+          "feature": "total_transactions",
+          "importance": 0.4395,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "min_support",
+          "importance": 0.3655,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "avg_transaction_length",
+          "importance": 0.1279,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "unique_items",
+          "importance": 0.03,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "density",
+          "importance": 0.0175,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "min_confidence",
+          "importance": 0.0116,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "max_transaction_length",
+          "importance": 0.008,
+          "method": "gini_impurity_importance"
+        }
+      ],
+      "model_version": "v20261224_040608",
+      "trained_at": "2026-12-24T04:06:08.334365+00:00"
+    },
+    {
+      "model_name": "Linear Regression",
+      "target_name": "candidate_itemsets",
+      "mae": 23.789885,
+      "rmse": 33.704685,
+      "r2_score": 0.8846,
+      "train_samples": 84,
+      "test_samples": 24,
+      "dataset_count": 18,
+      "feature_importance": [
+        {
+          "feature": "min_support",
+          "importance": 0.4328,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "avg_transaction_length",
+          "importance": 0.1689,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "unique_items",
+          "importance": 0.1558,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "density",
+          "importance": 0.1383,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "max_transaction_length",
+          "importance": 0.0451,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "total_transactions",
+          "importance": 0.0413,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "min_confidence",
+          "importance": 0.0179,
+          "method": "normalized_abs_coefficient"
+        }
+      ],
+      "model_version": "v20261224_040608",
+      "trained_at": "2026-12-24T04:06:08.334365+00:00"
+    },
+    {
+      "model_name": "Decision Tree Regressor",
+      "target_name": "candidate_itemsets",
+      "mae": 45.551309,
+      "rmse": 69.651184,
+      "r2_score": 0.5071,
+      "train_samples": 84,
+      "test_samples": 24,
+      "dataset_count": 18,
+      "feature_importance": [
+        {
+          "feature": "min_support",
+          "importance": 0.8434,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "avg_transaction_length",
+          "importance": 0.112,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "density",
+          "importance": 0.0247,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "max_transaction_length",
+          "importance": 0.0074,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "min_confidence",
+          "importance": 0.0057,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "total_transactions",
+          "importance": 0.0044,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "unique_items",
+          "importance": 0.0024,
+          "method": "gini_impurity_importance"
+        }
+      ],
+      "model_version": "v20261224_040608",
+      "trained_at": "2026-12-24T04:06:08.334365+00:00"
+    },
+    {
+      "model_name": "Random Forest Regressor",
+      "target_name": "candidate_itemsets",
+      "mae": 36.417395,
+      "rmse": 52.304476,
+      "r2_score": 0.722,
+      "train_samples": 84,
+      "test_samples": 24,
+      "dataset_count": 18,
+      "feature_importance": [
+        {
+          "feature": "min_support",
+          "importance": 0.8414,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "avg_transaction_length",
+          "importance": 0.1009,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "unique_items",
+          "importance": 0.0164,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "density",
+          "importance": 0.014,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "total_transactions",
+          "importance": 0.0139,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "min_confidence",
+          "importance": 0.0107,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "max_transaction_length",
+          "importance": 0.0027,
+          "method": "gini_impurity_importance"
+        }
+      ],
+      "model_version": "v20261224_040608",
+      "trained_at": "2026-12-24T04:06:08.334365+00:00"
+    },
+    {
+      "model_name": "Linear Regression",
+      "target_name": "frequent_itemsets",
+      "mae": 16.920663,
+      "rmse": 29.771496,
+      "r2_score": 0.5591,
+      "train_samples": 84,
+      "test_samples": 24,
+      "dataset_count": 18,
+      "feature_importance": [
+        {
+          "feature": "min_support",
+          "importance": 0.5225,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "density",
+          "importance": 0.2922,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "avg_transaction_length",
+          "importance": 0.0897,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "total_transactions",
+          "importance": 0.0325,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "unique_items",
+          "importance": 0.0276,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "max_transaction_length",
+          "importance": 0.025,
+          "method": "normalized_abs_coefficient"
+        },
+        {
+          "feature": "min_confidence",
+          "importance": 0.0104,
+          "method": "normalized_abs_coefficient"
+        }
+      ],
+      "model_version": "v20261224_040608",
+      "trained_at": "2026-12-24T04:06:08.334365+00:00"
+    },
+    {
+      "model_name": "Decision Tree Regressor",
+      "target_name": "frequent_itemsets",
+      "mae": 29.280288,
+      "rmse": 46.768089,
+      "r2_score": -0.0881,
+      "train_samples": 84,
+      "test_samples": 24,
+      "dataset_count": 18,
+      "feature_importance": [
+        {
+          "feature": "min_support",
+          "importance": 0.7643,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "unique_items",
+          "importance": 0.1296,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "density",
+          "importance": 0.0663,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "max_transaction_length",
+          "importance": 0.0195,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "avg_transaction_length",
+          "importance": 0.0093,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "min_confidence",
+          "importance": 0.0066,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "total_transactions",
+          "importance": 0.0045,
+          "method": "gini_impurity_importance"
+        }
+      ],
+      "model_version": "v20261224_040608",
+      "trained_at": "2026-12-24T04:06:08.334365+00:00"
+    },
+    {
+      "model_name": "Random Forest Regressor",
+      "target_name": "frequent_itemsets",
+      "mae": 15.248838,
+      "rmse": 23.082201,
+      "r2_score": 0.7349,
+      "train_samples": 84,
+      "test_samples": 24,
+      "dataset_count": 18,
+      "feature_importance": [
+        {
+          "feature": "min_support",
+          "importance": 0.7698,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "density",
+          "importance": 0.0913,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "unique_items",
+          "importance": 0.0651,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "avg_transaction_length",
+          "importance": 0.0286,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "total_transactions",
+          "importance": 0.0227,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "max_transaction_length",
+          "importance": 0.0143,
+          "method": "gini_impurity_importance"
+        },
+        {
+          "feature": "min_confidence",
+          "importance": 0.0081,
+          "method": "gini_impurity_importance"
+        }
+      ],
+      "model_version": "v20261224_040608",
+      "trained_at": "2026-12-24T04:06:08.334365+00:00"
+    }
+  ]
+}

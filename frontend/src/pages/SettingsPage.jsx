@@ -63,7 +63,7 @@ export default function SettingsPage() {
 
           <div className="stack-16" style={{ gap: 10 }}>
             <div className="row-between" style={{ padding: '12px 14px', borderRadius: 10, border: '1px solid var(--border)', background: 'var(--bg-subtle)' }}>
-              <div className="row"><Server size={16} /> <span className="font-semibold">Spring Boot API (:8080)</span></div>
+              <div className="row"><Server size={16} /> <span className="font-semibold">Spring Boot API (:8081)</span></div>
               {health?.status === 'UP'
                 ? <span className="badge badge-success"><CheckCircle2 size={12} /> Connected</span>
                 : <span className="badge badge-danger"><XCircle size={12} /> Offline</span>}

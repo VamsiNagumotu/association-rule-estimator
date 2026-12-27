@@ -13,7 +13,7 @@ Unlike traditional association-rule mining tools that run Apriori first and meas
 ```
 association-rule-estimator/
 ├── frontend/                  # React + Vite + Recharts + Vanilla CSS UI (port 5173)
-├── backend/                   # Java 21 + Spring Boot 3.4 + JPA + JWT + OpenPDF (port 8080)
+├── backend/                   # Java 21 + Spring Boot 3.4 + JPA + JWT + OpenPDF (port 8081)
 ├── ml-service/                # Python FastAPI + Scikit-learn + mlxtend + psutil (port 8000)
 │   ├── dataset_processor.py   # Multi-format CSV validation & preprocessing
 │   ├── feature_extractor.py   # Statistical feature & exact density calculation
@@ -65,7 +65,7 @@ Install these four free tools once:
 ### Option A — Easy Double-Click
 Just double-click **`start-all.bat`**. Three command windows will open automatically for:
 - Python ML Service (`http://localhost:8000`)
-- Spring Boot Backend (`http://localhost:8080`)
+- Spring Boot Backend (`http://localhost:8081`)
 - React Frontend (`http://localhost:5173`)
 
 Then open your browser to **`http://localhost:5173`**!

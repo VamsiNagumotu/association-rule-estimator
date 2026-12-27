@@ -31,5 +31,5 @@ npm run dev &
 FE_PID=$!
 
 trap "kill $ML_PID $BE_PID $FE_PID 2>/dev/null || true" EXIT
-echo "Frontend: http://localhost:5173 | Backend: http://localhost:8080 | ML Service: http://localhost:8000"
+echo "Frontend: http://localhost:5173 | Backend: http://localhost:8081 | ML Service: http://localhost:8000"
 wait

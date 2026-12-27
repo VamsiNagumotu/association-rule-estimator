@@ -13,7 +13,7 @@ start "AprioriSense - Python ML Service" cmd /k "cd /d %~dp0ml-service && if not
 
 timeout /t 3 /nobreak >nul
 
-echo [2/3] Starting Spring Boot Backend on port 8080...
+echo [2/3] Starting Spring Boot Backend on port 8081...
 start "AprioriSense - Spring Boot Backend" cmd /k "cd /d %~dp0backend && mvn spring-boot:run"
 
 timeout /t 6 /nobreak >nul

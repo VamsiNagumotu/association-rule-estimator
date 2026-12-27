@@ -5,6 +5,7 @@ import com.apriori.estimator.repository.ModelEvaluationRepository;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Propagation;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.time.LocalDateTime;
@@ -27,7 +28,7 @@ public class ModelEvaluationService {
         this.objectMapper = objectMapper;
     }
 
-    @Transactional
+    @Transactional(propagation = Propagation.NOT_SUPPORTED)
     public Map<String, Object> getPerformanceSummary() {
         JsonNode meta = mlClientService.getModelPerformance();
         syncEvaluationsIfMissing(meta);

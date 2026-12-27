@@ -187,7 +187,7 @@ export default function CostEstimationPage() {
               <input
                 id="est-sup"
                 type="number"
-                step="0.01"
+                step="any"
                 min="0.001"
                 max="1"
                 className="input mono"
@@ -196,10 +196,10 @@ export default function CostEstimationPage() {
               />
               <input
                 type="range"
-                min="0.02"
+                min="0.005"
                 max="0.5"
-                step="0.01"
-                value={Math.min(0.5, Math.max(0.02, minSupport))}
+                step="0.005"
+                value={Math.min(0.5, Math.max(0.005, minSupport))}
                 onChange={(e) => setMinSupport(Number(e.target.value))}
               />
               <span className="form-hint">Lower support → more frequent itemsets & higher cost</span>
@@ -213,7 +213,7 @@ export default function CostEstimationPage() {
               <input
                 id="est-conf"
                 type="number"
-                step="0.05"
+                step="any"
                 min="0.01"
                 max="1"
                 className="input mono"

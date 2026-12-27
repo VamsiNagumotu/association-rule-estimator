@@ -1,0 +1,3001 @@
+TransactionID,Items
+G00001,"butter,citrus fruit,curd,ice cream,newspapers,other vegetables,pastry,rolls/buns,sausage,soda,tidbits,turkey,whipped/sour cream,whole milk"
+G00002,specialty chocolate
+G00003,"beef,canned beer,domestic eggs,flour,fruit/vegetable juice,newspapers,onions,other vegetables,pastry,pet care,whipped/sour cream"
+G00004,"baking powder,ham,other vegetables,pip fruit,rolls/buns,root vegetables,yogurt"
+G00005,"bottled water,dental care,fruit/vegetable juice,newspapers,other vegetables,salty snack,soda,whole milk"
+G00006,"chewing gum,misc. beverages,shopping bags,soda,sparkling wine,specialty chocolate"
+G00007,"dessert,rolls/buns,seasonal products,sliced cheese,soda,whole milk,yogurt"
+G00008,"cat food,citrus fruit,flour,hard cheese,other vegetables,rolls/buns,specialty cheese,whole milk,yogurt"
+G00009,"UHT-milk,cling film/bags,hygiene articles,napkins"
+G00010,whipped/sour cream
+G00011,frozen fish
+G00012,"coffee,whole milk"
+G00013,"bottled water,cat food,napkins,whole milk"
+G00014,canned beer
+G00015,"brown bread,cream cheese,rolls/buns"
+G00016,soda
+G00017,soda
+G00018,"margarine,other vegetables,root vegetables,whole milk"
+G00019,"curd,dessert,grapes,napkins,other vegetables,yogurt"
+G00020,"chicken,root vegetables"
+G00021,"cream cheese,rolls/buns"
+G00022,"bottled beer,bottled water,margarine,other vegetables,soft cheese"
+G00023,"other vegetables,pork,rolls/buns"
+G00024,"chocolate,long life bakery product,pork,soda,sugar,whole milk"
+G00025,"bottled beer,prosecco"
+G00026,soda
+G00027,"frankfurter,rolls/buns,yogurt"
+G00028,"bathroom cleaner,soda"
+G00029,"baking powder,brown bread,butter,cereals,chocolate,domestic eggs,fruit/vegetable juice,long life bakery product,pip fruit,root vegetables,sausage,whole milk"
+G00030,root vegetables
+G00031,"domestic eggs,frozen vegetables,hard cheese,semi-finished bread,tropical fruit"
+G00032,whole milk
+G00033,"instant coffee,pet care,soda,specialty chocolate"
+G00034,"napkins,soda"
+G00035,rolls/buns
+G00036,"dessert,frozen dessert"
+G00037,"curd,margarine,whole milk,yogurt"
+G00038,canned beer
+G00039,"cake bar,other vegetables,rolls/buns,sausage,shopping bags,soups,whole milk"
+G00040,"pastry,soda"
+G00041,whole milk
+G00042,"other vegetables,sausage,soda,whole milk,yogurt"
+G00043,"canned beer,dishes,yogurt"
+G00044,"hygiene articles,whole milk"
+G00045,canned beer
+G00046,chicken
+G00047,newspapers
+G00048,cooking chocolate
+G00049,"fruit/vegetable juice,long life bakery product,margarine,newspapers,rolls/buns,semi-finished bread,tropical fruit,whole milk"
+G00050,"frozen meals,other vegetables,soda"
+G00051,root vegetables
+G00052,"hamburger meat,hard cheese,shopping bags,tropical fruit,white wine"
+G00053,"potted plants,sausage"
+G00054,pork
+G00055,"bottled water,brown bread,specialty bar"
+G00056,"butter,frozen meals,hygiene articles,meat,other vegetables,rolls/buns,root vegetables,tropical fruit,whipped/sour cream,whole milk"
+G00057,"chewing gum,frankfurter,frozen fish,newspapers,sausage,tropical fruit,white wine,whole milk"
+G00058,"beef,butter,citrus fruit,cookware,dishes,frozen meals,fruit/vegetable juice,oil,pasta,root vegetables,waffles,whipped/sour cream,yogurt"
+G00059,bottled beer
+G00060,"specialty chocolate,waffles"
+G00061,"rolls/buns,snack products"
+G00062,whole milk
+G00063,"citrus fruit,pastry"
+G00064,"bottled water,whole milk"
+G00065,"bottled water,fruit/vegetable juice"
+G00066,"tropical fruit,whole milk"
+G00067,"brown bread,pastry,pork,root vegetables"
+G00068,"butter,chicken,chocolate,frozen vegetables,misc. beverages,soda,specialty chocolate"
+G00069,"bottled water,margarine,root vegetables,soda"
+G00070,"canned beer,canned fruit,ice cream,shopping bags"
+G00071,"berries,pip fruit"
+G00072,"curd,frozen dessert,jam,margarine,other vegetables,rolls/buns,tropical fruit,whole milk"
+G00073,"citrus fruit,margarine"
+G00074,"canned fish,jam,waffles,whole milk"
+G00075,rolls/buns
+G00076,"margarine,rolls/buns,sausage"
+G00077,"fruit/vegetable juice,seasonal products"
+G00078,"dog food,pastry,rolls/buns,sausage,soda,yogurt"
+G00079,"bottled water,herbs,pastry,rolls/buns,sliced cheese,waffles,whole milk"
+G00080,"ham,tropical fruit"
+G00081,"bottled water,cream cheese,dental care,newspapers,pip fruit,root vegetables,tropical fruit,whipped/sour cream,yogurt"
+G00082,"margarine,other vegetables,whole milk"
+G00083,"brown bread,newspapers,whole milk"
+G00084,baking powder
+G00085,cling film/bags
+G00086,"baking powder,butter milk,citrus fruit,whole milk,yogurt"
+G00087,"bottled beer,liquor,red/blush wine"
+G00088,"beef,butter,cream cheese,curd,margarine,rolls/buns,root vegetables,sausage,whole milk,yogurt"
+G00089,coffee
+G00090,"bottled water,dental care,rolls/buns,shopping bags"
+G00091,whipped/sour cream
+G00092,"UHT-milk,berries,beverages,domestic eggs,mustard,rolls/buns,yogurt"
+G00093,"canned beer,ice cream,rolls/buns"
+G00094,"curd,domestic eggs,napkins,soft cheese,tropical fruit,whipped/sour cream,whole milk,yogurt"
+G00095,"beverages,popcorn"
+G00096,"bottled water,margarine,whole milk"
+G00097,"bottled water,mustard,newspapers,soda,white bread,whole milk"
+G00098,ice cream
+G00099,"berries,cake bar,whipped/sour cream"
+G00100,"coffee,newspapers,rolls/buns,root vegetables,spread cheese,whole milk"
+G00101,soda
+G00102,tropical fruit
+G00103,canned beer
+G00104,"bottled beer,candy,pet care,snack products,soda"
+G00105,"bottled water,brown bread,citrus fruit,hygiene articles,whipped/sour cream"
+G00106,bottled water
+G00107,"citrus fruit,domestic eggs"
+G00108,"bottled beer,hygiene articles,liquor (appetizer),whole milk"
+G00109,"beef,cream cheese,curd,photo/film,soda"
+G00110,"chicken,meat,oil,root vegetables,whole milk"
+G00111,"bottled water,butter,detergent,other vegetables"
+G00112,"brown bread,canned beer,napkins,shopping bags,soda"
+G00113,"bottled water,frozen meals,newspapers,pip fruit,ready soups,rolls/buns,soda,tropical fruit,yogurt"
+G00114,bottled water
+G00115,waffles
+G00116,"sausage,semi-finished bread,tropical fruit"
+G00117,frozen chicken
+G00118,"hard cheese,pasta,soda,waffles"
+G00119,"bottled water,canned beer,shopping bags,specialty bar,white wine"
+G00120,"frozen dessert,other vegetables,packaged fruit/vegetables,rolls/buns,soda"
+G00121,"bottled water,male cosmetics,yogurt"
+G00122,UHT-milk
+G00123,chocolate
+G00124,"canned fish,chocolate,flour,long life bakery product,margarine,other vegetables,pastry,whole milk"
+G00125,"fruit/vegetable juice,rolls/buns,sausage"
+G00126,"canned beer,frozen meals,grapes,liqueur,mustard,pip fruit,rolls/buns"
+G00127,"berries,pip fruit,yogurt"
+G00128,"candy,canned beer,chewing gum,pork,salty snack,soda,whole milk"
+G00129,"bottled water,flower (seeds)"
+G00130,"chicken,chocolate,chocolate marshmallow,ham,napkins,pork,rolls/buns,root vegetables,soda,specialty chocolate,sugar,waffles,whipped/sour cream,whole milk"
+G00131,canned beer
+G00132,"specialty chocolate,specialty fat,waffles,whipped/sour cream"
+G00133,"frozen vegetables,hamburger meat,hard cheese,other vegetables"
+G00134,"instant coffee,meat spreads,other vegetables,soda,whipped/sour cream,whole milk,yogurt"
+G00135,"cereals,domestic eggs,flour,long life bakery product,mustard,rolls/buns,turkey,whole milk"
+G00136,"canned beer,domestic eggs,shopping bags"
+G00137,"chewing gum,chocolate marshmallow,coffee"
+G00138,"newspapers,other vegetables,pickled vegetables,processed cheese,root vegetables,yogurt"
+G00139,"herbs,other vegetables,roll products,rolls/buns,root vegetables,shopping bags,soda,whole milk"
+G00140,"ice cream,rolls/buns"
+G00141,"UHT-milk,berries,cake bar,cat food,semi-finished bread,shopping bags"
+G00142,"citrus fruit,dessert,newspapers"
+G00143,"UHT-milk,beverages,fruit/vegetable juice,hygiene articles,tropical fruit,yogurt"
+G00144,"fruit/vegetable juice,soda"
+G00145,"beverages,bottled beer,brown bread,coffee,dessert,domestic eggs,frozen vegetables,margarine,mustard,packaged fruit/vegetables,pastry,sausage,soda,whole milk"
+G00146,pip fruit
+G00147,"canned beer,misc. beverages"
+G00148,"cream cheese,margarine,tea"
+G00149,"curd,meat,other vegetables,pasta,shopping bags,sliced cheese"
+G00150,"canned fish,curd,fruit/vegetable juice,ice cream,meat,oil,seasonal products,soda,yogurt"
+G00151,"bottled beer,bottled water"
+G00152,"domestic eggs,other vegetables,soda"
+G00153,pork
+G00154,"brown bread,potted plants,root vegetables"
+G00155,"canned fish,condensed milk,dishes,sausage,soda,whole milk"
+G00156,"bottled beer,frozen meals,tropical fruit,whole milk"
+G00157,"citrus fruit,pip fruit,tropical fruit"
+G00158,"beverages,chicken,dessert,dish cleaner,hamburger meat,herbs,oil,soda"
+G00159,margarine
+G00160,"other vegetables,spices,whole milk,yogurt"
+G00161,"napkins,red/blush wine,white wine"
+G00162,"soda,spread cheese"
+G00163,rolls/buns
+G00164,"bottled water,brown bread,pork,root vegetables,soda"
+G00165,"candy,ice cream,long life bakery product,soda,yogurt"
+G00166,"bottled beer,bottled water,citrus fruit,frankfurter,oil,pork,rolls/buns,soups,sugar,whipped/sour cream,whole milk"
+G00167,"dessert,hamburger meat,pickled vegetables,sliced cheese,toilet cleaner"
+G00168,"other vegetables,root vegetables"
+G00169,"butter milk,margarine,other vegetables,whole milk"
+G00170,"other vegetables,root vegetables"
+G00171,"bottled water,pastry"
+G00172,"ice cream,newspapers,nuts/prunes,other vegetables,soda,whole milk"
+G00173,"butter milk,domestic eggs,whole milk"
+G00174,root vegetables
+G00175,"margarine,whole milk"
+G00176,"bottled water,butter,instant coffee,newspapers,pastry,rolls/buns,sausage,soda,tropical fruit,yogurt"
+G00177,"candy,whipped/sour cream"
+G00178,"candy,mayonnaise,misc. beverages,sausage"
+G00179,whole milk
+G00180,"onions,spread cheese"
+G00181,"hygiene articles,napkins,oil,sausage"
+G00182,"frankfurter,other vegetables"
+G00183,"bottled water,onions,root vegetables,whole milk"
+G00184,curd
+G00185,"bottled beer,bottled water,cat food,frozen meals,sausage,soda,tropical fruit,waffles,yogurt"
+G00186,"bottled water,chocolate,citrus fruit,newspapers,other vegetables,rolls/buns,sausage,soda,tropical fruit,whole milk,yogurt"
+G00187,pastry
+G00188,canned beer
+G00189,"beef,bottled beer,chocolate,root vegetables,shopping bags"
+G00190,"baking powder,chewing gum,chocolate marshmallow,domestic eggs,ham,oil,pastry,whole milk"
+G00191,"candy,canned beer,chicken,citrus fruit,coffee,fruit/vegetable juice,processed cheese,shopping bags,soda,white wine,whole milk"
+G00192,"UHT-milk,brown bread,cake bar,canned vegetables,chocolate,dessert,domestic eggs,meat spreads,rolls/buns,specialty chocolate,tropical fruit,yogurt"
+G00193,"dish cleaner,red/blush wine,sauces"
+G00194,"dishes,domestic eggs,herbs,other vegetables,pork,specialty bar,yogurt"
+G00195,"bottled beer,rolls/buns"
+G00196,"frozen dessert,tropical fruit"
+G00197,"chicken,other vegetables"
+G00198,"canned fish,cat food,frozen meals,pasta,pet care,sauces,soda,whole milk,yogurt"
+G00199,whole milk
+G00200,canned beer
+G00201,"frozen potato products,pastry,root vegetables,sausage,tropical fruit,whole milk,yogurt"
+G00202,"frozen fish,frozen vegetables,other vegetables,pickled vegetables,rolls/buns"
+G00203,"citrus fruit,frankfurter,instant coffee,margarine,pastry,ready soups,shopping bags"
+G00204,"canned beer,dessert"
+G00205,domestic eggs
+G00206,"dishes,grapes,pasta"
+G00207,"brown bread,hygiene articles,sugar"
+G00208,"bottled water,butter,chicken,cling film/bags,dog food,domestic eggs,frozen fish,frozen vegetables,fruit/vegetable juice,hard cheese,long life bakery product,napkins,other vegetables,pip fruit,rice,root vegetables,softener,specialty fat,tropical fruit,whipped/sour cream,white bread,whole milk,yogurt"
+G00209,"chocolate,instant coffee,meat,newspapers,rolls/buns,soda,tropical fruit"
+G00210,citrus fruit
+G00211,"oil,onions,pastry,processed cheese,whole milk"
+G00212,frankfurter
+G00213,ice cream
+G00214,"canned fish,napkins,rolls/buns,specialty chocolate,tropical fruit"
+G00215,"bottled water,curd,other vegetables,pickled vegetables,yogurt"
+G00216,"beef,berries,brown bread,detergent,meat,other vegetables,pip fruit,sugar,tropical fruit,white bread,whole milk"
+G00217,butter milk
+G00218,"herbs,whole milk"
+G00219,"baking powder,other vegetables,pickled vegetables,rum,sausage,sliced cheese,white bread,whole milk"
+G00220,"specialty bar,whole milk"
+G00221,"liquor,packaged fruit/vegetables,rolls/buns,root vegetables,sugar"
+G00222,"canned beer,shopping bags"
+G00223,whole milk
+G00224,"frankfurter,ketchup,margarine,mayonnaise,mustard,seasonal products"
+G00225,other vegetables
+G00226,"beef,other vegetables,root vegetables,whole milk"
+G00227,"pork,tropical fruit"
+G00228,"citrus fruit,rolls/buns,soda,specialty bar,tropical fruit"
+G00229,"frankfurter,liquor (appetizer),napkins,onions"
+G00230,"UHT-milk,bottled water"
+G00231,"canned beer,rolls/buns,shopping bags,soda,waffles"
+G00232,"canned beer,liquor,other vegetables,root vegetables,shopping bags,whipped/sour cream"
+G00233,"butter,chicken,curd,domestic eggs,newspapers,whole milk"
+G00234,"chocolate,dishes"
+G00235,soda
+G00236,specialty bar
+G00237,"butter,rolls/buns,whole milk,yogurt"
+G00238,"cat food,cleaner,coffee,domestic eggs,fruit/vegetable juice,hard cheese,mustard,napkins,organic products,pickled vegetables,rice,root vegetables,shopping bags,whole milk,zwieback"
+G00239,"frozen meals,frozen potato products,ice cream"
+G00240,"beef,berries,domestic eggs,oil,pork"
+G00241,"hamburger meat,rice,sauces,soups"
+G00242,"cat food,roll products,rolls/buns,shopping bags"
+G00243,"beef,beverages,bottled water,cat food,flour,fruit/vegetable juice,margarine,other vegetables,rolls/buns,yogurt"
+G00244,packaged fruit/vegetables
+G00245,"bottled water,pork,white wine"
+G00246,"bottled water,grapes,soft cheese"
+G00247,"beverages,candy,cream cheese,rolls/buns"
+G00248,"frozen vegetables,newspapers,whipped/sour cream"
+G00249,soda
+G00250,"brown bread,flower (seeds),whole milk"
+G00251,cookware
+G00252,"citrus fruit,hamburger meat,rolls/buns,root vegetables,sausage,whole milk,yogurt"
+G00253,"bottled beer,dog food,fruit/vegetable juice,soda"
+G00254,"domestic eggs,rolls/buns,white wine"
+G00255,beef
+G00256,specialty bar
+G00257,"berries,domestic eggs,whipped/sour cream"
+G00258,"frozen vegetables,pastry,rolls/buns"
+G00259,"cake bar,chicken,cream cheese,dessert,frankfurter,frozen vegetables,napkins,pip fruit,pork,rolls/buns,root vegetables,sausage,shopping bags,tropical fruit,white bread,whole milk"
+G00260,"bottled beer,butter,coffee,frankfurter,onions,processed cheese,rolls/buns"
+G00261,"dessert,margarine,newspapers,whole milk,yogurt"
+G00262,"soda,specialty chocolate"
+G00263,"bottled water,newspapers"
+G00264,"other vegetables,pastry"
+G00265,"UHT-milk,dish cleaner,domestic eggs,frankfurter,other vegetables,rolls/buns,soft cheese,yogurt"
+G00266,"bottled water,soda"
+G00267,"brown bread,hamburger meat,meat"
+G00268,"jam,nuts/prunes,potted plants,semi-finished bread,shopping bags,soda,whole milk"
+G00269,"bottled water,frozen meals,whole milk,yogurt"
+G00270,"chocolate,sausage"
+G00271,soda
+G00272,"beef,ham,newspapers,other vegetables"
+G00273,sparkling wine
+G00274,"canned beer,chicken,other vegetables,red/blush wine,rolls/buns,root vegetables"
+G00275,"domestic eggs,frozen vegetables,long life bakery product,pip fruit,white bread,yogurt"
+G00276,"baking powder,bottled beer,bottled water,butter,canned beer,cooking chocolate,curd,margarine,napkins,other vegetables,pip fruit,rolls/buns,whole milk"
+G00277,dishes
+G00278,"bottled water,brown bread,canned beer,liver loaf"
+G00279,"condensed milk,cream cheese,frankfurter,other vegetables,pastry,rolls/buns,whole milk,yogurt"
+G00280,"chicken,citrus fruit,frozen vegetables,meat,napkins,other vegetables,white bread,whole milk,yogurt"
+G00281,"brown bread,butter milk,citrus fruit,cream cheese,domestic eggs,onions,other vegetables,pip fruit,shopping bags,whipped/sour cream,whole milk"
+G00282,"bottled beer,curd,dog food"
+G00283,"flower (seeds),other vegetables,packaged fruit/vegetables,root vegetables,tropical fruit"
+G00284,"bottled beer,coffee,dessert,ice cream,soda,whipped/sour cream,whole milk"
+G00285,"soda,whole milk"
+G00286,"chocolate,ice cream,red/blush wine,shopping bags,tropical fruit,whole milk"
+G00287,canned beer
+G00288,"canned beer,salty snack,sausage"
+G00289,"brown bread,white wine"
+G00290,"misc. beverages,soda"
+G00291,"citrus fruit,rolls/buns,whipped/sour cream,whole milk,yogurt"
+G00292,"domestic eggs,other vegetables,specialty cheese,whipped/sour cream"
+G00293,white wine
+G00294,"coffee,pip fruit"
+G00295,"candy,fruit/vegetable juice,pastry,sausage,whipped/sour cream,whole milk,yogurt"
+G00296,"candles,hard cheese"
+G00297,"baking powder,bottled water,canned vegetables,cooking chocolate,domestic eggs,flour,frozen vegetables,ketchup,margarine,newspapers,other vegetables,root vegetables,sausage,sugar,tropical fruit,whole milk"
+G00298,"misc. beverages,soda"
+G00299,"chocolate,newspapers,rolls/buns,salty snack,whole milk"
+G00300,"newspapers,pip fruit,rolls/buns,sauces,sugar"
+G00301,"coffee,fruit/vegetable juice,seasonal products,soda,waffles"
+G00302,"curd,domestic eggs,frankfurter,other vegetables,shopping bags,sweet spreads,white bread,whole milk"
+G00303,misc. beverages
+G00304,"chocolate,specialty bar"
+G00305,"pip fruit,shopping bags,white wine"
+G00306,"onions,shopping bags"
+G00307,"other vegetables,whipped/sour cream,white bread,yogurt"
+G00308,cooking chocolate
+G00309,"canned fruit,citrus fruit,yogurt"
+G00310,"chocolate,misc. beverages,shopping bags"
+G00311,"coffee,pork,yogurt"
+G00312,"citrus fruit,frankfurter,rolls/buns,soda"
+G00313,"UHT-milk,candles,rolls/buns,yogurt"
+G00314,"pip fruit,whole milk"
+G00315,"curd,meat,roll products,whipped/sour cream"
+G00316,"cocoa drinks,cream cheese,curd,frozen fruits,margarine,soda"
+G00317,"citrus fruit,flour,whole milk"
+G00318,"beef,beverages,butter milk,chocolate,cream cheese,root vegetables,soda,sweet spreads,whole milk,yogurt"
+G00319,"beef,bottled beer,bottled water,brown bread,hard cheese,herbs,other vegetables,rolls/buns,root vegetables,salty snack,shopping bags,tropical fruit,whole milk,yogurt"
+G00320,"frozen vegetables,other vegetables,root vegetables"
+G00321,long life bakery product
+G00322,canned beer
+G00323,"salty snack,sausage,yogurt"
+G00324,"UHT-milk,cake bar,hard cheese,other vegetables,popcorn,rolls/buns,root vegetables,salty snack,specialty bar,sweet spreads,waffles"
+G00325,"bottled beer,butter,oil,onions,root vegetables,soups,whole milk"
+G00326,soda
+G00327,"canned beer,rolls/buns"
+G00328,"bottled beer,napkins,salty snack,white wine,yogurt"
+G00329,"chicken,rolls/buns"
+G00330,"bottled water,chicken,other vegetables,pork,whole milk"
+G00331,"citrus fruit,waffles,whole milk"
+G00332,"brown bread,butter,frankfurter,frozen meals,grapes,other vegetables,pip fruit,red/blush wine,sausage,tropical fruit,whole milk,yogurt"
+G00333,"butter milk,ham,pork,shopping bags,sweet spreads"
+G00334,soda
+G00335,bottled beer
+G00336,"bottled beer,bottled water,pork"
+G00337,"pip fruit,rolls/buns"
+G00338,"candles,canned beer,root vegetables,shopping bags"
+G00339,"condensed milk,sausage,soda,specialty chocolate,tropical fruit"
+G00340,"canned beer,chocolate,fruit/vegetable juice,ham,long life bakery product,processed cheese,rolls/buns,specialty bar,waffles,white bread"
+G00341,"flour,pastry,rum,tropical fruit"
+G00342,white bread
+G00343,soda
+G00344,"beef,berries,hamburger meat,hygiene articles,pastry"
+G00345,"canned fruit,citrus fruit,cream cheese,domestic eggs,frankfurter,fruit/vegetable juice,hard cheese,hygiene articles,misc. beverages,pip fruit,rice,sausage,sugar,tropical fruit,whole milk"
+G00346,other vegetables
+G00347,"bottled water,brown bread,cat food,chocolate,citrus fruit,meat,napkins,yogurt"
+G00348,"newspapers,photo/film"
+G00349,soda
+G00350,coffee
+G00351,"bottled beer,newspapers,white bread"
+G00352,citrus fruit
+G00353,"butter,citrus fruit,cream cheese,domestic eggs,fruit/vegetable juice,napkins,other vegetables,pip fruit,softener,vinegar,whole milk"
+G00354,sparkling wine
+G00355,"bottled beer,candy,liquor,napkins,red/blush wine,shopping bags,waffles"
+G00356,"berries,yogurt"
+G00357,"coffee,female sanitary products,frozen potato products,margarine,pork,rolls/buns"
+G00358,"canned beer,rolls/buns"
+G00359,"candy,chocolate,citrus fruit,frankfurter,fruit/vegetable juice,grapes,pastry,rolls/buns,shopping bags"
+G00360,"butter,cleaner,dish cleaner,hamburger meat,herbs,other vegetables,soda,whipped/sour cream"
+G00361,"bottled beer,whole milk"
+G00362,"butter,whole milk"
+G00363,"baking powder,grapes,long life bakery product,sausage,specialty vegetables,white wine"
+G00364,"onions,other vegetables"
+G00365,"canned beer,canned fish,rolls/buns"
+G00366,"bottled water,cake bar,dessert,misc. beverages,other vegetables,tropical fruit,white bread,whole milk"
+G00367,"beef,berries,onions,rolls/buns"
+G00368,whole milk
+G00369,"beef,pasta,pastry,soap,white bread"
+G00370,oil
+G00371,"baking powder,curd,flour,newspapers,whipped/sour cream"
+G00372,"butter,syrup,tropical fruit,whole milk"
+G00373,"bottled water,fruit/vegetable juice,soda"
+G00374,"house keeping products,hygiene articles,sweet spreads"
+G00375,"UHT-milk,dessert,sausage,soda,white wine"
+G00376,"curd,salty snack"
+G00377,"citrus fruit,instant coffee,napkins,newspapers,pastry,sausage,soda,yogurt"
+G00378,citrus fruit
+G00379,"dessert,zwieback"
+G00380,"newspapers,sausage,spices"
+G00381,"frankfurter,rolls/buns"
+G00382,"cat food,whole milk"
+G00383,"cat food,frozen meals,frozen vegetables,fruit/vegetable juice,hamburger meat,other vegetables"
+G00384,"Instant food products,frozen vegetables,hamburger meat,rolls/buns,root vegetables,whole milk"
+G00385,"cleaner,dessert,domestic eggs,liver loaf,shopping bags,soda"
+G00386,"baking powder,curd,frozen vegetables,grapes,liver loaf,pip fruit,tropical fruit,whipped/sour cream,whole milk"
+G00387,"beverages,brown bread,butter milk,frankfurter,fruit/vegetable juice,root vegetables,tropical fruit"
+G00388,"butter,chocolate,curd,pip fruit"
+G00389,canned beer
+G00390,canned beer
+G00391,"rolls/buns,soda"
+G00392,"baking powder,citrus fruit,curd,hamburger meat,herbs,meat,other vegetables,pastry,rice,rolls/buns,root vegetables,turkey,whole milk,yogurt"
+G00393,chocolate
+G00394,"abrasive cleaner,citrus fruit,curd cheese,house keeping products"
+G00395,nut snack
+G00396,"canned beer,canned fish,rolls/buns"
+G00397,"butter milk,other vegetables,specialty cheese,whole milk"
+G00398,"chewing gum,coffee,pastry"
+G00399,"UHT-milk,bottled beer,chicken,frozen vegetables,ice cream,newspapers,pickled vegetables,shopping bags"
+G00400,bottled water
+G00401,"mustard,rolls/buns,sausage"
+G00402,"candy,chocolate,cream cheese,frozen vegetables,potted plants,rolls/buns,tropical fruit,whole milk"
+G00403,"bottled beer,bottled water,butter,citrus fruit,onions,other vegetables,pip fruit,root vegetables,spices,turkey,whole milk"
+G00404,"beef,butter,candles,cat food,chocolate,dessert,hamburger meat,pasta,pork,root vegetables,sausage,shopping bags,whole milk"
+G00405,bottled beer
+G00406,"baking powder,beef,cat food,chocolate,other vegetables,turkey,whipped/sour cream"
+G00407,canned beer
+G00408,"beef,root vegetables"
+G00409,canned beer
+G00410,"brown bread,butter,butter milk,long life bakery product,tropical fruit"
+G00411,"fruit/vegetable juice,pastry"
+G00412,"baking powder,canned beer,coffee,flour,pastry,shopping bags,sugar"
+G00413,canned beer
+G00414,"berries,cling film/bags,curd,dessert,detergent,grapes,ham,honey,margarine,napkins,other vegetables,pip fruit,rolls/buns,specialty chocolate,tropical fruit,yogurt"
+G00415,"citrus fruit,meat,spread cheese,whole milk"
+G00416,"bottled water,canned beer,fruit/vegetable juice,other vegetables,rolls/buns,shopping bags,whisky"
+G00417,"bottled beer,frankfurter,root vegetables,shopping bags"
+G00418,"chocolate,grapes"
+G00419,beverages
+G00420,"berries,specialty chocolate,waffles"
+G00421,"cat food,ham,hard cheese,whole milk"
+G00422,"UHT-milk,margarine,pastry"
+G00423,"brown bread,canned vegetables,chocolate,dental care,frozen vegetables,other vegetables,pork,roll products,sparkling wine,whole milk"
+G00424,rolls/buns
+G00425,"bottled water,cat food,coffee,fruit/vegetable juice,misc. beverages,shopping bags,soda,spread cheese,tropical fruit,whole milk"
+G00426,"bottled beer,bottled water,whole milk"
+G00427,semi-finished bread
+G00428,"frozen vegetables,fruit/vegetable juice,hard cheese,long life bakery product,other vegetables"
+G00429,"butter,citrus fruit,domestic eggs,sliced cheese"
+G00430,"meat,other vegetables"
+G00431,"chocolate,frankfurter"
+G00432,"bottled water,citrus fruit,napkins,rolls/buns,sausage,soda,whole milk,yogurt"
+G00433,"beef,semi-finished bread,turkey"
+G00434,fruit/vegetable juice
+G00435,"beef,cat food,ice cream,tropical fruit,whole milk"
+G00436,misc. beverages
+G00437,"chewing gum,chicken,other vegetables,shopping bags"
+G00438,"hygiene articles,organic products,softener"
+G00439,"bottled water,long life bakery product,newspapers,red/blush wine,soda"
+G00440,"frankfurter,rolls/buns"
+G00441,ham
+G00442,"coffee,whole milk"
+G00443,bottled beer
+G00444,"bottled beer,brandy,citrus fruit,coffee,condensed milk,frankfurter,fruit/vegetable juice,other vegetables,rolls/buns,white bread,whole milk"
+G00445,"frankfurter,frozen dessert,rolls/buns"
+G00446,"frozen fish,napkins,packaged fruit/vegetables"
+G00447,"canned beer,canned vegetables,citrus fruit,domestic eggs,fruit/vegetable juice,other vegetables,pork,specialty bar,specialty cheese,whipped/sour cream,whole milk"
+G00448,"butter,other vegetables,tropical fruit,whole milk,yogurt"
+G00449,"chocolate marshmallow,coffee,frankfurter,hamburger meat,mustard,newspapers,potato products,rolls/buns,soap,waffles,whole milk"
+G00450,"salty snack,specialty chocolate"
+G00451,"meat,other vegetables"
+G00452,"beef,fish,pastry,soda,specialty chocolate,yogurt"
+G00453,"pastry,soda"
+G00454,berries
+G00455,"popcorn,root vegetables,soda,yogurt"
+G00456,"liquor,root vegetables,shopping bags"
+G00457,"butter milk,curd,curd cheese,margarine,other vegetables,pip fruit,rice,root vegetables,tropical fruit,turkey,vinegar,yogurt"
+G00458,"beverages,root vegetables,yogurt"
+G00459,"Instant food products,brown bread,coffee,curd,curd cheese,other vegetables,rolls/buns,spread cheese,whole milk"
+G00460,"butter,rolls/buns,whole milk"
+G00461,"canned beer,citrus fruit,soft cheese,whole milk"
+G00462,tropical fruit
+G00463,misc. beverages
+G00464,"bottled water,candy,chocolate,meat spreads,misc. beverages,other vegetables,rolls/buns,soda,waffles"
+G00465,"baking powder,curd cheese,decalcifier,fruit/vegetable juice,ham,hygiene articles,ice cream,light bulbs,napkins,other vegetables,pip fruit,salty snack,spread cheese,sugar,tropical fruit,waffles,whipped/sour cream,whole milk,yogurt"
+G00466,"canned beer,canned fish,newspapers,rolls/buns,waffles"
+G00467,"chicken,ice cream"
+G00468,rolls/buns
+G00469,"bottled beer,brown bread,margarine,other vegetables,spread cheese"
+G00470,"brown bread,hard cheese,white bread"
+G00471,"brown bread,pet care,sauces"
+G00472,long life bakery product
+G00473,"butter milk,pastry,rolls/buns,root vegetables,sausage,whole milk,yogurt"
+G00474,"bottled beer,canned beer,curd,domestic eggs,frankfurter,frozen fish,margarine,other vegetables,tea,whole milk"
+G00475,"coffee,rolls/buns,soups,whole milk,yogurt"
+G00476,bottled water
+G00477,whipped/sour cream
+G00478,"beef,bottled beer,brown bread,butter,herbs,long life bakery product,other vegetables,potted plants,rolls/buns,root vegetables,whole milk"
+G00479,"bottled water,soda"
+G00480,"beef,butter,condensed milk,curd,detergent,pip fruit,white bread,whole milk,yogurt"
+G00481,"long life bakery product,meat,napkins,oil,pickled vegetables,whipped/sour cream,whole milk"
+G00482,"bottled beer,soda"
+G00483,"herbs,packaged fruit/vegetables"
+G00484,"whole milk,yogurt"
+G00485,soda
+G00486,soda
+G00487,"chocolate,cream cheese,other vegetables,root vegetables"
+G00488,"fruit/vegetable juice,soda"
+G00489,canned beer
+G00490,"butter,coffee,detergent,domestic eggs,other vegetables,pip fruit,root vegetables,sliced cheese,soups,whipped/sour cream,whole milk"
+G00491,"frankfurter,mustard,popcorn,root vegetables,sugar,tropical fruit,whole milk"
+G00492,semi-finished bread
+G00493,"canned fish,chewing gum,newspapers,rolls/buns,sweet spreads"
+G00494,"pastry,rolls/buns,soda,yogurt"
+G00495,"cake bar,mustard,pastry,rolls/buns,soda"
+G00496,pastry
+G00497,"newspapers,shopping bags,soda,tropical fruit,yogurt"
+G00498,"UHT-milk,domestic eggs,fruit/vegetable juice,newspapers,rolls/buns"
+G00499,"baking powder,citrus fruit,cocoa drinks,shopping bags,skin care,whole milk"
+G00500,newspapers
+G00501,"coffee,condensed milk,napkins"
+G00502,"bottled water,butter milk,canned fruit,citrus fruit,hygiene articles,oil,popcorn,rice,shopping bags,tropical fruit,white wine,whole milk"
+G00503,"chocolate,other vegetables"
+G00504,"bottled water,chocolate,other vegetables,specialty cheese"
+G00505,newspapers
+G00506,"misc. beverages,soda"
+G00507,"hard cheese,root vegetables,specialty cheese,whole milk"
+G00508,"brown bread,butter milk,cream cheese,frankfurter,other vegetables,pip fruit,pork,rolls/buns,root vegetables,soda,whole milk,yogurt"
+G00509,"chocolate,detergent,hamburger meat,sausage"
+G00510,bathroom cleaner
+G00511,"canned fish,packaged fruit/vegetables"
+G00512,whole milk
+G00513,soda
+G00514,other vegetables
+G00515,"bottled water,newspapers,white wine"
+G00516,canned beer
+G00517,"male cosmetics,newspapers,other vegetables,salt,sausage"
+G00518,"other vegetables,soda,spread cheese,tropical fruit,yogurt"
+G00519,"brown bread,chocolate,frankfurter,hamburger meat,root vegetables,whole milk,yogurt"
+G00520,"brown bread,chicken,domestic eggs,frankfurter,grapes,newspapers,other vegetables,pork,root vegetables,soups,whole milk"
+G00521,"long life bakery product,napkins,tropical fruit,white bread,whole milk"
+G00522,"canned beer,pastry"
+G00523,"bottled water,citrus fruit,frozen vegetables,other vegetables,pip fruit,whole milk"
+G00524,"bottled beer,sausage,whole milk"
+G00525,"cream cheese,ham,herbs,onions,potted plants,root vegetables,zwieback"
+G00526,"chewing gum,pip fruit,rolls/buns,sausage,shopping bags,soda,whole milk"
+G00527,"bottled beer,dish cleaner,sausage"
+G00528,"newspapers,other vegetables,processed cheese,soda,white bread,whole milk"
+G00529,"Instant food products,beef,bottled water,citrus fruit,flour,herbs,margarine,sausage,turkey"
+G00530,"pastry,rolls/buns,sausage,tropical fruit"
+G00531,"specialty bar,whipped/sour cream"
+G00532,"frankfurter,onions,whole milk"
+G00533,"cling film/bags,frozen vegetables,hamburger meat,long life bakery product,packaged fruit/vegetables,photo/film,processed cheese,rolls/buns,sausage,tea,white bread,whole milk"
+G00534,"beef,bottled beer,other vegetables,rolls/buns"
+G00535,"coffee,condensed milk"
+G00536,"canned beer,newspapers"
+G00537,specialty chocolate
+G00538,"ham,red/blush wine,soda,whole milk,yogurt"
+G00539,"beef,margarine,yogurt"
+G00540,dishes
+G00541,"domestic eggs,fruit/vegetable juice,rolls/buns,whole milk"
+G00542,"canned beer,yogurt"
+G00543,"bottled water,brown bread,newspapers,packaged fruit/vegetables,sausage,whole milk"
+G00544,"candy,herbs,other vegetables,root vegetables,seasonal products,shopping bags"
+G00545,"frozen dessert,grapes,other vegetables"
+G00546,"canned beer,rolls/buns,sausage"
+G00547,rolls/buns
+G00548,"rolls/buns,soft cheese,specialty bar,yogurt"
+G00549,"chicken,domestic eggs,frankfurter,meat,onions,pip fruit,potato products,root vegetables,shopping bags,whipped/sour cream"
+G00550,"pastry,whole milk"
+G00551,"bottled beer,chewing gum,coffee,hard cheese,hygiene articles,sliced cheese,soda"
+G00552,"chewing gum,newspapers,photo/film,soda"
+G00553,"bottled beer,bottled water,condensed milk,frankfurter,rolls/buns,soda,specialty bar,whipped/sour cream"
+G00554,"beef,canned beer,curd,pork,root vegetables,sliced cheese,soda"
+G00555,"butter,citrus fruit,curd,pastry,rolls/buns,tropical fruit,whipped/sour cream,whole milk,yogurt"
+G00556,"abrasive cleaner,butter,chicken,long life bakery product,margarine,other vegetables,packaged fruit/vegetables,pip fruit,rolls/buns,root vegetables,rum,sugar,tropical fruit"
+G00557,"butter milk,frozen meals,other vegetables,root vegetables,whole milk"
+G00558,pastry
+G00559,"butter,cereals,hamburger meat,other vegetables,pastry,specialty cheese,whole milk"
+G00560,rolls/buns
+G00561,"cleaner,soda,whole milk"
+G00562,"bottled water,cream cheese,fruit/vegetable juice,oil,potted plants,whole milk"
+G00563,salty snack
+G00564,"chocolate,domestic eggs,grapes,margarine,meat,other vegetables,rolls/buns,sausage,soda,soft cheese,yogurt"
+G00565,"butter milk,canned fish"
+G00566,"candy,long life bakery product"
+G00567,"frankfurter,whole milk"
+G00568,brown bread
+G00569,"hamburger meat,other vegetables,roll products,root vegetables"
+G00570,bottled beer
+G00571,yogurt
+G00572,"chocolate marshmallow,soda"
+G00573,"curd,hard cheese,pip fruit,root vegetables,specialty cheese"
+G00574,"flour,fruit/vegetable juice,napkins,sausage,semi-finished bread,whole milk"
+G00575,"UHT-milk,citrus fruit,cream cheese,frozen vegetables"
+G00576,whole milk
+G00577,"rolls/buns,sausage,specialty chocolate"
+G00578,"canned beer,chewing gum,dessert,flower (seeds),other vegetables"
+G00579,"beef,chewing gum,frozen vegetables,photo/film,rolls/buns,soda"
+G00580,"canned beer,cat food,hygiene articles,napkins,shopping bags,specialty chocolate"
+G00581,"canned beer,rolls/buns"
+G00582,whole milk
+G00583,"brown bread,butter,cream cheese,domestic eggs,fruit/vegetable juice,jam,misc. beverages,napkins,potted plants,root vegetables,soft cheese,whipped/sour cream,whole milk,yogurt"
+G00584,frozen fish
+G00585,"bathroom cleaner,cat food,chewing gum,decalcifier,dishes,grapes,kitchen towels,napkins,other vegetables,root vegetables,whipped/sour cream"
+G00586,"bottled beer,liquor"
+G00587,soda
+G00588,"beverages,rolls/buns,sausage,shopping bags,sliced cheese,specialty bar"
+G00589,"beef,bottled water,chicken,detergent,newspapers,other vegetables,pickled vegetables,soft cheese,tropical fruit"
+G00590,"brown bread,butter,tropical fruit"
+G00591,"rolls/buns,yogurt"
+G00592,"beef,citrus fruit,other vegetables,rolls/buns"
+G00593,"beverages,bottled beer,citrus fruit,margarine,napkins,onions"
+G00594,"beef,chewing gum,soft cheese"
+G00595,"brandy,herbs,other vegetables,root vegetables,salty snack,shopping bags,skin care,waffles,yogurt"
+G00596,"bottled beer,chocolate,condensed milk,pip fruit,red/blush wine,shopping bags"
+G00597,"newspapers,yogurt"
+G00598,"coffee,newspapers"
+G00599,"chicken,coffee,shopping bags,whipped/sour cream"
+G00600,"brown bread,cat food,citrus fruit,pastry,pork,sugar"
+G00601,"flower (seeds),onions,other vegetables,pork,salty snack"
+G00602,root vegetables
+G00603,"frozen vegetables,whole milk"
+G00604,"canned beer,soda"
+G00605,canned beer
+G00606,"beef,roll products,whipped/sour cream"
+G00607,"coffee,frozen vegetables,sugar"
+G00608,"flower (seeds),other vegetables,root vegetables,yogurt"
+G00609,canned beer
+G00610,"beverages,brown bread,butter milk,citrus fruit,frankfurter,frozen meals,pickled vegetables,pip fruit,shopping bags"
+G00611,"berries,candy,dessert,fruit/vegetable juice,pork,whipped/sour cream,whole milk"
+G00612,"UHT-milk,bottled water,dessert,long life bakery product,margarine,packaged fruit/vegetables,whole milk,yogurt"
+G00613,"other vegetables,yogurt"
+G00614,"bottled beer,rolls/buns"
+G00615,"canned vegetables,cat food,cereals,cream cheese,domestic eggs,misc. beverages,rolls/buns,sausage,soda"
+G00616,"beef,bottled water,misc. beverages,shopping bags,specialty chocolate"
+G00617,"beverages,citrus fruit,onions,other vegetables,pip fruit,processed cheese,tropical fruit"
+G00618,"cake bar,curd,ham,sausage,shopping bags,soda"
+G00619,bottled beer
+G00620,root vegetables
+G00621,"chicken,other vegetables,rolls/buns,shopping bags"
+G00622,"bottled beer,rolls/buns,whole milk"
+G00623,bottled water
+G00624,"baking powder,brandy,other vegetables,root vegetables,shopping bags,yogurt"
+G00625,"beef,chicken,dessert,frozen meals,packaged fruit/vegetables,pasta,rolls/buns,shopping bags,soft cheese,whipped/sour cream,white bread"
+G00626,"bottled water,canned beer"
+G00627,"berries,cat food,chicken,citrus fruit,kitchen utensil,margarine,onions,pastry,potted plants,rolls/buns,soda,tropical fruit,turkey,whipped/sour cream,whole milk,yogurt"
+G00628,"Instant food products,candy,curd,domestic eggs,newspapers,oil,processed cheese,red/blush wine,root vegetables,sausage,sliced cheese,soda,whipped/sour cream,yogurt"
+G00629,"butter milk,frozen fish,oil,other vegetables"
+G00630,"beef,candles,canned fish,cream cheese,fruit/vegetable juice,herbs,margarine,meat spreads,oil,packaged fruit/vegetables,pickled vegetables,root vegetables,soups,vinegar,whipped/sour cream"
+G00631,oil
+G00632,pork
+G00633,"beverages,dessert,detergent,flower (seeds),whole milk"
+G00634,"bottled beer,cream cheese,other vegetables,pip fruit,soda,tropical fruit"
+G00635,canned beer
+G00636,photo/film
+G00637,"canned beer,cream cheese,other vegetables,sausage,soda,specialty chocolate,white wine"
+G00638,"bottled water,brown bread,canned beer,chocolate,cling film/bags,coffee,frankfurter,rolls/buns,shopping bags,soda"
+G00639,"baking powder,butter milk,hamburger meat,margarine,whole milk,yogurt"
+G00640,soda
+G00641,"beef,root vegetables"
+G00642,"bottled beer,soda"
+G00643,canned beer
+G00644,"UHT-milk,condensed milk,cream cheese,dog food,onions,other vegetables,salt,soda,sugar"
+G00645,"brown bread,dessert,shopping bags,soft cheese,tropical fruit"
+G00646,"frankfurter,roll products,rolls/buns,root vegetables,salt,shopping bags,whipped/sour cream"
+G00647,"butter,frankfurter,margarine,rolls/buns,sausage,spices,whipped/sour cream"
+G00648,"coffee,red/blush wine"
+G00649,"bottled water,canned beer"
+G00650,"other vegetables,rolls/buns,whole milk,yogurt"
+G00651,"coffee,rolls/buns,whole milk"
+G00652,"ham,rolls/buns"
+G00653,"pastry,pip fruit"
+G00654,"bottled water,cat food,curd,domestic eggs,meat,newspapers,other vegetables,pastry,rolls/buns,sausage,shopping bags,sliced cheese,soda"
+G00655,"beef,margarine,pip fruit,rolls/buns,root vegetables"
+G00656,"curd,frozen meals,long life bakery product,napkins,pastry,waffles"
+G00657,bottled beer
+G00658,pip fruit
+G00659,"butter,fruit/vegetable juice,pickled vegetables,rolls/buns,sausage,soda,waffles"
+G00660,"beef,citrus fruit,other vegetables"
+G00661,"curd,pastry,rolls/buns"
+G00662,curd
+G00663,"bottled water,dessert,rolls/buns,specialty bar"
+G00664,"baking powder,cat food,chocolate,flour,fruit/vegetable juice,hygiene articles,margarine,napkins,newspapers,soda,sugar,whipped/sour cream,yogurt"
+G00665,"pastry,soda"
+G00666,soap
+G00667,"citrus fruit,specialty fat"
+G00668,"pastry,vinegar,whole milk"
+G00669,rolls/buns
+G00670,"candles,cereals,dessert,domestic eggs,margarine,other vegetables,pip fruit,root vegetables,soda"
+G00671,detergent
+G00672,"berries,canned beer,fruit/vegetable juice,pastry,rolls/buns"
+G00673,"domestic eggs,pork,tropical fruit,whole milk"
+G00674,"bottled beer,bottled water,chocolate,coffee,frankfurter,hamburger meat,waffles,whole milk"
+G00675,sausage
+G00676,"beef,herbs,other vegetables,rice,whole milk"
+G00677,"beverages,butter,other vegetables,photo/film,shopping bags,soda"
+G00678,"bottled beer,other vegetables,pastry,rolls/buns"
+G00679,"ham,rolls/buns,white wine"
+G00680,"chewing gum,fruit/vegetable juice"
+G00681,"pip fruit,yogurt"
+G00682,"cleaner,frozen vegetables,pastry,whole milk"
+G00683,"meat,rolls/buns,soda,specialty bar"
+G00684,rolls/buns
+G00685,"brown bread,newspapers,rolls/buns,shopping bags,soft cheese,syrup"
+G00686,"canned beer,fruit/vegetable juice,pastry,specialty chocolate,whole milk"
+G00687,"instant coffee,rolls/buns,soda,tidbits,waffles"
+G00688,"beverages,cookware,other vegetables,pip fruit,root vegetables"
+G00689,pastry
+G00690,"newspapers,rolls/buns"
+G00691,"other vegetables,pastry,shopping bags,specialty bar,waffles,whole milk"
+G00692,"cream cheese,curd,curd cheese,frozen fish,onions,rolls/buns,root vegetables,soft cheese,waffles,whipped/sour cream,whole milk,yogurt"
+G00693,"dental care,long life bakery product,zwieback"
+G00694,ham
+G00695,"coffee,syrup"
+G00696,"domestic eggs,pastry,yogurt"
+G00697,"rolls/buns,sausage,whole milk"
+G00698,"onions,other vegetables,root vegetables"
+G00699,"bottled water,cat food,detergent,frozen vegetables,fruit/vegetable juice,grapes,ham,house keeping products,oil,onions,other vegetables,pastry,semi-finished bread,sliced cheese,soft cheese,tropical fruit,whipped/sour cream,white bread,yogurt"
+G00700,"citrus fruit,pip fruit,shopping bags,tropical fruit"
+G00701,"detergent,frankfurter,frozen meals,napkins,newspapers,other vegetables,rolls/buns,tropical fruit,whole milk"
+G00702,"bottled water,curd,napkins,tropical fruit"
+G00703,"curd,dessert,frankfurter,frozen vegetables,instant coffee,newspapers,pastry,root vegetables,tea,tropical fruit,whole milk"
+G00704,"brown bread,margarine,rolls/buns,white bread,whole milk"
+G00705,"bottled beer,liquor,red/blush wine,soda"
+G00706,"frozen meals,onions"
+G00707,"butter milk,cream cheese,root vegetables,spread cheese"
+G00708,"canned beer,detergent,hamburger meat,hygiene articles,pastry,shopping bags,soda,softener"
+G00709,"UHT-milk,detergent,soda"
+G00710,"brown bread,dessert"
+G00711,"bottled beer,liquor,napkins,processed cheese,red/blush wine,soda"
+G00712,"beef,chocolate,domestic eggs,frozen dessert,grapes,other vegetables,pork,sausage,soda,tropical fruit,whole milk"
+G00713,"hygiene articles,waffles,yogurt"
+G00714,"citrus fruit,newspapers,other vegetables,processed cheese,rolls/buns,root vegetables,whipped/sour cream"
+G00715,"nut snack,rolls/buns,whole milk"
+G00716,"bottled beer,grapes,pastry,rolls/buns"
+G00717,margarine
+G00718,"chicken,oil,rice,root vegetables,whole milk"
+G00719,"ice cream,root vegetables,salt,sausage,white bread"
+G00720,"bottled water,candy,chicken,coffee,long life bakery product,margarine,newspapers,red/blush wine,rolls/buns"
+G00721,"beef,chicken,other vegetables,pasta,root vegetables,soda,whipped/sour cream,whole milk"
+G00722,"dish cleaner,sparkling wine"
+G00723,"frozen potato products,root vegetables,whole milk,yogurt"
+G00724,"bottled beer,butter,sausage"
+G00725,"dessert,detergent,hamburger meat,rolls/buns,sausage,specialty chocolate,whole milk"
+G00726,"baking powder,cat food,chocolate,cooking chocolate,cream cheese,curd,oil,sugar,whipped/sour cream,white bread,whole milk"
+G00727,"rolls/buns,root vegetables,specialty chocolate,whole milk"
+G00728,"butter,margarine,pastry,sausage,vinegar"
+G00729,instant coffee
+G00730,"butter milk,instant coffee"
+G00731,beverages
+G00732,"canned beer,chicken,shopping bags"
+G00733,"brown bread,butter,cat food,hamburger meat,margarine,onions,other vegetables,sausage,tropical fruit,white bread,yogurt"
+G00734,"bottled water,frankfurter,fruit/vegetable juice,pork,shopping bags,soda,soft cheese,sugar,yogurt"
+G00735,canned beer
+G00736,"beef,canned beer,pork,soda"
+G00737,"bottled water,brown bread,canned beer,meat,sausage,shopping bags,soda"
+G00738,misc. beverages
+G00739,"bottled beer,citrus fruit,napkins,pastry,rolls/buns,semi-finished bread,tropical fruit,whole milk,yogurt"
+G00740,sweet spreads
+G00741,"flower soil/fertilizer,pip fruit,tropical fruit,whole milk"
+G00742,soda
+G00743,"domestic eggs,ham,hard cheese,pastry,pork,rolls/buns,salty snack,sugar"
+G00744,"brown bread,rolls/buns"
+G00745,"fruit/vegetable juice,long life bakery product,other vegetables,shopping bags,tropical fruit,whole milk"
+G00746,pastry
+G00747,"cake bar,candy,chocolate marshmallow,frozen fish,sugar"
+G00748,waffles
+G00749,"bottled beer,ham,hard cheese,hygiene articles,onions,shopping bags,whipped/sour cream"
+G00750,bottled water
+G00751,"berries,bottled water,margarine,other vegetables,potted plants,sliced cheese,whole milk"
+G00752,root vegetables
+G00753,bottled beer
+G00754,"canned fish,dental care,finished products,frozen fish,hygiene articles,other vegetables,pastry,pip fruit,potted plants,seasonal products,tropical fruit,whole milk"
+G00755,canned beer
+G00756,soda
+G00757,"berries,cake bar,coffee,grapes,hamburger meat,packaged fruit/vegetables,pip fruit,shopping bags,tropical fruit,whipped/sour cream"
+G00758,bottled beer
+G00759,"butter,chocolate,fruit/vegetable juice,other vegetables,semi-finished bread,shopping bags,tropical fruit,vinegar,whipped/sour cream"
+G00760,"candy,rolls/buns"
+G00761,"margarine,salty snack,sausage,yogurt"
+G00762,soda
+G00763,"bottled water,soda"
+G00764,"bottled beer,chicken,citrus fruit,frankfurter,herbs,napkins,packaged fruit/vegetables,root vegetables,salt,sausage,sugar,whole milk"
+G00765,"canned vegetables,citrus fruit,coffee,frankfurter"
+G00766,white bread
+G00767,"bottled beer,bottled water,hygiene articles,jam,root vegetables,soda,specialty chocolate,whole milk,yogurt"
+G00768,"baby cosmetics,cake bar,citrus fruit,shopping bags"
+G00769,"coffee,frozen meals,frozen potato products"
+G00770,sugar
+G00771,"UHT-milk,dessert,newspapers,shopping bags"
+G00772,"chewing gum,frozen potato products,grapes,ice cream,long life bakery product,misc. beverages,napkins,pastry,photo/film,pip fruit,rolls/buns,salty snack,soda,specialty bar,tropical fruit"
+G00773,"dessert,other vegetables,sausage"
+G00774,"dessert,napkins,newspapers,rolls/buns,shopping bags"
+G00775,"cream cheese,frozen dessert,fruit/vegetable juice,grapes,hamburger meat,meat spreads,other vegetables,pip fruit,pork,root vegetables,soda,sugar,whole milk,yogurt"
+G00776,"bottled water,chocolate marshmallow,semi-finished bread,soda,tropical fruit,whole milk,yogurt"
+G00777,"beef,berries,cake bar,cat food,dessert,frozen meals,fruit/vegetable juice,hamburger meat,onions,other vegetables,popcorn,rolls/buns,root vegetables,salty snack,soda,sugar,yogurt"
+G00778,"canned beer,root vegetables"
+G00779,whole milk
+G00780,"butter,margarine,other vegetables,pastry,rolls/buns,yogurt"
+G00781,"domestic eggs,newspapers,tropical fruit"
+G00782,"canned fish,curd,other vegetables,pudding powder,soups"
+G00783,"frankfurter,sausage"
+G00784,"brown bread,citrus fruit,frankfurter,frozen dessert,frozen fish,frozen meals,grapes,other vegetables,pip fruit,root vegetables,tropical fruit,whole milk,yogurt"
+G00785,"potted plants,whole milk"
+G00786,"bottled water,dishes,soda"
+G00787,"organic products,shopping bags,yogurt"
+G00788,"bottled beer,brown bread,margarine,sausage"
+G00789,"canned beer,shopping bags"
+G00790,"bottled water,coffee,newspapers,pastry,rolls/buns,tropical fruit,yogurt"
+G00791,"fruit/vegetable juice,other vegetables,rolls/buns,sausage"
+G00792,"cat food,cling film/bags,coffee,root vegetables,yogurt"
+G00793,chocolate
+G00794,"beef,brown bread,other vegetables,waffles,whole milk"
+G00795,"frankfurter,rolls/buns"
+G00796,"cream cheese,dishes"
+G00797,"bottled water,candy,chewing gum,fruit/vegetable juice,long life bakery product,soda"
+G00798,"meat,sausage,yogurt"
+G00799,"bottled beer,pork,processed cheese"
+G00800,"baking powder,bottled beer,detergent,frozen vegetables,other vegetables,rolls/buns,root vegetables,sausage,white bread"
+G00801,"bottled beer,rolls/buns,sausage"
+G00802,"brown bread,rolls/buns"
+G00803,"berries,brown bread,butter,cream cheese,other vegetables,tropical fruit,whole milk,yogurt"
+G00804,"domestic eggs,hygiene articles,pastry,tropical fruit,whole milk"
+G00805,"dessert,light bulbs,other vegetables,waffles"
+G00806,"beef,bottled beer,other vegetables,red/blush wine,shopping bags"
+G00807,sugar
+G00808,pip fruit
+G00809,"chocolate,rolls/buns,sausage,soda"
+G00810,"chicken,chocolate,long life bakery product"
+G00811,"bottled water,citrus fruit,fruit/vegetable juice,other vegetables,shopping bags"
+G00812,"chewing gum,newspapers,rolls/buns,sugar,sweet spreads"
+G00813,"frankfurter,light bulbs,mustard,napkins,other vegetables,soda"
+G00814,"frankfurter,newspapers,pip fruit"
+G00815,"UHT-milk,cling film/bags,coffee,condensed milk,sugar"
+G00816,"other vegetables,pip fruit,rolls/buns,sliced cheese,whipped/sour cream"
+G00817,"citrus fruit,coffee,dessert,frozen meals,ham,popcorn,shopping bags,whole milk"
+G00818,"canned vegetables,frozen meals,napkins,onions,other vegetables,root vegetables,salty snack,soda,vinegar,yogurt"
+G00819,bottled beer
+G00820,"chicken,citrus fruit,other vegetables,root vegetables,tropical fruit,whole milk"
+G00821,white wine
+G00822,"rolls/buns,yogurt"
+G00823,napkins
+G00824,"canned vegetables,ice cream,other vegetables,pasta,root vegetables,salty snack,soda,tropical fruit,whole milk"
+G00825,"beef,canned beer,citrus fruit,ice cream,red/blush wine,roll products,root vegetables,soda,tropical fruit"
+G00826,"beverages,chewing gum,other vegetables,processed cheese,rolls/buns,sausage,soda,tropical fruit"
+G00827,specialty chocolate
+G00828,"mustard,rolls/buns,sausage,soda"
+G00829,"rolls/buns,waffles"
+G00830,fruit/vegetable juice
+G00831,"baking powder,curd,semi-finished bread,soda,whole milk"
+G00832,pickled vegetables
+G00833,"UHT-milk,frozen dessert,margarine,onions,root vegetables,syrup,whipped/sour cream"
+G00834,"beverages,bottled water,butter,ice cream,pip fruit,rolls/buns,sliced cheese"
+G00835,rolls/buns
+G00836,waffles
+G00837,"bottled water,herbs,oil,other vegetables,pip fruit,whipped/sour cream"
+G00838,"condensed milk,other vegetables,rolls/buns,shopping bags,whipped/sour cream,whole milk"
+G00839,"beef,brown bread,butter,canned fish,oil,pastry,pork,rolls/buns,root vegetables,sausage,spread cheese,yogurt"
+G00840,"chocolate,soda"
+G00841,rolls/buns
+G00842,"candles,coffee,meat,pastry,pip fruit,potted plants,sausage,sugar,tropical fruit"
+G00843,"frankfurter,pastry,rolls/buns,snack products,specialty bar"
+G00844,"bottled beer,bottled water,coffee,frozen meals,fruit/vegetable juice,salty snack,sugar,whole milk,yogurt"
+G00845,"canned beer,pip fruit,waffles"
+G00846,whole milk
+G00847,"brown bread,citrus fruit,dog food,margarine,shopping bags,sliced cheese,whole milk,yogurt"
+G00848,"bottled water,cereals,other vegetables,sliced cheese,whole milk,yogurt"
+G00849,"bottled beer,pet care"
+G00850,"chewing gum,napkins"
+G00851,"chewing gum,fruit/vegetable juice,other vegetables"
+G00852,"berries,butter,cream cheese,domestic eggs,frankfurter,margarine,sausage,shopping bags,whipped/sour cream,yogurt"
+G00853,"bottled beer,dessert,napkins,nuts/prunes,other vegetables,sliced cheese,soda,tropical fruit,whole milk"
+G00854,"frozen meals,hard cheese"
+G00855,bottled beer
+G00856,"curd,flour,long life bakery product,specialty cheese"
+G00857,"rolls/buns,snack products,soda"
+G00858,"cake bar,cream cheese,meat,sausage,seasonal products,soda,whole milk"
+G00859,"coffee,rolls/buns"
+G00860,"artif. sweetener,photo/film,soda"
+G00861,"beef,domestic eggs,hygiene articles,other vegetables,root vegetables,whole milk"
+G00862,"chocolate,ketchup,pip fruit,rolls/buns,spices,whole milk"
+G00863,"canned beer,canned vegetables,chicken,coffee,hamburger meat,other vegetables,pip fruit,rolls/buns,root vegetables,salt,soda,tropical fruit"
+G00864,"chocolate,liquor,salty snack,seasonal products,shopping bags,specialty bar,specialty chocolate"
+G00865,"brown bread,onions"
+G00866,"butter milk,dessert,fruit/vegetable juice,ham,meat,rolls/buns,sliced cheese,soda,whipped/sour cream,whole milk"
+G00867,"citrus fruit,domestic eggs,jam"
+G00868,"beef,other vegetables,root vegetables,whipped/sour cream"
+G00869,yogurt
+G00870,sausage
+G00871,"frozen vegetables,rolls/buns"
+G00872,"beef,chewing gum,cleaner,coffee,curd,frozen vegetables,fruit/vegetable juice,grapes,herbs,ice cream,kitchen towels,oil,other vegetables,specialty chocolate,whipped/sour cream,whole milk"
+G00873,beverages
+G00874,"ice cream,shopping bags,whole milk"
+G00875,"bottled water,ham,sausage"
+G00876,"salty snack,white bread,whole milk"
+G00877,"curd,flower (seeds),hygiene articles,other vegetables,pasta,pastry"
+G00878,canned beer
+G00879,whole milk
+G00880,"frozen vegetables,other vegetables,pastry,specialty bar"
+G00881,"bottled beer,brown bread,rolls/buns,sausage,sliced cheese,whole milk"
+G00882,"bottled water,liquor,other vegetables,pickled vegetables,sausage,shopping bags,yogurt"
+G00883,frankfurter
+G00884,"baking powder,citrus fruit,flour,margarine,pasta,soda,sugar"
+G00885,"coffee,frozen vegetables"
+G00886,"beef,frankfurter,frozen vegetables,packaged fruit/vegetables,root vegetables,tropical fruit,whole milk"
+G00887,"bottled beer,white wine"
+G00888,soda
+G00889,ice cream
+G00890,"baking powder,hard cheese,other vegetables,rolls/buns,root vegetables,whole milk"
+G00891,"rolls/buns,sausage,soda,yogurt"
+G00892,"beef,bottled water,butter milk,detergent,house keeping products,hygiene articles,napkins,other vegetables,pork,roll products,sausage,tropical fruit,whipped/sour cream,whole milk"
+G00893,"chocolate,ice cream,rolls/buns"
+G00894,"pip fruit,pork"
+G00895,"chocolate,hamburger meat,hard cheese,pip fruit,whole milk"
+G00896,"canned beer,specialty bar"
+G00897,"hamburger meat,nut snack,pasta,root vegetables,sliced cheese,soda,waffles,whipped/sour cream,yogurt"
+G00898,"frozen meals,hamburger meat,red/blush wine"
+G00899,rolls/buns
+G00900,"bottled water,coffee,misc. beverages,pastry,semi-finished bread"
+G00901,"UHT-milk,domestic eggs,fruit/vegetable juice,ham,other vegetables,pip fruit,sliced cheese,tropical fruit,white bread"
+G00902,"butter milk,yogurt"
+G00903,"fruit/vegetable juice,soda"
+G00904,"potted plants,shopping bags"
+G00905,"pip fruit,rolls/buns,skin care,soda"
+G00906,"napkins,other vegetables,pastry,pip fruit,root vegetables,sausage,shopping bags,soda,whole milk,yogurt"
+G00907,"frankfurter,meat"
+G00908,meat
+G00909,"chicken,dessert,other vegetables,soda"
+G00910,"rolls/buns,root vegetables,whole milk,yogurt"
+G00911,"domestic eggs,other vegetables"
+G00912,"dishes,domestic eggs,onions,other vegetables,pastry,shopping bags,whole milk,yogurt"
+G00913,"candy,hygiene articles"
+G00914,"grapes,hard cheese"
+G00915,"bottled beer,butter milk,candy,cream cheese,dessert,organic sausage,other vegetables,pip fruit,processed cheese,root vegetables,sauces,tropical fruit,turkey,waffles,white bread,whole milk,yogurt"
+G00916,"brown bread,butter milk,citrus fruit,dessert,domestic eggs,frankfurter,frozen meals,frozen vegetables,long life bakery product,napkins,pastry,pip fruit,salty snack,shopping bags,soda,white bread"
+G00917,"berries,soda"
+G00918,pip fruit
+G00919,"beef,onions,other vegetables,rolls/buns"
+G00920,"bottled water,cream cheese,dishes,frozen dessert,napkins,pip fruit,rolls/buns,tropical fruit,waffles,whole milk"
+G00921,"frankfurter,newspapers,soda"
+G00922,"meat,specialty chocolate"
+G00923,"bottled water,canned vegetables"
+G00924,candy
+G00925,"abrasive cleaner,flower (seeds),frankfurter,newspapers,rolls/buns,soda"
+G00926,"dessert,napkins,other vegetables,root vegetables,sausage"
+G00927,bottled water
+G00928,"UHT-milk,candy,chocolate,frozen meals,frozen potato products,grapes,ham,other vegetables,rolls/buns,sausage,waffles"
+G00929,"chicken,frozen vegetables,margarine,other vegetables,rolls/buns,root vegetables,soda,whole milk"
+G00930,"ham,rolls/buns,whole milk"
+G00931,chocolate
+G00932,"bottled water,canned beer,newspapers,rolls/buns"
+G00933,bottled beer
+G00934,sweet spreads
+G00935,bottled beer
+G00936,"female sanitary products,whipped/sour cream"
+G00937,"butter milk,hard cheese"
+G00938,specialty bar
+G00939,"chocolate,frankfurter,rolls/buns"
+G00940,"bottled water,brown bread,candles,canned beer,canned fish,frankfurter,sausage"
+G00941,beef
+G00942,soda
+G00943,"hamburger meat,pork"
+G00944,"bottled beer,canned fish,chocolate,cocoa drinks,red/blush wine,rice,rolls/buns,waffles"
+G00945,"beverages,tropical fruit"
+G00946,"frozen meals,pip fruit,shopping bags,soda"
+G00947,bottled beer
+G00948,"detergent,rolls/buns,whole milk"
+G00949,yogurt
+G00950,"abrasive cleaner,beef,brown bread,other vegetables,pastry,salty snack,shopping bags,whole milk"
+G00951,"beverages,butter milk,curd,dental care,long life bakery product,tidbits,waffles,whole milk"
+G00952,"cream cheese,margarine,pip fruit,whipped/sour cream,whole milk,yogurt"
+G00953,"canned beer,cookware"
+G00954,"bottled water,butter,cat food,dish cleaner,meat,napkins,shopping bags,soft cheese,specialty chocolate,tropical fruit,yogurt"
+G00955,"beef,citrus fruit,ham,newspapers"
+G00956,bottled beer
+G00957,"cat food,citrus fruit,female sanitary products,specialty chocolate,whipped/sour cream,whole milk,yogurt"
+G00958,yogurt
+G00959,"citrus fruit,curd,dishes,domestic eggs,frozen fish,jam,other vegetables,pip fruit,whole milk"
+G00960,"butter,chewing gum,dessert,margarine,rolls/buns,yogurt"
+G00961,"berries,bottled water,citrus fruit,hard cheese,other vegetables,rolls/buns,sausage"
+G00962,"fish,other vegetables,soda,white bread"
+G00963,"domestic eggs,onions,pastry,pork,shopping bags,soda"
+G00964,"meat,rolls/buns,whole milk"
+G00965,pasta
+G00966,"chocolate,soda"
+G00967,bottled water
+G00968,"tropical fruit,whole milk"
+G00969,"cat food,white wine"
+G00970,"liquor (appetizer),shopping bags,turkey,whole milk"
+G00971,"margarine,rum,tropical fruit"
+G00972,"other vegetables,rolls/buns,whole milk"
+G00973,"brown bread,chocolate,frankfurter,organic sausage,sausage,waffles,white bread"
+G00974,canned beer
+G00975,"bottled beer,bottled water,citrus fruit,other vegetables,whole milk,yogurt"
+G00976,canned beer
+G00977,"soda,whole milk,zwieback"
+G00978,"bottled water,chicken,fruit/vegetable juice,grapes,sliced cheese,whole milk,yogurt"
+G00979,soda
+G00980,butter milk
+G00981,"frankfurter,soda"
+G00982,brandy
+G00983,"onions,sausage"
+G00984,"baking powder,bottled water,newspapers,whole milk"
+G00985,"beverages,bottled water,cling film/bags,fruit/vegetable juice,pip fruit,shopping bags,soda"
+G00986,"citrus fruit,shopping bags"
+G00987,coffee
+G00988,"beef,berries,cat food,chocolate,coffee,dish cleaner,frozen fish,frozen potato products,mayonnaise,mustard,napkins,newspapers,oil,packaged fruit/vegetables,pork,soda,whole milk"
+G00989,"bottled water,finished products,popcorn,shopping bags,tropical fruit"
+G00990,"bottled water,domestic eggs,newspapers,pastry,sausage"
+G00991,"chicken,long life bakery product,shopping bags,spices,whole milk"
+G00992,"beef,brown bread,canned beer,canned fish,newspapers,red/blush wine,root vegetables,tropical fruit,yogurt"
+G00993,"canned beer,long life bakery product"
+G00994,"soft cheese,yogurt"
+G00995,pork
+G00996,"bottled water,white wine"
+G00997,"coffee,liquor (appetizer),pastry,sugar"
+G00998,red/blush wine
+G00999,whole milk
+G01000,"bottled beer,bottled water,butter milk,other vegetables"
+G01001,chocolate
+G01002,"fruit/vegetable juice,oil"
+G01003,"canned beer,newspapers,soda"
+G01004,liquor
+G01005,oil
+G01006,"frozen vegetables,other vegetables,whole milk"
+G01007,"dish cleaner,domestic eggs,other vegetables,pasta,pastry,pip fruit,soups,whole milk"
+G01008,"canned beer,misc. beverages,sausage,shopping bags,waffles"
+G01009,"bags,frozen potato products,frozen vegetables,fruit/vegetable juice,napkins,pastry,pip fruit,root vegetables"
+G01010,"bottled beer,frankfurter"
+G01011,"butter,curd,rubbing alcohol,whole milk"
+G01012,"candy,chocolate"
+G01013,"bottled water,potted plants,sausage,whipped/sour cream"
+G01014,"beef,berries,bottled beer,brown bread,citrus fruit,cling film/bags,fruit/vegetable juice,root vegetables,sausage,tropical fruit,white bread,whole milk"
+G01015,"brown bread,canned beer,other vegetables,whole milk"
+G01016,"bottled beer,brandy,chocolate,shopping bags,specialty chocolate,whisky"
+G01017,"frozen vegetables,meat,other vegetables,rolls/buns,sausage"
+G01018,"beverages,misc. beverages,rolls/buns,sausage,shopping bags,waffles"
+G01019,"candy,salty snack"
+G01020,"coffee,cooking chocolate,newspapers,whole milk"
+G01021,"bottled water,pastry,whipped/sour cream,whole milk"
+G01022,"pasta,sauces"
+G01023,"sausage,soda,specialty chocolate"
+G01024,onions
+G01025,"rolls/buns,tropical fruit"
+G01026,"dish cleaner,grapes,other vegetables,pastry"
+G01027,canned beer
+G01028,"chicken,frozen dessert,potted plants,soda,whipped/sour cream,yogurt"
+G01029,"cat food,finished products,shopping bags"
+G01030,"frankfurter,frozen vegetables,mustard,pickled vegetables,root vegetables,salty snack,sausage,sliced cheese,tropical fruit,whole milk"
+G01031,"bottled water,ice cream,soda"
+G01032,"brown bread,cream cheese,sausage,whole milk"
+G01033,"chocolate,other vegetables,rolls/buns,soda"
+G01034,"bottled water,canned beer,white wine"
+G01035,frozen meals
+G01036,"canned fish,pip fruit,ready soups,soda,whole milk"
+G01037,"cleaner,jam,salt,sparkling wine,yogurt"
+G01038,"chicken,cream cheese,rice"
+G01039,"brown bread,citrus fruit,pasta,yogurt"
+G01040,"cat food,curd cheese,frozen vegetables,pork,whole milk"
+G01041,"chocolate,soda"
+G01042,"rolls/buns,tropical fruit"
+G01043,"flower (seeds),long life bakery product,other vegetables,rolls/buns,whole milk"
+G01044,"curd,hamburger meat,packaged fruit/vegetables,pastry,whole milk,yogurt"
+G01045,"bottled beer,rolls/buns"
+G01046,"bottled water,soda"
+G01047,"cat food,other vegetables,rolls/buns,root vegetables,shopping bags,sliced cheese,whole milk"
+G01048,"butter,whipped/sour cream,yogurt"
+G01049,"newspapers,rolls/buns,whole milk"
+G01050,"UHT-milk,brown bread,butter milk,coffee,cream cheese,spread cheese"
+G01051,"bottled water,whole milk"
+G01052,"bottled beer,curd,other vegetables,root vegetables,specialty chocolate,turkey"
+G01053,"coffee,dessert,hamburger meat,pickled vegetables,shopping bags"
+G01054,"bottled water,misc. beverages"
+G01055,"frankfurter,other vegetables,red/blush wine,shopping bags"
+G01056,"Instant food products,brown bread,chicken,frozen potato products,fruit/vegetable juice,hamburger meat,nuts/prunes,other vegetables,pip fruit,pork,root vegetables,shopping bags,soda,spread cheese,whole milk"
+G01057,coffee
+G01058,"brown bread,margarine,rolls/buns,whole milk"
+G01059,chocolate
+G01060,"beef,berries,butter milk,citrus fruit,grapes,rolls/buns,sliced cheese,yogurt"
+G01061,"margarine,newspapers,rolls/buns"
+G01062,"berries,root vegetables,shopping bags,whipped/sour cream,whole milk"
+G01063,bottled water
+G01064,"bottled water,fruit/vegetable juice,misc. beverages,other vegetables,specialty cheese,whole milk,yogurt"
+G01065,"brown bread,dessert,detergent,kitchen towels,potted plants,sausage,shopping bags,sliced cheese"
+G01066,ham
+G01067,"brown bread,butter milk,pastry"
+G01068,"UHT-milk,candles,dessert,meat,napkins,rice,specialty bar"
+G01069,"beef,frozen vegetables,ice cream,other vegetables,rolls/buns,root vegetables,sugar"
+G01070,soda
+G01071,"cake bar,other vegetables"
+G01072,"canned beer,chocolate,pastry,tropical fruit"
+G01073,"beverages,fruit/vegetable juice,potted plants,rolls/buns,yogurt"
+G01074,"UHT-milk,berries,bottled water,grapes,other vegetables,pip fruit,red/blush wine,rolls/buns,soda,specialty bar,whole milk,zwieback"
+G01075,"bottled beer,bottled water,brown bread,curd,rolls/buns,seasonal products,tropical fruit,yogurt"
+G01076,"long life bakery product,root vegetables,whole milk"
+G01077,"beef,detergent,flower (seeds),soda"
+G01078,"Instant food products,baking powder,butter,canned fish,dessert,frozen dessert,frozen vegetables,fruit/vegetable juice,ice cream,newspapers,other vegetables,rolls/buns,root vegetables,shopping bags,sliced cheese,tropical fruit"
+G01079,"berries,bottled water,butter,citrus fruit,hygiene articles,napkins,other vegetables,root vegetables,rubbing alcohol,tropical fruit,whole milk"
+G01080,"berries,packaged fruit/vegetables,sausage,specialty fat"
+G01081,"beverages,other vegetables,red/blush wine,rolls/buns,sausage,shopping bags,specialty chocolate"
+G01082,"beef,pastry,sausage,whole milk"
+G01083,"fish,whole milk"
+G01084,"beef,citrus fruit,curd,detergent,margarine,newspapers,oil,rolls/buns,specialty bar"
+G01085,"candles,citrus fruit,dessert,dishes,pork,sausage,white bread"
+G01086,bottled beer
+G01087,canned beer
+G01088,"margarine,pastry,pip fruit"
+G01089,"long life bakery product,sausage"
+G01090,"cream cheese,flour,napkins,newspapers,pip fruit,root vegetables,sugar,turkey,yogurt"
+G01091,"bottled beer,bottled water,chicken,chocolate,fruit/vegetable juice,grapes,napkins,rolls/buns,whole milk,yogurt"
+G01092,"baking powder,beef,citrus fruit,cream cheese,detergent,other vegetables,rice,rolls/buns,root vegetables,tropical fruit,vinegar,whipped/sour cream,whole milk"
+G01093,"cat food,citrus fruit,curd,herbs,other vegetables,pip fruit,root vegetables,sausage,shopping bags,soft cheese,yogurt"
+G01094,"beef,butter,candy,chicken,chocolate marshmallow,cream cheese,frozen fruits,frozen vegetables,long life bakery product,other vegetables,pastry,pork,processed cheese,soda,soft cheese,sugar,waffles,whipped/sour cream,whole milk"
+G01095,"cat food,curd,sausage,whole milk"
+G01096,"chocolate,soda"
+G01097,"bottled water,chicken,margarine,rolls/buns,root vegetables"
+G01098,"cream cheese,curd,domestic eggs,misc. beverages,napkins,other vegetables,root vegetables,whole milk"
+G01099,"bottled water,curd,kitchen towels,newspapers,other vegetables,pip fruit,root vegetables,salty snack,tea,tropical fruit,whole milk,yogurt"
+G01100,"UHT-milk,berries,bottled water,butter,domestic eggs,margarine,newspapers,other vegetables,root vegetables,salty snack,soda,tropical fruit,yogurt"
+G01101,"UHT-milk,rolls/buns,sausage,whole milk,yogurt"
+G01102,white wine
+G01103,"UHT-milk,chicken,coffee,cream cheese,curd,dishes,margarine,salty snack,waffles"
+G01104,"berries,bottled water,other vegetables,root vegetables,shopping bags,tropical fruit"
+G01105,"bottled beer,soda"
+G01106,"pastry,pip fruit,tropical fruit,whole milk"
+G01107,meat
+G01108,"canned fish,coffee,frozen meals,ham,instant coffee,rolls/buns"
+G01109,"cake bar,canned beer,dessert,ice cream,misc. beverages,whole milk"
+G01110,"bottled water,chewing gum,margarine,yogurt"
+G01111,"detergent,rolls/buns,soda"
+G01112,"beef,berries,chicken,other vegetables,pork,rolls/buns,whole milk"
+G01113,canned beer
+G01114,"frozen meals,soda,yogurt"
+G01115,rolls/buns
+G01116,"UHT-milk,bottled water,brown bread,curd,newspapers,other vegetables,shopping bags,yogurt"
+G01117,"bottled water,yogurt"
+G01118,"bottled water,curd,hard cheese,whole milk"
+G01119,"beef,specialty chocolate"
+G01120,"hard cheese,sliced cheese"
+G01121,"bottled water,packaged fruit/vegetables"
+G01122,"bottled water,canned beer,white wine"
+G01123,"cream cheese,liver loaf,rolls/buns,salt,sausage,whole milk"
+G01124,canned beer
+G01125,"salty snack,specialty chocolate"
+G01126,"beef,berries,beverages,frankfurter,frozen fish,other vegetables,rolls/buns,root vegetables,sausage,soft cheese,specialty cheese,tropical fruit,whole milk,yogurt"
+G01127,"beef,cream cheese,frankfurter,grapes,onions,other vegetables,semi-finished bread,tropical fruit,vinegar,whipped/sour cream,whole milk"
+G01128,"rolls/buns,salt,whole milk"
+G01129,"cake bar,cream cheese,curd,semi-finished bread,shopping bags,specialty bar,zwieback"
+G01130,"frozen meals,specialty bar"
+G01131,"chewing gum,other vegetables,tropical fruit,yogurt"
+G01132,"hard cheese,misc. beverages,sausage,whole milk"
+G01133,bottled water
+G01134,"flour,oil,pip fruit,rolls/buns,sausage,soda,whole milk"
+G01135,"berries,butter milk,chocolate,cling film/bags,cream cheese,ham,hygiene articles,mayonnaise,onions,pastry,semi-finished bread,specialty chocolate,whipped/sour cream,whole milk,yogurt"
+G01136,coffee
+G01137,"citrus fruit,other vegetables,spread cheese"
+G01138,"bottled water,specialty chocolate"
+G01139,"cream cheese,dessert,dishes,other vegetables,sugar,whole milk"
+G01140,"rolls/buns,soda"
+G01141,"dessert,domestic eggs,napkins,other vegetables,pastry,sausage"
+G01142,"beef,newspapers,other vegetables"
+G01143,"make up remover,napkins,pork,white bread"
+G01144,"cream cheese,margarine,mayonnaise,rolls/buns,sausage,soda"
+G01145,"bottled beer,cat food,pastry,pet care,pip fruit,root vegetables,sausage,tropical fruit,whipped/sour cream"
+G01146,"whole milk,yogurt"
+G01147,"brown bread,dishes,other vegetables,pastry,pork,rolls/buns,sugar,whipped/sour cream"
+G01148,"beef,cat food,dishes,napkins,newspapers,rolls/buns,yogurt"
+G01149,"dishes,domestic eggs,other vegetables,whole milk"
+G01150,pastry
+G01151,"chocolate,popcorn,salty snack,waffles,zwieback"
+G01152,"brandy,dish cleaner,dishes,liquor,liquor (appetizer),long life bakery product,napkins,shopping bags"
+G01153,"bottled water,canned beer,hygiene articles"
+G01154,"canned beer,sausage,shopping bags"
+G01155,"beverages,bottled water,misc. beverages"
+G01156,"Instant food products,kitchen towels,meat,other vegetables,pastry,pork,sliced cheese,sugar,whole milk"
+G01157,"bottled water,brown bread,butter,fruit/vegetable juice,long life bakery product,newspapers,soda,whole milk,yogurt"
+G01158,"cat food,root vegetables,sugar"
+G01159,"misc. beverages,napkins"
+G01160,"bottled beer,frankfurter,mustard,pastry,rolls/buns,root vegetables,shopping bags"
+G01161,"butter milk,dish cleaner,frozen vegetables,hygiene articles,napkins,pastry,root vegetables"
+G01162,"beef,cream,dental care,domestic eggs,grapes,hard cheese,mustard,nuts/prunes,onions,other vegetables,pastry,rolls/buns,root vegetables,shopping bags,sliced cheese,soft cheese,specialty bar,specialty chocolate"
+G01163,"abrasive cleaner,bathroom cleaner,berries,bottled beer,citrus fruit,coffee,condensed milk,curd cheese,fruit/vegetable juice,napkins,oil,other vegetables,pasta,roll products,root vegetables,sausage,soda,tropical fruit"
+G01164,canned beer
+G01165,"citrus fruit,hygiene articles,softener,whole milk,yogurt"
+G01166,"beverages,newspapers,pastry,whole milk"
+G01167,beef
+G01168,popcorn
+G01169,"berries,cat food,chocolate,yogurt"
+G01170,"margarine,pork,rolls/buns,tropical fruit,whole milk"
+G01171,"bottled water,flower (seeds),pork,rum,white wine"
+G01172,"margarine,other vegetables,red/blush wine,soft cheese,specialty cheese"
+G01173,"napkins,other vegetables,tropical fruit,waffles"
+G01174,"pastry,waffles,whole milk,yogurt"
+G01175,"bottled water,other vegetables,specialty cheese,yogurt"
+G01176,"canned beer,shopping bags,soda"
+G01177,"candy,coffee,soft cheese"
+G01178,"bottled beer,grapes,other vegetables,popcorn,tropical fruit"
+G01179,"bottled water,processed cheese,soda"
+G01180,"herbs,mayonnaise,pip fruit,processed cheese,root vegetables,rum,sausage,soda,whole milk"
+G01181,"newspapers,pastry"
+G01182,"chewing gum,other vegetables,white bread,whole milk"
+G01183,"beef,sliced cheese,whole milk"
+G01184,"liver loaf,other vegetables,tropical fruit"
+G01185,beef
+G01186,specialty chocolate
+G01187,"butter milk,chewing gum,detergent,ice cream,long life bakery product"
+G01188,"UHT-milk,bottled water,butter,curd,hard cheese,long life bakery product,other vegetables,rolls/buns,root vegetables,whipped/sour cream"
+G01189,seasonal products
+G01190,"brown bread,whole milk"
+G01191,ice cream
+G01192,"butter milk,cream cheese,dessert,other vegetables,pickled vegetables,whole milk,yogurt"
+G01193,"brown bread,margarine,root vegetables,whole milk"
+G01194,"canned beer,margarine,other vegetables,root vegetables,spread cheese"
+G01195,"chocolate,dessert,flower (seeds),mayonnaise,oil,packaged fruit/vegetables,shopping bags,soda,waffles"
+G01196,"candy,cream cheese,ham,processed cheese,tropical fruit,white bread"
+G01197,"newspapers,nuts/prunes,pork,rolls/buns,tropical fruit"
+G01198,"bottled water,dishes,yogurt"
+G01199,"ice cream,long life bakery product,napkins,soda,specialty chocolate,yogurt"
+G01200,"berries,domestic eggs,hard cheese,margarine,processed cheese,rolls/buns,sugar,waffles,white bread,whole milk"
+G01201,bottled water
+G01202,"baking powder,citrus fruit,flour,pip fruit,sausage,tropical fruit"
+G01203,"misc. beverages,pip fruit"
+G01204,photo/film
+G01205,rolls/buns
+G01206,"bottled water,candy,canned beer"
+G01207,"fruit/vegetable juice,soda"
+G01208,"canned beer,chocolate,soda"
+G01209,"other vegetables,root vegetables,yogurt"
+G01210,bottled beer
+G01211,"condensed milk,frozen vegetables,rolls/buns,root vegetables,white bread,whole milk"
+G01212,"beverages,domestic eggs,pip fruit,root vegetables,soda,sweet spreads,tropical fruit,white bread,whole milk,yogurt"
+G01213,canned beer
+G01214,"canned beer,shopping bags"
+G01215,"bottled beer,canned beer"
+G01216,canned beer
+G01217,"brown bread,canned beer,packaged fruit/vegetables"
+G01218,"berries,coffee"
+G01219,brown bread
+G01220,"seasonal products,turkey"
+G01221,packaged fruit/vegetables
+G01222,whole milk
+G01223,"mustard,rolls/buns,tropical fruit"
+G01224,"brown bread,candy,chicken,curd,frozen dessert,frozen vegetables,long life bakery product,margarine,packaged fruit/vegetables,rolls/buns,soda,specialty chocolate,whipped/sour cream,white bread,whole milk"
+G01225,bottled beer
+G01226,"cat food,chocolate,citrus fruit,domestic eggs,hamburger meat,other vegetables,pork,rolls/buns,sausage,soft cheese,sugar,whole milk"
+G01227,"UHT-milk,pastry,pip fruit,rolls/buns,salt,tropical fruit"
+G01228,"berries,cake bar,condensed milk,curd,fish,instant coffee,long life bakery product,napkins,pip fruit,tropical fruit,whipped/sour cream,whole milk,yogurt"
+G01229,"root vegetables,semi-finished bread,specialty bar"
+G01230,root vegetables
+G01231,"bottled water,frozen potato products,fruit/vegetable juice,margarine,salty snack,whole milk,yogurt"
+G01232,abrasive cleaner
+G01233,soda
+G01234,"butter,chewing gum,curd,frozen vegetables,margarine,napkins,newspapers,pork,sugar"
+G01235,"bottled beer,misc. beverages,white wine"
+G01236,"Instant food products,bottled water,domestic eggs,frankfurter,other vegetables,pastry,rolls/buns,root vegetables,soups"
+G01237,"candles,chewing gum,other vegetables,rolls/buns,root vegetables,whole milk,yogurt"
+G01238,"fruit/vegetable juice,onions"
+G01239,"pastry,shopping bags,waffles"
+G01240,whole milk
+G01241,"beef,fruit/vegetable juice,margarine,napkins,onions,pip fruit,soda,specialty fat,whole milk"
+G01242,pastry
+G01243,"butter milk,canned vegetables,chicken,dessert,flour,frankfurter,hard cheese,male cosmetics,newspapers,other vegetables,pasta,pastry,root vegetables,semi-finished bread,shopping bags,sliced cheese,specialty chocolate,whipped/sour cream,whole milk,yogurt"
+G01244,chocolate
+G01245,"butter milk,specialty bar,whole milk"
+G01246,"cream cheese,dessert,waffles"
+G01247,"shopping bags,soda"
+G01248,"butter,fruit/vegetable juice,misc. beverages,sliced cheese"
+G01249,"bottled water,curd,organic sausage,pork,root vegetables"
+G01250,"fruit/vegetable juice,whole milk"
+G01251,"UHT-milk,baking powder"
+G01252,"ice cream,soft cheese"
+G01253,"coffee,dental care,other vegetables,soda"
+G01254,"other vegetables,root vegetables,whole milk"
+G01255,"bottled water,condensed milk,dessert,fruit/vegetable juice,hard cheese,other vegetables,sausage,shopping bags,spread cheese,yogurt"
+G01256,"bottled water,napkins,soda"
+G01257,"cat food,soda,specialty chocolate"
+G01258,"bottled water,citrus fruit,frankfurter,other vegetables,rolls/buns,root vegetables,sausage,soft cheese,spread cheese,yogurt"
+G01259,"canned beer,other vegetables,pet care,salty snack,soda,whole milk"
+G01260,"butter milk,frozen meals,ice cream,other vegetables,pastry"
+G01261,"bottled beer,bottled water,soda,white bread"
+G01262,"beef,ice cream,newspapers,pork,rolls/buns"
+G01263,beef
+G01264,"frozen meals,soda,yogurt"
+G01265,"bottled water,white wine,yogurt"
+G01266,"pork,root vegetables,whipped/sour cream,whole milk"
+G01267,"butter milk,whole milk"
+G01268,"canned beer,coffee,liquor,red/blush wine,sausage,shopping bags,sparkling wine"
+G01269,cat food
+G01270,"chicken,long life bakery product,salty snack,whole milk"
+G01271,"Instant food products,bottled beer,brown bread,butter,citrus fruit,hamburger meat,meat,newspapers,pip fruit,rolls/buns,specialty cheese,specialty chocolate,turkey,whole milk,yogurt"
+G01272,"beef,brown bread,cat food,dessert,domestic eggs,fruit/vegetable juice,herbs,mayonnaise,other vegetables,soda,sweet spreads,whipped/sour cream,whole milk,yogurt"
+G01273,"fruit/vegetable juice,margarine,red/blush wine"
+G01274,"bottled beer,whole milk"
+G01275,other vegetables
+G01276,"coffee,domestic eggs,napkins,newspapers,sausage,shopping bags,sugar,whole milk"
+G01277,"rolls/buns,semi-finished bread,whole milk"
+G01278,"butter,citrus fruit,curd,soft cheese,whole milk,yogurt"
+G01279,brown bread
+G01280,"sugar,whipped/sour cream,whole milk,yogurt"
+G01281,"hard cheese,pastry,sausage"
+G01282,hamburger meat
+G01283,"bottled water,cling film/bags,coffee"
+G01284,"berries,dessert,frozen fish,frozen potato products,other vegetables,red/blush wine,sausage,seasonal products,tropical fruit"
+G01285,"bottled water,cat food,curd,meat,pork,rolls/buns,soda,tropical fruit,whole milk"
+G01286,"flower (seeds),margarine"
+G01287,whole milk
+G01288,fruit/vegetable juice
+G01289,"bottled water,candy,fruit/vegetable juice,pickled vegetables,whole milk"
+G01290,"brown bread,other vegetables,pastry,pork,sugar,whole milk"
+G01291,"chocolate,newspapers,shopping bags,soda,specialty chocolate"
+G01292,"bottled beer,rolls/buns,sausage"
+G01293,"margarine,yogurt"
+G01294,"frankfurter,whole milk"
+G01295,soda
+G01296,"beef,citrus fruit,curd,fruit/vegetable juice,hard cheese,onions,rolls/buns,root vegetables"
+G01297,"brown bread,butter,candy,chicken,herbs,margarine,other vegetables,pastry"
+G01298,bottled beer
+G01299,soda
+G01300,"canned beer,soda"
+G01301,coffee
+G01302,"dessert,onions,other vegetables,pip fruit,pork,whisky,whole milk,yogurt"
+G01303,"citrus fruit,snack products,whole milk"
+G01304,pastry
+G01305,"baking powder,beef,cream cheese,domestic eggs,frankfurter,other vegetables,salty snack,shopping bags"
+G01306,"detergent,liver loaf,other vegetables,pastry,processed cheese,root vegetables,sugar"
+G01307,"bottled water,curd,hygiene articles,pip fruit,rolls/buns,sausage,sliced cheese,whole milk,yogurt"
+G01308,pastry
+G01309,"canned beer,rolls/buns,soda"
+G01310,"canned vegetables,citrus fruit,other vegetables,pip fruit"
+G01311,"domestic eggs,ham,hard cheese,margarine,other vegetables,pip fruit,root vegetables,whipped/sour cream,whole milk"
+G01312,"abrasive cleaner,napkins"
+G01313,bottled water
+G01314,"butter,hygiene articles,pork,soda"
+G01315,"coffee,potted plants"
+G01316,"fruit/vegetable juice,hard cheese,long life bakery product,meat,other vegetables,whole milk"
+G01317,canned beer
+G01318,"sausage,white bread"
+G01319,"cake bar,cat food,chewing gum,cream cheese,dessert,frankfurter,frozen meals,other vegetables,pip fruit,pork,salty snack,seasonal products,specialty bar,tropical fruit,whipped/sour cream,whole milk"
+G01320,"pastry,whole milk"
+G01321,"coffee,liquor (appetizer),pastry,red/blush wine,shopping bags"
+G01322,"berries,flour,soda,sugar,whole milk"
+G01323,"photo/film,specialty chocolate"
+G01324,"hamburger meat,other vegetables"
+G01325,dog food
+G01326,"candy,cat food,soda"
+G01327,"meat,rolls/buns,specialty chocolate"
+G01328,"flower (seeds),honey"
+G01329,"coffee,tea"
+G01330,"detergent,dish cleaner,flower soil/fertilizer,processed cheese,rolls/buns"
+G01331,fruit/vegetable juice
+G01332,soda
+G01333,"bottled water,domestic eggs,meat,whole milk"
+G01334,"beverages,rolls/buns"
+G01335,"red/blush wine,sausage,shopping bags,white wine,yogurt"
+G01336,"citrus fruit,curd,hamburger meat,misc. beverages,other vegetables,whole milk,yogurt"
+G01337,bottled water
+G01338,"bottled water,detergent,frankfurter,margarine,soda,whole milk"
+G01339,"bottled beer,liquor,liquor (appetizer),long life bakery product"
+G01340,"pastry,pork,sausage,whole milk"
+G01341,herbs
+G01342,"hamburger meat,newspapers,other vegetables,salty snack,sauces,soda"
+G01343,canned beer
+G01344,rolls/buns
+G01345,"beef,citrus fruit,condensed milk,cream cheese,dish cleaner,dishes,hygiene articles,pip fruit,shopping bags,white bread,yogurt"
+G01346,"light bulbs,specialty chocolate"
+G01347,"chicken,chocolate,chocolate marshmallow,frozen vegetables,shopping bags"
+G01348,tropical fruit
+G01349,"bottled water,chicken,frankfurter,frozen vegetables,fruit/vegetable juice,liver loaf,long life bakery product,pork,root vegetables,salty snack,sausage,sliced cheese,whipped/sour cream,whole milk"
+G01350,"beef,newspapers,root vegetables,waffles"
+G01351,"fruit/vegetable juice,pastry,tropical fruit"
+G01352,"domestic eggs,root vegetables,white bread"
+G01353,"butter,candles,chicken,pork"
+G01354,"bottled beer,bottled water,brown bread,flower (seeds),hamburger meat,margarine,other vegetables,pork,whole milk"
+G01355,waffles
+G01356,"beverages,rolls/buns"
+G01357,soda
+G01358,"butter milk,cream cheese,curd,other vegetables,pastry,rolls/buns,tropical fruit,whipped/sour cream,whole milk,yogurt"
+G01359,"other vegetables,whole milk,yogurt"
+G01360,"newspapers,rolls/buns,snack products,soda"
+G01361,"coffee,frankfurter,hygiene articles,other vegetables,pastry,pip fruit,rolls/buns,soda,spread cheese,waffles,white bread,yogurt"
+G01362,"bottled water,candy,canned fruit,citrus fruit,female sanitary products,grapes,margarine,misc. beverages,rolls/buns,shopping bags,soda,tropical fruit,yogurt"
+G01363,soda
+G01364,"bottled water,potted plants,whole milk"
+G01365,"citrus fruit,curd,dessert,domestic eggs,margarine,mayonnaise,potted plants,sugar,tropical fruit,whole milk"
+G01366,"butter,chicken,white bread"
+G01367,"coffee,frozen meals,frozen vegetables,instant coffee,pickled vegetables,sliced cheese,yogurt"
+G01368,"butter,cling film/bags,oil"
+G01369,"pasta,popcorn"
+G01370,"canned beer,pastry"
+G01371,"Instant food products,butter,curd,hamburger meat,pastry,processed cheese,sausage,shopping bags,whole milk"
+G01372,"brown bread,coffee,hard cheese,soda,whole milk"
+G01373,"butter,flower (seeds),other vegetables,rolls/buns"
+G01374,"citrus fruit,cleaner,coffee,cream cheese,curd,detergent,long life bakery product,napkins,newspapers,oil,other vegetables,pastry,vinegar,whipped/sour cream,whole milk,yogurt"
+G01375,"brown bread,ham,hygiene articles,oil,other vegetables,sugar,whipped/sour cream,whole milk"
+G01376,"beef,coffee,curd,frozen dessert,frozen vegetables,newspapers,rolls/buns,shopping bags"
+G01377,soda
+G01378,processed cheese
+G01379,"bottled beer,ham,long life bakery product,mustard,other vegetables,root vegetables,rum,sausage,sliced cheese,soft cheese,specialty vegetables"
+G01380,soda
+G01381,"baking powder,brown bread,citrus fruit,cream cheese,domestic eggs,margarine,other vegetables,pip fruit,root vegetables,waffles,whole milk"
+G01382,soda
+G01383,"house keeping products,long life bakery product"
+G01384,"pastry,pip fruit,salad dressing,turkey"
+G01385,"bottled water,pork"
+G01386,"citrus fruit,honey,rolls/buns,tropical fruit,whole milk"
+G01387,"frankfurter,frozen fish,frozen vegetables,margarine,newspapers,pork,tropical fruit,whipped/sour cream,whole milk"
+G01388,"butter,chicken,chocolate,hamburger meat,long life bakery product,onions,other vegetables,pip fruit,whipped/sour cream,white bread,whole milk,yogurt"
+G01389,"frankfurter,frozen meals,semi-finished bread,shopping bags"
+G01390,shopping bags
+G01391,packaged fruit/vegetables
+G01392,"fruit/vegetable juice,misc. beverages,rolls/buns,sausage"
+G01393,canned beer
+G01394,"UHT-milk,beverages,butter,coffee,dessert,frozen vegetables,onions,other vegetables,pork,rolls/buns,shopping bags,specialty cheese"
+G01395,"cat food,newspapers,shopping bags"
+G01396,"long life bakery product,yogurt"
+G01397,"bottled beer,cat food,citrus fruit,flour,margarine,mustard,newspapers,nut snack,rolls/buns,shopping bags,soda,sugar"
+G01398,"domestic eggs,yogurt"
+G01399,newspapers
+G01400,soda
+G01401,"bottled water,chicken,frankfurter,instant coffee,napkins,other vegetables,pork,rolls/buns,soft cheese,whipped/sour cream,yogurt"
+G01402,"curd,dessert,long life bakery product,shopping bags,white bread,yogurt"
+G01403,"beverages,bottled water,chewing gum,chocolate marshmallow,citrus fruit,domestic eggs,rolls/buns"
+G01404,"red/blush wine,specialty chocolate"
+G01405,"bottled beer,brown bread,frankfurter,margarine,meat,other vegetables,sausage,turkey,whipped/sour cream"
+G01406,"berries,other vegetables,whipped/sour cream,yogurt"
+G01407,"cake bar,chocolate,detergent,frankfurter,frozen meals,frozen potato products,frozen vegetables,grapes,house keeping products,misc. beverages,other vegetables,pastry,pickled vegetables,root vegetables,salty snack,soda,sweet spreads,tropical fruit,turkey,whole milk"
+G01408,soda
+G01409,"frozen vegetables,ice cream,other vegetables"
+G01410,"bottled water,cling film/bags,condensed milk,margarine,rolls/buns,sliced cheese,soda,yogurt"
+G01411,"rolls/buns,sausage,soda"
+G01412,"beverages,bottled beer,frozen vegetables,fruit/vegetable juice,other vegetables,root vegetables,soft cheese,whole milk,yogurt"
+G01413,frozen meals
+G01414,coffee
+G01415,"baking powder,chocolate,specialty cheese,waffles"
+G01416,rolls/buns
+G01417,"other vegetables,packaged fruit/vegetables,sausage,whole milk,yogurt"
+G01418,"chicken,citrus fruit,other vegetables"
+G01419,"canned beer,fruit/vegetable juice,long life bakery product,rolls/buns,shopping bags,soda,white wine"
+G01420,"fruit/vegetable juice,margarine"
+G01421,root vegetables
+G01422,soda
+G01423,"rolls/buns,whole milk"
+G01424,"bottled water,cat food,citrus fruit,frankfurter,onions,other vegetables,packaged fruit/vegetables,pork,root vegetables"
+G01425,"beef,bottled beer,bottled water,brown bread,canned beer,hamburger meat,other vegetables,rolls/buns,soda"
+G01426,misc. beverages
+G01427,"bottled water,citrus fruit"
+G01428,"baking powder,bottled water,butter,chocolate,cooking chocolate,dog food,domestic eggs,frozen dessert,frozen meals,fruit/vegetable juice,hard cheese,long life bakery product,margarine,meat,mustard,oil,onions,other vegetables,rice,root vegetables,rum,salt,sliced cheese,tropical fruit,turkey,whipped/sour cream,white bread,whole milk,yogurt"
+G01429,"UHT-milk,cream cheese,processed cheese,sugar,tropical fruit,white bread,yogurt"
+G01430,"flour,herbs,meat,onions,other vegetables,root vegetables,seasonal products,soda,whole milk"
+G01431,bottled beer
+G01432,"candles,pastry"
+G01433,"citrus fruit,cream cheese,fruit/vegetable juice,grapes,margarine,pip fruit,semi-finished bread,shopping bags,specialty bar,tropical fruit,turkey"
+G01434,"citrus fruit,coffee,tropical fruit,whole milk"
+G01435,"frozen vegetables,whole milk"
+G01436,"frankfurter,frozen fish,pork,root vegetables,soda,whole milk,yogurt"
+G01437,"beef,canned vegetables,citrus fruit,margarine,mustard,napkins,specialty fat,tropical fruit,whole milk,yogurt"
+G01438,"pastry,soda"
+G01439,"beef,flour,pastry,pickled vegetables,whole milk"
+G01440,"newspapers,whole milk"
+G01441,"UHT-milk,bottled beer,bottled water,chicken,pip fruit,shopping bags"
+G01442,"butter,ice cream,newspapers,onions,other vegetables,pork,root vegetables,semi-finished bread,sliced cheese,soda,soft cheese,tropical fruit,whipped/sour cream,whole milk"
+G01443,"dessert,fruit/vegetable juice,misc. beverages,popcorn,shopping bags"
+G01444,coffee
+G01445,"beef,pork"
+G01446,"bottled water,brandy,condensed milk,pickled vegetables,rolls/buns,yogurt"
+G01447,"candles,oil,whole milk"
+G01448,"canned beer,cat food"
+G01449,bottled beer
+G01450,"domestic eggs,specialty chocolate"
+G01451,"baking powder,beef,grapes,other vegetables,pork,soda"
+G01452,"other vegetables,specialty cheese,whole milk"
+G01453,"bottled beer,bottled water,napkins"
+G01454,"grapes,pip fruit,tropical fruit,whole milk"
+G01455,"frozen fish,napkins,popcorn,salty snack,sausage,semi-finished bread"
+G01456,"brown bread,canned beer,red/blush wine,spread cheese"
+G01457,"frozen meals,hamburger meat,pasta,rolls/buns,root vegetables,tropical fruit,waffles,whole milk"
+G01458,"bottled water,light bulbs,pork,sugar,tropical fruit,yogurt"
+G01459,"canned beer,domestic eggs,frozen vegetables,liquor,other vegetables,shopping bags,soda"
+G01460,"margarine,sausage,shopping bags"
+G01461,"bottled water,citrus fruit,margarine,rice,soft cheese,soups,sugar,whole milk"
+G01462,"bottled water,liquor (appetizer),other vegetables,whole milk,yogurt"
+G01463,"herbs,potted plants"
+G01464,"brown bread,specialty bar,tropical fruit"
+G01465,"brown bread,other vegetables,rolls/buns"
+G01466,"candy,salty snack"
+G01467,"canned vegetables,dog food,hard cheese,rolls/buns,sausage"
+G01468,"ham,long life bakery product,napkins,newspapers,rolls/buns,sausage,spread cheese,tropical fruit,whole milk,yogurt,zwieback"
+G01469,"butter,fruit/vegetable juice,other vegetables,sausage,whole milk"
+G01470,"bottled beer,candy,dessert"
+G01471,"chocolate,cream cheese,napkins,oil,other vegetables,pork,root vegetables,whole milk"
+G01472,"rolls/buns,sausage,soda"
+G01473,"chocolate,detergent,frankfurter,other vegetables,rolls/buns,soda,white bread,white wine"
+G01474,"beef,candy,citrus fruit,coffee,finished products,frozen potato products,pastry,soups,yogurt"
+G01475,bags
+G01476,"rolls/buns,shopping bags,soda,waffles"
+G01477,"brandy,detergent,onions,rolls/buns,root vegetables,sausage,yogurt"
+G01478,"sausage,whole milk"
+G01479,"beef,pudding powder,root vegetables,sweet spreads,whole milk,yogurt"
+G01480,"newspapers,other vegetables,tropical fruit"
+G01481,"beef,berries,bottled beer,chocolate,citrus fruit,dessert,flour,napkins,newspapers,other vegetables,pickled vegetables,pip fruit,rolls/buns,root vegetables,sliced cheese,soda,sugar,tea,tropical fruit,whole milk"
+G01482,"butter milk,coffee"
+G01483,"other vegetables,tropical fruit"
+G01484,"shopping bags,whole milk"
+G01485,soda
+G01486,"dish cleaner,napkins,pip fruit"
+G01487,"chicken,whole milk"
+G01488,"bottled water,fruit/vegetable juice,white wine"
+G01489,"brown bread,butter milk,cream cheese,domestic eggs,pip fruit,rolls/buns,whole milk"
+G01490,"baking powder,flower (seeds),newspapers"
+G01491,"brown bread,butter,citrus fruit,cleaner,frozen vegetables,fruit/vegetable juice,other vegetables,rolls/buns,whole milk"
+G01492,"berries,hamburger meat,other vegetables"
+G01493,"butter milk,rolls/buns,sausage,soda"
+G01494,"beef,fruit/vegetable juice,margarine,other vegetables,pork,whole milk,yogurt"
+G01495,"beef,other vegetables,whole milk,yogurt"
+G01496,"curd,rolls/buns"
+G01497,"frankfurter,rolls/buns,salt,whole milk"
+G01498,"onions,tropical fruit,white wine"
+G01499,pet care
+G01500,"other vegetables,root vegetables,sparkling wine,white bread"
+G01501,"beef,bottled water,citrus fruit,cling film/bags,condensed milk,other vegetables,processed cheese,soda,tropical fruit"
+G01502,"brown bread,chicken,dog food,frozen vegetables,sugar,whole milk"
+G01503,bottled water
+G01504,"other vegetables,specialty cheese"
+G01505,"dish cleaner,napkins"
+G01506,"canned fruit,chicken,frozen vegetables,hygiene articles,margarine,pickled vegetables,processed cheese,rice,rolls/buns,sausage,sugar,whole milk"
+G01507,"brown bread,margarine,other vegetables,sauces,sweet spreads,tropical fruit,waffles,whole milk"
+G01508,"brown bread,potted plants,rolls/buns,salty snack,yogurt"
+G01509,canned beer
+G01510,"misc. beverages,shopping bags,soda,waffles"
+G01511,"bottled beer,coffee,misc. beverages"
+G01512,canned beer
+G01513,"beverages,pork"
+G01514,"butter milk,curd,liquor (appetizer),newspapers,onions,other vegetables,pork,rolls/buns,salty snack,waffles,whipped/sour cream,whole milk"
+G01515,"berries,whipped/sour cream,yogurt"
+G01516,"curd,yogurt"
+G01517,"Instant food products,chocolate,frankfurter,hamburger meat,other vegetables,pastry,pip fruit,pork,rolls/buns,waffles,white bread,whole milk"
+G01518,"white wine,yogurt"
+G01519,"dog food,frozen meals,pastry,pip fruit,processed cheese,sausage,semi-finished bread,syrup"
+G01520,"butter,coffee,cream cheese,pork,potted plants,soft cheese,whole milk,yogurt"
+G01521,frozen meals
+G01522,semi-finished bread
+G01523,"UHT-milk,berries,butter,curd,domestic eggs,hard cheese,other vegetables,rolls/buns,tropical fruit"
+G01524,"frankfurter,pastry,rolls/buns"
+G01525,coffee
+G01526,soda
+G01527,"fruit/vegetable juice,pasta,pork,whole milk"
+G01528,"bottled beer,chewing gum,dishes,frankfurter,oil,other vegetables,pickled vegetables,rolls/buns,root vegetables,sausage"
+G01529,cleaner
+G01530,"newspapers,pastry,pork,sugar,whole milk"
+G01531,"other vegetables,root vegetables,sparkling wine,white bread"
+G01532,misc. beverages
+G01533,"candy,other vegetables,root vegetables,sausage,soda,whole milk"
+G01534,bottled beer
+G01535,sugar
+G01536,"onions,pip fruit,whole milk"
+G01537,whole milk
+G01538,misc. beverages
+G01539,male cosmetics
+G01540,"berries,domestic eggs,rolls/buns,yogurt"
+G01541,yogurt
+G01542,"curd,onions,other vegetables,pickled vegetables,root vegetables,specialty vegetables,whipped/sour cream"
+G01543,"beef,citrus fruit,cream cheese,margarine,vinegar"
+G01544,"bottled beer,chicken,frozen vegetables"
+G01545,bottled beer
+G01546,"ham,rolls/buns,sausage,soda,white wine"
+G01547,"baking powder,brown bread,candy,curd cheese,finished products,other vegetables,pastry,potato products,seasonal products,soda,specialty chocolate,whole milk,yogurt"
+G01548,"beverages,bottled water,fruit/vegetable juice,rolls/buns,whole milk,yogurt"
+G01549,"citrus fruit,dessert,other vegetables,soda,whipped/sour cream"
+G01550,"berries,brown bread,chocolate,citrus fruit,finished products,fruit/vegetable juice,grapes,other vegetables,pastry,potato products,potted plants,root vegetables,shopping bags,spread cheese,tropical fruit,whole milk"
+G01551,"bottled beer,pasta,rolls/buns"
+G01552,rolls/buns
+G01553,"fruit/vegetable juice,rolls/buns"
+G01554,canned beer
+G01555,"beef,bottled beer,butter,canned fish,chewing gum,cream cheese,curd,decalcifier,domestic eggs,frankfurter,frozen vegetables,hamburger meat,hygiene articles,ketchup,meat spreads,mustard,other vegetables,pork,rolls/buns,sugar,whipped/sour cream,whole milk,yogurt"
+G01556,"beef,coffee,dental care,frozen potato products,hygiene articles,margarine,newspapers,oil,other vegetables,rolls/buns,whole milk"
+G01557,"fruit/vegetable juice,rolls/buns,sausage,sliced cheese"
+G01558,"cling film/bags,flower (seeds),frankfurter,frozen fish,frozen vegetables,house keeping products,shopping bags,whole milk"
+G01559,"frozen meals,napkins,newspapers,waffles,whole milk,yogurt"
+G01560,"Instant food products,bottled beer,butter,hamburger meat,hard cheese,other vegetables,soda,specialty bar,tea,tropical fruit,whipped/sour cream,white bread,whole milk,yogurt"
+G01561,"bottled beer,bottled water,napkins,other vegetables,tropical fruit"
+G01562,"beverages,frankfurter,other vegetables,pip fruit,pork,tropical fruit,whipped/sour cream,white bread"
+G01563,"butter,curd,hygiene articles,margarine,salty snack,whipped/sour cream,yogurt"
+G01564,"cream cheese,ice cream,specialty chocolate,white bread"
+G01565,"baking powder,brown bread,butter,cat food,chocolate,citrus fruit,cream,curd,female sanitary products,frozen fish,frozen potato products,frozen vegetables,fruit/vegetable juice,hard cheese,house keeping products,hygiene articles,margarine,napkins,nut snack,pet care,pip fruit,pork,root vegetables,sausage,sliced cheese,soda,tropical fruit,whole milk,yogurt"
+G01566,"coffee,soda"
+G01567,"bottled beer,bottled water,chocolate,pickled vegetables,whole milk"
+G01568,"UHT-milk,brown bread,frankfurter,hard cheese,margarine,mayonnaise,newspapers,rolls/buns,whole milk"
+G01569,ice cream
+G01570,"bottled beer,candy,liquor,semi-finished bread"
+G01571,"baking powder,bottled beer,candy,chicken,chocolate,frozen fish,margarine,other vegetables,pip fruit,pork,rolls/buns,soda,tidbits,waffles,white wine,whole milk"
+G01572,"detergent,hygiene articles,napkins"
+G01573,bottled beer
+G01574,"coffee,condensed milk,ice cream,kitchen towels,napkins,shopping bags,whole milk"
+G01575,canned beer
+G01576,canned beer
+G01577,"beef,rolls/buns"
+G01578,"bottled beer,bottled water,citrus fruit,cream cheese,domestic eggs,long life bakery product,napkins,onions,other vegetables,seasonal products,sugar,whole milk"
+G01579,"pastry,soda"
+G01580,canned beer
+G01581,"bottled beer,other vegetables,soda,white bread"
+G01582,"dishes,fruit/vegetable juice,mustard,oil,root vegetables,shopping bags,waffles,whole milk"
+G01583,"candles,coffee,domestic eggs,pastry,rolls/buns"
+G01584,"chewing gum,frozen vegetables,other vegetables,pip fruit,whole milk"
+G01585,"fruit/vegetable juice,potted plants"
+G01586,"hygiene articles,oil,pickled vegetables"
+G01587,"domestic eggs,other vegetables"
+G01588,"butter milk,cocoa drinks,curd,popcorn,salty snack"
+G01589,ice cream
+G01590,"bottled beer,bottled water,hygiene articles,tropical fruit"
+G01591,"other vegetables,whole milk"
+G01592,dish cleaner
+G01593,"butter,frozen vegetables,margarine,napkins,other vegetables,rolls/buns,whipped/sour cream,whole milk,yogurt"
+G01594,"fruit/vegetable juice,hygiene articles,napkins"
+G01595,"detergent,frankfurter,frozen vegetables,rolls/buns,tidbits,whole milk,yogurt"
+G01596,"white bread,white wine"
+G01597,coffee
+G01598,"butter milk,coffee,curd,dessert,fruit/vegetable juice,ham,liver loaf,long life bakery product,mayonnaise,napkins,other vegetables,pastry,pet care,pip fruit,rice,root vegetables,salty snack,soda,sugar,white bread,whole milk,yogurt"
+G01599,"dessert,fruit/vegetable juice,hamburger meat,soda"
+G01600,"butter milk,coffee,fruit/vegetable juice,long life bakery product,rolls/buns,shopping bags,sliced cheese,sweet spreads,whole milk,yogurt"
+G01601,"frozen vegetables,shopping bags,yogurt"
+G01602,"bottled beer,bottled water,canned beer,flower (seeds),male cosmetics,pastry,pudding powder,sausage,soda,whole milk,yogurt"
+G01603,"baby cosmetics,baking powder,canned beer,cream,hamburger meat,oil,other vegetables,sugar,whole milk"
+G01604,"beef,citrus fruit,curd,flour,hamburger meat,onions,other vegetables,pudding powder,root vegetables,tropical fruit,whipped/sour cream,whole milk"
+G01605,"pudding powder,sugar,whole milk"
+G01606,pip fruit
+G01607,canned beer
+G01608,hamburger meat
+G01609,"hygiene articles,newspapers,other vegetables,rolls/buns,waffles,whipped/sour cream"
+G01610,"bottled beer,house keeping products,other vegetables"
+G01611,"canned beer,frozen vegetables,fruit/vegetable juice,rolls/buns,root vegetables"
+G01612,"bottled water,canned beer,chicken,domestic eggs,frankfurter,oil,other vegetables,pastry,pip fruit,rolls/buns,root vegetables,shopping bags,soda,tropical fruit,whole milk,yogurt"
+G01613,"frankfurter,napkins,whole milk,yogurt"
+G01614,"citrus fruit,condensed milk,flour,long life bakery product,rolls/buns,root vegetables,whipped/sour cream,whole milk,yogurt"
+G01615,rolls/buns
+G01616,"bottled beer,onions,other vegetables,pork"
+G01617,"beef,berries,bottled water,frankfurter,frozen meals,frozen potato products,fruit/vegetable juice,long life bakery product,processed cheese,ready soups,red/blush wine,rolls/buns,soda,specialty bar"
+G01618,frozen meals
+G01619,"newspapers,white bread,whole milk"
+G01620,"UHT-milk,bottled beer,butter,citrus fruit,margarine"
+G01621,"napkins,sausage,white wine"
+G01622,"bottled beer,detergent,dishes,liquor (appetizer),onions,whole milk"
+G01623,"dessert,pastry,pip fruit,rolls/buns,specialty bar"
+G01624,"bottled water,other vegetables"
+G01625,"beef,hygiene articles,long life bakery product,soda,sugar"
+G01626,"pastry,rolls/buns,whole milk"
+G01627,"chewing gum,coffee,red/blush wine,rolls/buns"
+G01628,"bottled beer,bottled water,domestic eggs,fruit/vegetable juice,margarine,other vegetables,whole milk"
+G01629,"baking powder,brown bread,frankfurter,fruit/vegetable juice,meat spreads,mustard,shopping bags,tropical fruit,whole milk"
+G01630,"other vegetables,rolls/buns,soda"
+G01631,"butter milk,chocolate,frankfurter,grapes,hamburger meat,mayonnaise,other vegetables,roll products,salty snack,sauces,waffles,whipped/sour cream,white bread,whole milk"
+G01632,"butter milk,newspapers,pet care,white bread"
+G01633,"citrus fruit,other vegetables,soda,whole milk"
+G01634,berries
+G01635,"frozen meals,other vegetables,specialty chocolate"
+G01636,"brown bread,coffee,flour,frozen vegetables,fruit/vegetable juice,ice cream,misc. beverages,other vegetables,pastry,pickled vegetables,pip fruit,soda,tropical fruit"
+G01637,"beef,margarine,other vegetables,soda"
+G01638,canned beer
+G01639,"chicken,whole milk"
+G01640,"cream cheese,fruit/vegetable juice,soda,whole milk"
+G01641,"butter milk,fruit/vegetable juice,other vegetables,yogurt"
+G01642,"butter milk,dish cleaner,other vegetables,pip fruit,whole milk"
+G01643,whipped/sour cream
+G01644,"soda,specialty bar"
+G01645,fruit/vegetable juice
+G01646,"citrus fruit,domestic eggs,frozen meals,fruit/vegetable juice,other vegetables,potted plants"
+G01647,"rolls/buns,soda"
+G01648,"bottled water,frankfurter,pip fruit,rolls/buns"
+G01649,canned beer
+G01650,"Instant food products,curd,hamburger meat,herbs,ice cream,newspapers,other vegetables,shopping bags,tropical fruit,whole milk"
+G01651,"UHT-milk,curd,domestic eggs,ketchup,margarine,pip fruit,pork,root vegetables,salt,whipped/sour cream,yogurt"
+G01652,"pastry,sausage"
+G01653,zwieback
+G01654,domestic eggs
+G01655,"bathroom cleaner,hamburger meat,margarine,soda"
+G01656,"domestic eggs,sausage"
+G01657,canned beer
+G01658,"UHT-milk,onions,other vegetables,sugar,whipped/sour cream,yogurt"
+G01659,"curd,frankfurter,soda"
+G01660,chocolate
+G01661,"cream cheese,frankfurter,hamburger meat,salty snack,whole milk"
+G01662,"male cosmetics,meat,soda,whole milk,yogurt"
+G01663,"UHT-milk,brown bread,pastry,tropical fruit,turkey,yogurt"
+G01664,"bottled water,pet care"
+G01665,newspapers
+G01666,soda
+G01667,"UHT-milk,bottled water,soda,tropical fruit,yogurt"
+G01668,"frankfurter,hygiene articles"
+G01669,canned beer
+G01670,"UHT-milk,beef,fruit/vegetable juice,margarine,newspapers,other vegetables"
+G01671,"cream cheese,margarine,other vegetables,rolls/buns,soups,specialty fat"
+G01672,bottled water
+G01673,"brown bread,curd,whole milk"
+G01674,"bottled water,cleaner,finished products,grapes,hard cheese,other vegetables,popcorn,pork,salty snack,waffles"
+G01675,napkins
+G01676,bottled beer
+G01677,"dessert,dish cleaner,other vegetables,pastry,sausage,waffles"
+G01678,canned beer
+G01679,"newspapers,tropical fruit"
+G01680,"rolls/buns,specialty bar,waffles,whole milk,yogurt"
+G01681,"bottled water,soda"
+G01682,"baking powder,candy,citrus fruit,dishes,oil"
+G01683,"butter,chicken,citrus fruit,curd cheese,hamburger meat,pickled vegetables,whipped/sour cream,whole milk,yogurt"
+G01684,"UHT-milk,citrus fruit,pastry,tropical fruit,yogurt"
+G01685,"candy,chocolate,long life bakery product,misc. beverages,other vegetables,shopping bags"
+G01686,shopping bags
+G01687,beef
+G01688,"domestic eggs,photo/film,pip fruit,salty snack,specialty cheese,whole milk,yogurt"
+G01689,"newspapers,whole milk"
+G01690,"butter milk,frozen vegetables,fruit/vegetable juice,misc. beverages,newspapers,pip fruit,potted plants,rolls/buns,root vegetables"
+G01691,"bottled beer,brandy,condensed milk,ice cream,nuts/prunes,root vegetables,salty snack,semi-finished bread,yogurt"
+G01692,"artif. sweetener,cake bar,fruit/vegetable juice,other vegetables,pork,rolls/buns,semi-finished bread,skin care,specialty bar,whole milk"
+G01693,beverages
+G01694,"bottled water,brown bread,margarine,napkins,newspapers,pasta,whole milk"
+G01695,"bottled beer,bottled water,margarine,rolls/buns"
+G01696,"UHT-milk,chocolate,vinegar,waffles"
+G01697,"herbs,soda,tropical fruit,whipped/sour cream,whole milk,yogurt"
+G01698,"cat food,oil,tropical fruit"
+G01699,"canned beer,specialty chocolate"
+G01700,"beef,cream cheese,domestic eggs,hamburger meat,instant coffee,pastry,rolls/buns,sausage,soft cheese,yogurt"
+G01701,"bottled water,coffee,dessert,domestic eggs,onions,rolls/buns,white bread,whole milk"
+G01702,"berries,butter,cereals,chicken,flower (seeds),napkins,photo/film,root vegetables,whipped/sour cream,whole milk"
+G01703,"UHT-milk,bottled beer,bottled water,cream cheese,frozen vegetables,hard cheese,herbs,onions,other vegetables,red/blush wine,rolls/buns,root vegetables,sausage,soda"
+G01704,canned beer
+G01705,"bottled water,citrus fruit,photo/film,red/blush wine"
+G01706,liquor
+G01707,"brown bread,chicken,citrus fruit,frankfurter,instant coffee,pork,root vegetables,seasonal products,whole milk,yogurt"
+G01708,"specialty chocolate,waffles"
+G01709,candy
+G01710,"bottled beer,brown bread,grapes,white wine"
+G01711,tropical fruit
+G01712,"UHT-milk,bottled beer,butter,chewing gum,chicken,salty snack,spread cheese,waffles"
+G01713,"brown bread,butter milk,canned beer,chocolate,cream cheese,domestic eggs,fruit/vegetable juice,long life bakery product,other vegetables,red/blush wine,rolls/buns,shopping bags,soda,whole milk,yogurt"
+G01714,"brown bread,frozen vegetables"
+G01715,"hard cheese,newspapers,nuts/prunes,processed cheese,whole milk"
+G01716,cocoa drinks
+G01717,"berries,herbs,rice,shopping bags,tropical fruit"
+G01718,"shopping bags,soda,specialty chocolate"
+G01719,newspapers
+G01720,"frozen vegetables,whipped/sour cream"
+G01721,soda
+G01722,"soda,whole milk"
+G01723,"canned beer,chicken,frozen vegetables,other vegetables,shopping bags"
+G01724,canned beer
+G01725,"flour,frozen meals,house keeping products,napkins,oil,photo/film,root vegetables,seasonal products,shopping bags,waffles,whipped/sour cream,whole milk"
+G01726,"ham,rolls/buns"
+G01727,"cookware,domestic eggs,frozen vegetables,ham,hamburger meat,onions,other vegetables,processed cheese,rolls/buns,shopping bags,white bread"
+G01728,canned beer
+G01729,"beef,citrus fruit,whole milk"
+G01730,whole milk
+G01731,"brown bread,butter milk,canned beer,dessert,shopping bags"
+G01732,whisky
+G01733,"cat food,dessert,oil,soda"
+G01734,"rolls/buns,sausage,sliced cheese,soda"
+G01735,"bottled water,canned beer,frozen potato products,hygiene articles,napkins,oil,rolls/buns"
+G01736,"baking powder,domestic eggs,newspapers,whole milk,yogurt"
+G01737,"bottled beer,bottled water,soda,sugar"
+G01738,"bottled beer,bottled water,butter,chicken,citrus fruit,domestic eggs,frozen dessert,herbs,other vegetables,pork,rolls/buns,root vegetables,whole milk"
+G01739,"ham,semi-finished bread,whole milk"
+G01740,"sauces,softener"
+G01741,"chicken,domestic eggs,frozen vegetables,herbs,pip fruit,root vegetables,whole milk"
+G01742,canned beer
+G01743,newspapers
+G01744,"bottled beer,dishes,liquor (appetizer)"
+G01745,"chocolate,frankfurter,ham,napkins,pastry,rolls/buns,sausage,tropical fruit"
+G01746,"candy,chocolate,flower (seeds),napkins,specialty bar"
+G01747,"domestic eggs,pip fruit,whole milk"
+G01748,"UHT-milk,berries,instant coffee,packaged fruit/vegetables,root vegetables,whipped/sour cream"
+G01749,"sausage,yogurt"
+G01750,"napkins,waffles,whole milk"
+G01751,"bottled water,cleaner,dessert,frozen vegetables,pork,whole milk"
+G01752,"other vegetables,popcorn,root vegetables,shopping bags,sparkling wine"
+G01753,"chewing gum,soda"
+G01754,"coffee,newspapers,tropical fruit,yogurt"
+G01755,pastry
+G01756,bottled beer
+G01757,"cat food,detergent,dishes,margarine,shopping bags,sliced cheese,whole milk"
+G01758,"coffee,condensed milk,rolls/buns,sugar"
+G01759,ice cream
+G01760,sausage
+G01761,"bottled water,canned beer,citrus fruit,misc. beverages,pork,red/blush wine,sausage,soda"
+G01762,misc. beverages
+G01763,"chicken,hygiene articles,napkins,other vegetables,rolls/buns,sausage,shopping bags,soda,whole milk,yogurt"
+G01764,"domestic eggs,hygiene articles,napkins,onions,other vegetables,pip fruit,soda,soups,sugar,tea,tropical fruit,whole milk"
+G01765,chewing gum
+G01766,"canned vegetables,fruit/vegetable juice,grapes,oil,snack products,tea,tropical fruit"
+G01767,"instant coffee,margarine,newspapers,other vegetables,rolls/buns,root vegetables,soda,tropical fruit,whipped/sour cream,yogurt"
+G01768,"berries,other vegetables,whipped/sour cream,whole milk"
+G01769,"frozen meals,pet care,soda"
+G01770,"cake bar,meat,rolls/buns,sausage,shopping bags,whole milk"
+G01771,"ice cream,newspapers"
+G01772,coffee
+G01773,"cereals,whole milk"
+G01774,"canned beer,other vegetables,rolls/buns,sausage,shopping bags"
+G01775,rolls/buns
+G01776,"bottled water,canned beer,whole milk,yogurt"
+G01777,"UHT-milk,chicken,other vegetables,pasta,pastry,pork,soda,specialty bar,white bread"
+G01778,"pastry,soda,specialty bar,whole milk"
+G01779,"berries,detergent,newspapers,pickled vegetables,whipped/sour cream,whole milk"
+G01780,"bottled water,pastry,whipped/sour cream"
+G01781,"bottled beer,chicken"
+G01782,"pip fruit,specialty bar"
+G01783,"pastry,soda"
+G01784,"UHT-milk,beef,butter,condensed milk,newspapers,other vegetables,salt,sausage,sliced cheese,soups,sweet spreads,tropical fruit,yogurt"
+G01785,"pastry,root vegetables,sausage,soap,soda,whole milk"
+G01786,"beef,bottled water,canned vegetables,coffee,cream cheese,flour,frankfurter,frozen vegetables,fruit/vegetable juice,margarine,misc. beverages,pickled vegetables,pip fruit,potted plants,salty snack,soda,waffles,whipped/sour cream,whole milk,yogurt"
+G01787,"beef,citrus fruit,root vegetables,specialty chocolate"
+G01788,"other vegetables,pork,rolls/buns"
+G01789,"UHT-milk,candy,chocolate,frankfurter,long life bakery product,other vegetables,root vegetables,sausage,specialty bar,white bread,yogurt"
+G01790,"canned beer,citrus fruit,sausage,whole milk"
+G01791,"citrus fruit,fish,long life bakery product,pork,whole milk"
+G01792,canned beer
+G01793,frozen meals
+G01794,frozen fruits
+G01795,"bottled beer,dessert,sausage,spices,whole milk"
+G01796,"canned beer,shopping bags"
+G01797,"beef,bottled beer,brandy,cooking chocolate,flour,fruit/vegetable juice,soda,white bread,yogurt"
+G01798,"bottled water,napkins"
+G01799,chocolate
+G01800,newspapers
+G01801,"beverages,frankfurter,hamburger meat,shopping bags"
+G01802,UHT-milk
+G01803,"domestic eggs,frankfurter,rolls/buns"
+G01804,"male cosmetics,rolls/buns,sausage"
+G01805,"coffee,pickled vegetables"
+G01806,"cat food,frozen meals,hair spray"
+G01807,cream cheese
+G01808,cat food
+G01809,"butter,chocolate,curd,kitchen towels,pastry,root vegetables"
+G01810,"detergent,shopping bags,softener"
+G01811,"newspapers,rolls/buns"
+G01812,"frankfurter,liquor,processed cheese,rolls/buns,sausage"
+G01813,"butter,grapes,newspapers,other vegetables"
+G01814,"brown bread,canned vegetables,domestic eggs,fruit/vegetable juice,other vegetables,root vegetables,rum,soda,tropical fruit,white bread"
+G01815,"rolls/buns,sausage"
+G01816,"bottled beer,pastry,pork,root vegetables"
+G01817,"bottled beer,curd,frozen meals,frozen vegetables,hygiene articles,instant coffee,misc. beverages,pip fruit,tropical fruit,white bread,whole milk,yogurt"
+G01818,"bottled beer,bottled water,flower (seeds),frozen meals,oil"
+G01819,"long life bakery product,tropical fruit"
+G01820,"detergent,long life bakery product,newspapers,semi-finished bread,shopping bags,waffles"
+G01821,"root vegetables,soft cheese"
+G01822,"butter milk,curd,frankfurter,house keeping products,other vegetables,pip fruit,root vegetables,soups,spread cheese"
+G01823,"decalcifier,frozen vegetables,yogurt"
+G01824,rolls/buns
+G01825,sugar
+G01826,specialty bar
+G01827,detergent
+G01828,"bottled beer,bottled water,cat food,cream cheese,domestic eggs,flour,hygiene articles,margarine,napkins,nuts/prunes,rolls/buns,softener,tropical fruit,white bread,whole milk"
+G01829,"chocolate,mustard,oil,zwieback"
+G01830,"bottled beer,bottled water,sugar,whole milk"
+G01831,"bottled beer,fruit/vegetable juice,napkins,rolls/buns,salt,tropical fruit"
+G01832,"soda,yogurt"
+G01833,"curd,zwieback"
+G01834,brown bread
+G01835,"curd,frozen meals,liver loaf,whole milk"
+G01836,"frozen vegetables,whole milk"
+G01837,"bottled water,frozen meals,hard cheese,meat,other vegetables,soda"
+G01838,"UHT-milk,bottled water,coffee,cream cheese"
+G01839,rolls/buns
+G01840,"bottled water,domestic eggs,margarine,newspapers,onions,rolls/buns,whole milk"
+G01841,"bottled beer,bottled water,oil,salty snack,specialty chocolate,whole milk,yogurt"
+G01842,"frozen dessert,yogurt"
+G01843,"red/blush wine,white wine"
+G01844,"butter,chocolate,waffles"
+G01845,"citrus fruit,flour,other vegetables,whole milk"
+G01846,"napkins,other vegetables"
+G01847,"fruit/vegetable juice,long life bakery product,newspapers,rolls/buns"
+G01848,"brown bread,domestic eggs,liquor,other vegetables,shopping bags,soda"
+G01849,"condensed milk,newspapers,other vegetables,soda"
+G01850,soda
+G01851,sausage
+G01852,white wine
+G01853,"dessert,hygiene articles,syrup,tropical fruit,yogurt"
+G01854,"beverages,bottled beer,bottled water,fruit/vegetable juice,pastry"
+G01855,"mayonnaise,rolls/buns,soda,specialty chocolate"
+G01856,"beverages,bottled beer,whole milk"
+G01857,"canned beer,chewing gum,liquor (appetizer)"
+G01858,"citrus fruit,cocoa drinks,hamburger meat,packaged fruit/vegetables,rolls/buns,specialty chocolate,vinegar"
+G01859,chocolate
+G01860,"UHT-milk,bottled water,cake bar,canned vegetables,other vegetables,shopping bags"
+G01861,"domestic eggs,frozen potato products,liver loaf,misc. beverages,rolls/buns,whole milk,yogurt"
+G01862,"Instant food products,chocolate,domestic eggs,ham,hamburger meat,white bread,whole milk,yogurt"
+G01863,"cake bar,candy,chocolate marshmallow,domestic eggs,frozen fish,pork,root vegetables,sliced cheese,whole milk"
+G01864,"cocoa drinks,jam,soda"
+G01865,"domestic eggs,frankfurter,ham,pip fruit"
+G01866,"canned vegetables,cling film/bags,hamburger meat,salt,soda,whole milk,yogurt"
+G01867,"cake bar,fruit/vegetable juice,newspapers"
+G01868,"fruit/vegetable juice,pasta,pet care,sausage,whipped/sour cream,whole milk"
+G01869,newspapers
+G01870,"flour,other vegetables,rolls/buns,whole milk"
+G01871,"beverages,liquor (appetizer),whipped/sour cream"
+G01872,margarine
+G01873,"brown bread,citrus fruit,grapes,pastry,tropical fruit,whole milk"
+G01874,"canned beer,shopping bags"
+G01875,canned beer
+G01876,"whipped/sour cream,whole milk"
+G01877,"packaged fruit/vegetables,whipped/sour cream"
+G01878,"bottled beer,liquor,misc. beverages,red/blush wine,white bread"
+G01879,"bottled beer,hamburger meat,pip fruit,tea,white wine"
+G01880,"butter,domestic eggs,margarine,newspapers,pork,ready soups,whole milk"
+G01881,other vegetables
+G01882,"UHT-milk,specialty bar"
+G01883,"bottled beer,root vegetables,sliced cheese,soda"
+G01884,"flour,frozen potato products,oil,other vegetables,pork,whole milk"
+G01885,chewing gum
+G01886,"newspapers,rolls/buns"
+G01887,"frozen meals,soda,specialty chocolate"
+G01888,"fruit/vegetable juice,soda,waffles"
+G01889,"UHT-milk,bottled water,citrus fruit,frozen vegetables,fruit/vegetable juice,sausage,specialty cheese,tea,whole milk"
+G01890,"brown bread,chocolate,citrus fruit,domestic eggs,frozen vegetables,house keeping products,soda"
+G01891,waffles
+G01892,"chewing gum,citrus fruit,pip fruit,tropical fruit"
+G01893,whole milk
+G01894,"chocolate,dish cleaner,frankfurter,hard cheese,other vegetables,rolls/buns,sausage,semi-finished bread,shopping bags,tropical fruit,whipped/sour cream"
+G01895,"curd,other vegetables,shopping bags,yogurt"
+G01896,"canned beer,frozen meals,red/blush wine,salty snack"
+G01897,"chocolate,domestic eggs,margarine,napkins,pip fruit,soda,whole milk"
+G01898,"bottled beer,frankfurter,liquor"
+G01899,"bottled water,brown bread,cream cheese,frozen meals,newspapers,other vegetables,rolls/buns,whole milk"
+G01900,"beverages,butter milk,citrus fruit,shopping bags,soda,tropical fruit,whole milk"
+G01901,"butter,cat food,coffee,dishes,hard cheese,kitchen towels,liquor,napkins,other vegetables,pet care,pork,whipped/sour cream,whole milk"
+G01902,"curd,tropical fruit,whipped/sour cream,yogurt"
+G01903,citrus fruit
+G01904,"butter,candy,canned beer,cream cheese,curd,dessert,shopping bags"
+G01905,"chocolate,dessert,domestic eggs,other vegetables,pastry,root vegetables,softener,whipped/sour cream"
+G01906,"bottled beer,meat,rolls/buns,soda"
+G01907,"butter,margarine,root vegetables"
+G01908,"margarine,onions,other vegetables,pork,root vegetables,spices,sugar"
+G01909,"frankfurter,rolls/buns"
+G01910,other vegetables
+G01911,"Instant food products,chocolate marshmallow,fruit/vegetable juice,ham,hamburger meat,pastry,processed cheese,rolls/buns,salty snack,whole milk"
+G01912,rum
+G01913,"bottled beer,bottled water"
+G01914,newspapers
+G01915,"brandy,frozen dessert"
+G01916,"packaged fruit/vegetables,sliced cheese,tropical fruit"
+G01917,"baking powder,brown bread,napkins,photo/film,root vegetables"
+G01918,"UHT-milk,chewing gum,coffee,frankfurter,frozen vegetables,fruit/vegetable juice,shopping bags,soda,white wine,yogurt"
+G01919,"bottled water,mayonnaise,pastry,pickled vegetables,rolls/buns,sausage,shopping bags,spread cheese,whole milk"
+G01920,"citrus fruit,long life bakery product,margarine,misc. beverages,root vegetables,waffles"
+G01921,soft cheese
+G01922,"chocolate,condensed milk,pastry"
+G01923,"other vegetables,yogurt"
+G01924,"cream cheese,specialty chocolate"
+G01925,"ham,newspapers,white bread,whole milk"
+G01926,"frozen meals,soda"
+G01927,"beverages,pastry"
+G01928,"Instant food products,UHT-milk,curd,pasta,shopping bags,soda,spread cheese"
+G01929,"frankfurter,margarine,root vegetables,whole milk"
+G01930,"bottled beer,cake bar,detergent,frozen dessert,frozen meals,potted plants,rolls/buns,soda,tropical fruit,whole milk"
+G01931,"bottled beer,newspapers,other vegetables,whole milk"
+G01932,"rolls/buns,tea"
+G01933,"bottled beer,curd,domestic eggs,frozen meals,margarine,pickled vegetables,pork,potted plants,soda,tropical fruit,whole milk"
+G01934,beef
+G01935,"bottled beer,bottled water,brown bread,candy,coffee,frankfurter,frozen dessert,ice cream,processed cheese,rolls/buns,soda,sugar,white bread,whole milk,yogurt"
+G01936,"chewing gum,mustard,pastry,shopping bags,sugar"
+G01937,"newspapers,rolls/buns,root vegetables,tropical fruit"
+G01938,"canned beer,rolls/buns"
+G01939,"butter,domestic eggs,fruit/vegetable juice,ham,hard cheese,ice cream,misc. beverages,yogurt"
+G01940,"canned fish,cling film/bags,frankfurter,hygiene articles,ice cream,processed cheese,whole milk"
+G01941,"bottled beer,fruit/vegetable juice,soda"
+G01942,bottled water
+G01943,"berries,beverages,fruit/vegetable juice,newspapers,whipped/sour cream,whole milk"
+G01944,"butter,domestic eggs,other vegetables,rolls/buns,root vegetables,sausage"
+G01945,"brown bread,candy,cream cheese,ketchup,processed cheese,root vegetables,salty snack,tropical fruit,waffles,yogurt"
+G01946,"sausage,skin care,soda,specialty cheese,tropical fruit,whipped/sour cream,whole milk"
+G01947,"canned beer,red/blush wine"
+G01948,"chocolate,yogurt"
+G01949,"frozen dessert,napkins,salty snack,whole milk"
+G01950,"berries,bottled water,candy,chocolate marshmallow,citrus fruit,curd,dish cleaner,long life bakery product,meat,tropical fruit,whipped/sour cream,white bread"
+G01951,"butter,citrus fruit,dental care,other vegetables,whole milk"
+G01952,"bottled beer,brandy,skin care,specialty chocolate"
+G01953,other vegetables
+G01954,"bottled beer,liquor"
+G01955,"baking powder,butter,domestic eggs,frankfurter,ham,hard cheese,napkins,sliced cheese,whole milk,yogurt,zwieback"
+G01956,"bottled beer,bottled water,semi-finished bread,soda"
+G01957,"chicken,grapes"
+G01958,"misc. beverages,pastry,soda,tropical fruit,whole milk,yogurt"
+G01959,berries
+G01960,"domestic eggs,frankfurter,fruit/vegetable juice,mayonnaise,pip fruit,rolls/buns,shopping bags,sliced cheese,tropical fruit"
+G01961,"domestic eggs,pork,red/blush wine,root vegetables,salty snack,whipped/sour cream"
+G01962,"abrasive cleaner,butter,rice,whole milk,yogurt"
+G01963,beef
+G01964,"root vegetables,shopping bags"
+G01965,"other vegetables,rolls/buns,whipped/sour cream"
+G01966,"citrus fruit,hygiene articles,margarine,other vegetables,root vegetables,specialty fat,whole milk"
+G01967,"brown bread,cream cheese,curd,dessert,hamburger meat,pip fruit,rolls/buns"
+G01968,"bottled water,chewing gum,soda"
+G01969,soda
+G01970,"canned beer,chewing gum,rolls/buns,whole milk"
+G01971,"bottled water,canned beer,cling film/bags,coffee,cream cheese,fruit/vegetable juice,jam,other vegetables,red/blush wine,soda,white bread"
+G01972,"baking powder,bottled beer,canned vegetables,female sanitary products,frozen meals,ham,hard cheese,rice,rolls/buns,soups,whole milk"
+G01973,chicken
+G01974,"bottled beer,chocolate,citrus fruit,frozen vegetables,fruit/vegetable juice,ham,margarine,oil,other vegetables,processed cheese,root vegetables,salt,sausage,soda,soft cheese,whole milk"
+G01975,"butter,candy,pasta,rolls/buns,whole milk"
+G01976,"frankfurter,hard cheese,nut snack,sausage,shopping bags,soda"
+G01977,"chicken,condensed milk,frozen vegetables,fruit/vegetable juice,other vegetables,packaged fruit/vegetables"
+G01978,fruit/vegetable juice
+G01979,"domestic eggs,fruit/vegetable juice,light bulbs,rolls/buns,sausage,whole milk"
+G01980,"bottled water,cat food,citrus fruit,curd cheese,dessert,flower (seeds),flower soil/fertilizer,hard cheese,other vegetables,sausage,seasonal products,semi-finished bread,softener,whipped/sour cream,white bread,yogurt"
+G01981,"beverages,pork,whipped/sour cream,whole milk"
+G01982,"cat food,flour,misc. beverages,sugar,waffles"
+G01983,"beef,berries,grapes,newspapers,other vegetables,packaged fruit/vegetables,pork,root vegetables,yogurt"
+G01984,"cat food,domestic eggs,ham,newspapers,pastry,pip fruit,semi-finished bread"
+G01985,"beverages,chocolate,frankfurter,mayonnaise,meat,onions,pork,root vegetables,soda,whole milk"
+G01986,"canned beer,citrus fruit,frozen meals,red/blush wine,salty snack"
+G01987,"chewing gum,pickled vegetables,rolls/buns,specialty chocolate"
+G01988,"canned beer,frozen fish,waffles"
+G01989,beef
+G01990,"frankfurter,frozen vegetables,fruit/vegetable juice,nut snack,pip fruit"
+G01991,"domestic eggs,frozen dessert,tea,tropical fruit,yogurt"
+G01992,"brown bread,citrus fruit,dessert,domestic eggs,margarine,pip fruit,sausage,specialty chocolate,whole milk"
+G01993,seasonal products
+G01994,"canned fish,cereals,cling film/bags,curd,frozen vegetables,ketchup,margarine,soda,whole milk,yogurt"
+G01995,soda
+G01996,canned beer
+G01997,bottled beer
+G01998,"beverages,pork,white bread"
+G01999,"beef,other vegetables,sausage"
+G02000,potted plants
+G02001,canned beer
+G02002,"soda,whole milk"
+G02003,shopping bags
+G02004,"soda,specialty chocolate"
+G02005,"frozen meals,fruit/vegetable juice,white bread"
+G02006,"brown bread,butter,tropical fruit,whole milk"
+G02007,"chocolate,fruit/vegetable juice,other vegetables,whole milk"
+G02008,"bottled water,newspapers"
+G02009,detergent
+G02010,"butter milk,citrus fruit,curd,pastry,whole milk"
+G02011,"coffee,curd cheese"
+G02012,"beef,chicken,citrus fruit,cream cheese,curd,dessert,domestic eggs,flower (seeds),frankfurter,frozen meals,frozen potato products,frozen vegetables,fruit/vegetable juice,instant coffee,oil,other vegetables,root vegetables,semi-finished bread,soda,soft cheese,tropical fruit,whipped/sour cream,white bread"
+G02013,"pickled vegetables,pip fruit,rolls/buns,waffles,whole milk"
+G02014,whole milk
+G02015,"red/blush wine,rolls/buns"
+G02016,rolls/buns
+G02017,"newspapers,other vegetables"
+G02018,"domestic eggs,female sanitary products,newspapers,root vegetables,whole milk"
+G02019,"artif. sweetener,dessert,flour,frankfurter,margarine,pastry,rum,sauces,skin care,sugar,tropical fruit"
+G02020,"chicken,detergent,meat,pork,rolls/buns,root vegetables,whole milk"
+G02021,canned beer
+G02022,"meat spreads,rolls/buns"
+G02023,"cling film/bags,dog food"
+G02024,"beef,butter,domestic eggs,meat,other vegetables,rolls/buns,whole milk"
+G02025,"brown bread,cat food,chewing gum,napkins,other vegetables,whole milk"
+G02026,"canned beer,chocolate,citrus fruit,frankfurter,onions,other vegetables"
+G02027,"berries,domestic eggs,whipped/sour cream,whole milk"
+G02028,"canned beer,coffee,frozen vegetables,napkins,whole milk,yogurt"
+G02029,soda
+G02030,"cake bar,candles,candy,fruit/vegetable juice,soda"
+G02031,"berries,grapes,soda"
+G02032,"herbs,misc. beverages,shopping bags"
+G02033,"bottled water,cream cheese,margarine,meat,other vegetables,packaged fruit/vegetables,salty snack"
+G02034,"bottled water,brown bread,dessert,fruit/vegetable juice,ham,margarine,other vegetables,pasta,red/blush wine,root vegetables"
+G02035,"other vegetables,pork,root vegetables"
+G02036,misc. beverages
+G02037,"abrasive cleaner,brown bread,chocolate,dental care,ham,hard cheese,napkins,newspapers,pastry,pork,rolls/buns,shopping bags,spread cheese,white bread,whole milk,yogurt"
+G02038,"UHT-milk,dessert,frankfurter,margarine,napkins,pork,specialty fat"
+G02039,"chicken,other vegetables,specialty chocolate,white wine"
+G02040,"dishes,misc. beverages"
+G02041,"candy,chocolate,citrus fruit,coffee,flower (seeds),liquor,other vegetables,root vegetables,seasonal products,shopping bags"
+G02042,"bottled water,canned beer,coffee,dessert,flour,fruit/vegetable juice,other vegetables,pork,rice,roll products,salty snack,soda,tropical fruit,yogurt"
+G02043,"butter,fruit/vegetable juice,newspapers"
+G02044,"bottled water,other vegetables,pip fruit,root vegetables,tropical fruit,whole milk"
+G02045,soda
+G02046,"berries,chocolate,frozen potato products,pickled vegetables,pip fruit,rolls/buns,tropical fruit,whole milk"
+G02047,frozen dessert
+G02048,"beef,other vegetables,pastry,rolls/buns,soap"
+G02049,canned beer
+G02050,"cleaner,frozen vegetables,margarine"
+G02051,frozen meals
+G02052,"brown bread,canned beer,ham,liver loaf,newspapers,pastry,pip fruit,rolls/buns,sausage,shopping bags,sliced cheese,soda,soft cheese,white bread,yogurt"
+G02053,"cat food,frozen vegetables,yogurt"
+G02054,"liquor,napkins"
+G02055,"butter,frozen potato products,frozen vegetables,pickled vegetables,yogurt"
+G02056,"frozen potato products,potted plants"
+G02057,"beef,butter milk,chocolate,frankfurter,root vegetables"
+G02058,"specialty bar,white wine"
+G02059,"instant coffee,long life bakery product"
+G02060,"brown bread,meat,other vegetables,pip fruit,roll products,soda"
+G02061,"canned vegetables,domestic eggs,flower (seeds),frozen vegetables,hygiene articles,other vegetables,rolls/buns,shopping bags,soda"
+G02062,"coffee,fruit/vegetable juice,hair spray,sliced cheese,soap,soda,tropical fruit,whipped/sour cream,yogurt"
+G02063,"citrus fruit,other vegetables,pip fruit,tropical fruit"
+G02064,"pip fruit,tropical fruit,yogurt"
+G02065,"cat food,curd,dessert,fruit/vegetable juice,pasta,tropical fruit,waffles,whole milk"
+G02066,"beef,coffee,frozen meals,fruit/vegetable juice,margarine,meat,other vegetables,pip fruit,potted plants,soft cheese,tropical fruit,whipped/sour cream"
+G02067,onions
+G02068,pet care
+G02069,"butter,misc. beverages,pasta,whole milk"
+G02070,"chewing gum,rolls/buns,soda"
+G02071,butter
+G02072,"coffee,hygiene articles,salt,softener,specialty bar,yogurt"
+G02073,chewing gum
+G02074,"curd,meat spreads"
+G02075,"coffee,frankfurter,frozen vegetables,house keeping products,long life bakery product,napkins,newspapers,root vegetables,shopping bags,soda,whole milk"
+G02076,"citrus fruit,coffee"
+G02077,"bottled beer,flower (seeds),margarine,pastry,sausage,soda,yogurt"
+G02078,"bottled beer,tropical fruit"
+G02079,"citrus fruit,pip fruit"
+G02080,"bottled water,cream cheese,frozen vegetables,ice cream,pip fruit,shopping bags,tropical fruit,whole milk"
+G02081,"curd,rolls/buns,sliced cheese,soda,tropical fruit"
+G02082,"beef,fruit/vegetable juice,grapes"
+G02083,"canned fish,chocolate,cleaner,cream cheese,dessert,domestic eggs,female sanitary products,mayonnaise,pastry"
+G02084,"bottled water,canned beer,coffee,napkins"
+G02085,"bottled water,coffee,dessert,whole milk"
+G02086,"coffee,hamburger meat,whole milk"
+G02087,canned beer
+G02088,"beef,other vegetables,rolls/buns,whole milk"
+G02089,"candy,canned beer,chocolate,citrus fruit,fruit/vegetable juice,house keeping products,instant coffee,shopping bags"
+G02090,"citrus fruit,detergent,domestic eggs,ice cream,newspapers,sliced cheese,tropical fruit"
+G02091,"butter,oil,other vegetables,pastry,rolls/buns,turkey"
+G02092,"cleaner,female sanitary products"
+G02093,"curd,onions,soda,whole milk"
+G02094,whole milk
+G02095,"pip fruit,soda"
+G02096,"beverages,butter,pastry,shopping bags,sliced cheese"
+G02097,whipped/sour cream
+G02098,whipped/sour cream
+G02099,soda
+G02100,newspapers
+G02101,"butter,candy,domestic eggs,flower (seeds),margarine,sausage,shopping bags,softener,white bread,whole milk"
+G02102,"dental care,detergent,pip fruit,sausage,whipped/sour cream"
+G02103,"butter milk,hard cheese,instant coffee"
+G02104,"dishes,house keeping products,other vegetables,salty snack"
+G02105,"berries,dessert,domestic eggs,frankfurter,long life bakery product,napkins,pasta,shopping bags,soda,specialty vegetables,sweet spreads,tropical fruit,whipped/sour cream,whole milk,yogurt"
+G02106,"cake bar,chocolate,processed cheese,shopping bags,soda,specialty bar,whole milk"
+G02107,"canned beer,hygiene articles,liquor (appetizer),napkins,newspapers,soda"
+G02108,shopping bags
+G02109,"hamburger meat,pastry"
+G02110,canned beer
+G02111,"dishes,ice cream,napkins,sugar"
+G02112,"roll products,whole milk,yogurt"
+G02113,"other vegetables,waffles,whole milk"
+G02114,"frankfurter,other vegetables,pastry,ready soups,rolls/buns,root vegetables,turkey,yogurt"
+G02115,"fruit/vegetable juice,ice cream,soda"
+G02116,soda
+G02117,chicken
+G02118,"canned beer,grapes,other vegetables,soda"
+G02119,"domestic eggs,frozen vegetables,grapes,root vegetables,white wine"
+G02120,"other vegetables,root vegetables"
+G02121,"ham,pip fruit,processed cheese,sausage"
+G02122,"brown bread,whole milk,yogurt"
+G02123,canned beer
+G02124,"canned beer,chicken,frozen vegetables,hygiene articles,soda"
+G02125,bottled beer
+G02126,"beef,bottled water,brown bread,chicken,curd,light bulbs,napkins,pastry,pickled vegetables,salty snack,sauces,soda,specialty bar,waffles,whole milk"
+G02127,"beef,margarine,salty snack,whole milk"
+G02128,"bottled beer,condensed milk,rolls/buns,root vegetables,tropical fruit,waffles,whole milk"
+G02129,"bottled beer,nut snack"
+G02130,"beverages,hygiene articles,pastry,pip fruit"
+G02131,"chicken,frozen meals,frozen vegetables,long life bakery product,pork,rolls/buns,soda"
+G02132,"cake bar,curd"
+G02133,"citrus fruit,pastry"
+G02134,"butter,candles,chicken,frozen vegetables,long life bakery product,other vegetables,pip fruit,soft cheese"
+G02135,whipped/sour cream
+G02136,"beverages,newspapers,pastry"
+G02137,"brown bread,long life bakery product,pastry"
+G02138,"citrus fruit,domestic eggs,other vegetables,soda,whole milk"
+G02139,"candy,frankfurter,pastry,rolls/buns,root vegetables,sausage,tropical fruit,whole milk,yogurt"
+G02140,soda
+G02141,"frozen meals,frozen vegetables,whipped/sour cream"
+G02142,photo/film
+G02143,"bottled water,dessert,frozen vegetables,margarine,newspapers,red/blush wine,rolls/buns,whole milk"
+G02144,"bottled water,frozen vegetables,pip fruit"
+G02145,"brown bread,dessert,hard cheese,sliced cheese,white bread"
+G02146,"hygiene articles,margarine"
+G02147,"flower (seeds),other vegetables,pastry,rice,tropical fruit,whole milk"
+G02148,"bottled beer,nut snack"
+G02149,potato products
+G02150,"bottled water,butter,chocolate,cocoa drinks,domestic eggs,fruit/vegetable juice,margarine,onions,other vegetables,pip fruit,soft cheese,white bread,whole milk"
+G02151,"coffee,dish cleaner"
+G02152,"beverages,processed cheese"
+G02153,"brown bread,seasonal products"
+G02154,"bottled water,frozen meals,ham,napkins,pip fruit,soda,yogurt"
+G02155,"UHT-milk,beef,butter,butter milk,canned fish,chicken,coffee,curd,flour,frankfurter,frozen vegetables,fruit/vegetable juice,hamburger meat,margarine,other vegetables,pastry,salty snack,specialty chocolate,tropical fruit,whipped/sour cream,yogurt"
+G02156,"butter,chocolate marshmallow,citrus fruit,frankfurter,frozen meals,frozen vegetables,ice cream,popcorn,rolls/buns,whole milk,yogurt"
+G02157,"bottled water,whole milk"
+G02158,"rolls/buns,sausage,soda,tropical fruit,whole milk"
+G02159,"other vegetables,rolls/buns,seasonal products,waffles,whipped/sour cream,whole milk,yogurt"
+G02160,"butter,margarine,other vegetables,pip fruit,pork,rice,shopping bags,soda,waffles"
+G02161,"UHT-milk,bathroom cleaner,beef,bottled water,chocolate marshmallow,ketchup,mustard,napkins,newspapers,onions,other vegetables,pork,root vegetables,sausage,sliced cheese,soda,tropical fruit,waffles"
+G02162,soda
+G02163,"bottled beer,citrus fruit,dental care,fruit/vegetable juice,other vegetables,rolls/buns,root vegetables,sausage,soda"
+G02164,soda
+G02165,"dessert,hamburger meat,other vegetables,rolls/buns,root vegetables"
+G02166,rolls/buns
+G02167,bottled water
+G02168,"chocolate,frozen dessert,frozen fish,frozen vegetables,other vegetables,root vegetables,sliced cheese,whole milk"
+G02169,bottled water
+G02170,"frozen meals,ice cream,whole milk"
+G02171,"bottled beer,liquor,soda"
+G02172,"bottled water,butter,coffee,grapes,other vegetables,whole milk"
+G02173,"frozen vegetables,whole milk"
+G02174,"dog food,frozen fish,other vegetables,pickled vegetables,salty snack,shopping bags"
+G02175,"beef,candy,domestic eggs,flour,rolls/buns"
+G02176,"bottled beer,butter,butter milk,dental care,ice cream,long life bakery product,napkins,newspapers,onions,other vegetables,rolls/buns,whipped/sour cream,whole milk"
+G02177,"canned beer,salty snack"
+G02178,"bottled beer,frankfurter,margarine"
+G02179,"rolls/buns,tropical fruit,turkey,yogurt"
+G02180,"Instant food products,beverages,canned fruit,dessert,domestic eggs,flour,frankfurter,jam,margarine,pip fruit,tropical fruit"
+G02181,"beef,beverages,frozen vegetables,tropical fruit,whole milk"
+G02182,"butter milk,cream cheese,frozen fish,frozen vegetables,herbs,margarine,newspapers,rolls/buns,salt,whole milk,yogurt"
+G02183,"canned beer,specialty bar"
+G02184,"brown bread,frankfurter,rolls/buns,sausage,shopping bags,soda"
+G02185,"UHT-milk,butter,cake bar,cereals,coffee,curd,margarine,pickled vegetables,pip fruit,root vegetables,specialty cheese,white bread,whole milk,yogurt"
+G02186,"frankfurter,rolls/buns"
+G02187,"candy,curd,dessert,fruit/vegetable juice,hygiene articles,shopping bags,soda"
+G02188,"bottled water,brown bread,chicken,margarine,newspapers,pastry,pip fruit,rolls/buns,semi-finished bread,whole milk"
+G02189,"dessert,other vegetables,white bread"
+G02190,"citrus fruit,liver loaf,misc. beverages,other vegetables,pork,yogurt"
+G02191,"brown bread,chicken,meat,newspapers,other vegetables,pork,sausage,shopping bags,sliced cheese"
+G02192,bottled beer
+G02193,"chewing gum,sweet spreads,waffles,whipped/sour cream,whole milk"
+G02194,other vegetables
+G02195,"brown bread,chicken,onions,other vegetables,red/blush wine,white wine,whole milk"
+G02196,"berries,bottled water,butter milk,canned fish,chicken,cling film/bags,coffee,fruit/vegetable juice,mustard,newspapers,other vegetables,rolls/buns,root vegetables,salt,sausage"
+G02197,"other vegetables,root vegetables"
+G02198,"chewing gum,other vegetables"
+G02199,"bottled beer,ice cream,oil"
+G02200,"canned fish,cream cheese,hamburger meat,pasta,popcorn,rolls/buns,whipped/sour cream"
+G02201,"dessert,yogurt"
+G02202,"bottled beer,bottled water,butter,whole milk"
+G02203,long life bakery product
+G02204,"berries,bottled water,butter,canned beer,chicken,grapes,hygiene articles,ice cream,margarine,mustard,onions,other vegetables,pip fruit,ready soups,rolls/buns,root vegetables,sausage,skin care,whipped/sour cream,whole milk"
+G02205,"dessert,pastry,seasonal products,soda,spread cheese"
+G02206,"canned beer,shopping bags"
+G02207,other vegetables
+G02208,dishes
+G02209,"other vegetables,pork,soda"
+G02210,"bottled beer,coffee,fruit/vegetable juice,napkins,photo/film,sausage,shopping bags,softener,whole milk,yogurt"
+G02211,"candy,soda"
+G02212,white wine
+G02213,tropical fruit
+G02214,"butter milk,citrus fruit,cream cheese,yogurt"
+G02215,"chicken,roll products,root vegetables,shopping bags,vinegar"
+G02216,"cleaner,newspapers,popcorn,yogurt"
+G02217,"beef,brown bread,candy,frankfurter,margarine,soda"
+G02218,"candy,pork"
+G02219,"baking powder,canned beer,canned fish,domestic eggs,flour,hard cheese,herbs,margarine,misc. beverages,sugar,whole milk,yogurt"
+G02220,"frozen meals,soda"
+G02221,rolls/buns
+G02222,"bottled water,cream cheese,curd,margarine,newspapers,other vegetables,root vegetables,tropical fruit,whipped/sour cream,yogurt"
+G02223,"beverages,frozen potato products,fruit/vegetable juice,other vegetables,pip fruit,rolls/buns,whole milk,yogurt"
+G02224,"brown bread,frankfurter,margarine,packaged fruit/vegetables,waffles"
+G02225,"rolls/buns,soap,white bread,whole milk"
+G02226,"bottled beer,bottled water,misc. beverages,soda"
+G02227,"chocolate,nuts/prunes,soda"
+G02228,"dishes,ice cream,meat,onions,other vegetables,sauces,sliced cheese,turkey,waffles"
+G02229,"liquor,shopping bags,soda"
+G02230,"curd cheese,frozen meals"
+G02231,"butter,chocolate,root vegetables,tropical fruit,whole milk"
+G02232,"beef,curd cheese,other vegetables,pastry,pip fruit,rolls/buns,soda,whole milk"
+G02233,"butter,canned fish,flower (seeds),pasta,softener"
+G02234,"candy,frozen meals,ham,misc. beverages,other vegetables,pasta,pickled vegetables,soda"
+G02235,"beverages,bottled water,brown bread,citrus fruit,long life bakery product,onions,other vegetables,rolls/buns,vinegar,yogurt"
+G02236,"candy,citrus fruit,curd,margarine,newspapers,pastry,sugar"
+G02237,"brown bread,butter,chocolate,curd,dessert,dishes,frankfurter,other vegetables,pastry,sausage,waffles,whole milk,yogurt"
+G02238,"misc. beverages,spread cheese"
+G02239,canned beer
+G02240,"other vegetables,whipped/sour cream"
+G02241,misc. beverages
+G02242,"hamburger meat,other vegetables,rolls/buns,root vegetables,whole milk"
+G02243,chocolate
+G02244,house keeping products
+G02245,soda
+G02246,bottled beer
+G02247,"beef,citrus fruit,domestic eggs,fruit/vegetable juice,pastry,roll products,rolls/buns,tea,whole milk"
+G02248,"berries,butter,chicken,chocolate,fruit/vegetable juice,organic sausage,sausage,soda,whipped/sour cream,whole milk"
+G02249,"napkins,other vegetables,whole milk"
+G02250,"canned beer,chocolate,waffles"
+G02251,"beef,butter,chicken,chocolate,citrus fruit,coffee,flour,grapes,hamburger meat,hygiene articles,napkins,red/blush wine,root vegetables,salty snack,sausage,whipped/sour cream,whole milk"
+G02252,"bottled water,cling film/bags,misc. beverages"
+G02253,"specialty chocolate,yogurt"
+G02254,"bottled water,soda"
+G02255,"bottled water,butter,cream cheese,fruit/vegetable juice,newspapers,rolls/buns,soda,spread cheese,yogurt"
+G02256,cookware
+G02257,whole milk
+G02258,"bottled water,liquor,rolls/buns"
+G02259,"bottled water,dessert,domestic eggs,fruit/vegetable juice,other vegetables,pastry,popcorn,root vegetables,sausage,sliced cheese,whipped/sour cream,white bread,yogurt"
+G02260,"candles,curd,margarine,mustard,newspapers,oil,pip fruit,rolls/buns,whipped/sour cream,whole milk,yogurt"
+G02261,chewing gum
+G02262,"beef,canned beer,oil,salty snack,whole milk"
+G02263,"brown bread,pastry,tropical fruit"
+G02264,"bottled beer,newspapers"
+G02265,"beef,bottled beer,butter,domestic eggs,hamburger meat,other vegetables,roll products,sauces,sausage,whole milk"
+G02266,"bottled beer,citrus fruit,curd,onions,root vegetables,sausage,whipped/sour cream,yogurt"
+G02267,pip fruit
+G02268,"seasonal products,soda"
+G02269,"bottled water,misc. beverages"
+G02270,"butter milk,pastry"
+G02271,whole milk
+G02272,"fruit/vegetable juice,packaged fruit/vegetables,salty snack"
+G02273,"bathroom cleaner,curd,yogurt"
+G02274,"oil,other vegetables"
+G02275,"canned vegetables,root vegetables,shopping bags,soda"
+G02276,"UHT-milk,bottled water,packaged fruit/vegetables,pastry,sausage,soups"
+G02277,"bottled beer,frozen fish,frozen vegetables,margarine,onions,pip fruit,rolls/buns,semi-finished bread,whole milk,yogurt"
+G02278,"canned beer,domestic eggs,newspapers,pastry,white bread"
+G02279,canned beer
+G02280,"brown bread,citrus fruit,dessert,grapes,newspapers,pastry,shopping bags,soda,whole milk,yogurt"
+G02281,"beef,butter,cat food,hygiene articles,pastry,rolls/buns,whole milk"
+G02282,salty snack
+G02283,canned beer
+G02284,"citrus fruit,other vegetables,rolls/buns,salty snack,shopping bags"
+G02285,"prosecco,red/blush wine,root vegetables,soda,waffles"
+G02286,"citrus fruit,napkins,shopping bags,soda,sugar,white bread,whole milk,yogurt"
+G02287,"salty snack,soda,specialty chocolate"
+G02288,yogurt
+G02289,"citrus fruit,dessert,fruit/vegetable juice,tropical fruit"
+G02290,canned beer
+G02291,"soda,specialty chocolate"
+G02292,"fruit/vegetable juice,pip fruit,potted plants,root vegetables,zwieback"
+G02293,"baking powder,bottled water,brown bread,butter,citrus fruit,other vegetables,soda"
+G02294,"pip fruit,sugar"
+G02295,"meat,root vegetables,whole milk"
+G02296,"candy,chocolate,long life bakery product,oil,pork,rolls/buns,soda,whipped/sour cream"
+G02297,"candy,misc. beverages,waffles"
+G02298,"beef,liver loaf,napkins,onions,shopping bags,specialty chocolate"
+G02299,whole milk
+G02300,"bottled water,soda"
+G02301,"pork,whole milk"
+G02302,"canned fruit,frozen meals"
+G02303,"frozen meals,specialty chocolate,whole milk"
+G02304,"citrus fruit,rolls/buns,root vegetables"
+G02305,"chocolate,long life bakery product,whole milk"
+G02306,"brown bread,root vegetables,white bread"
+G02307,"dessert,frankfurter,pickled vegetables,pork,salty snack,shopping bags,tropical fruit"
+G02308,"bottled water,soda"
+G02309,rolls/buns
+G02310,"napkins,tropical fruit"
+G02311,"citrus fruit,cling film/bags,hygiene articles"
+G02312,whole milk
+G02313,"brown bread,canned fish,coffee,soda,sugar"
+G02314,"dishes,other vegetables,root vegetables,specialty bar,whole milk"
+G02315,"rolls/buns,sausage"
+G02316,"beef,fruit/vegetable juice,pastry,rolls/buns,sausage,whole milk"
+G02317,"canned vegetables,chocolate marshmallow,citrus fruit,domestic eggs,frozen vegetables,honey,napkins,pork,red/blush wine,tropical fruit,whole milk"
+G02318,canned beer
+G02319,"beef,candy,dental care,dish cleaner,frozen vegetables,photo/film,sweet spreads,whole milk"
+G02320,whole milk
+G02321,"beef,chocolate,frankfurter,other vegetables,shopping bags"
+G02322,"chocolate,citrus fruit,newspapers,other vegetables,rolls/buns,soda,spread cheese,yogurt"
+G02323,"chocolate,pastry,soda"
+G02324,"butter,dishes,onions,tropical fruit,whole milk"
+G02325,"citrus fruit,other vegetables,root vegetables,tropical fruit,whole milk"
+G02326,"Instant food products,hamburger meat,newspapers,pip fruit,root vegetables,shopping bags,soda,tropical fruit,waffles"
+G02327,whole milk
+G02328,"brown bread,frozen vegetables,oil,other vegetables,roll products,rolls/buns,sausage,sugar,tropical fruit,white bread,whole milk"
+G02329,canned beer
+G02330,"beef,bottled beer,curd,herbs,rolls/buns,root vegetables"
+G02331,"long life bakery product,soda"
+G02332,"canned beer,rolls/buns,shopping bags"
+G02333,"butter,citrus fruit,dishes,jam,whole milk,yogurt,zwieback"
+G02334,"beef,butter"
+G02335,"brown bread,butter milk,domestic eggs,frankfurter,meat,pickled vegetables,sugar,tidbits"
+G02336,"berries,other vegetables,yogurt"
+G02337,"citrus fruit,frozen vegetables,other vegetables,sugar"
+G02338,"canned beer,frozen fruits,onions,other vegetables,root vegetables"
+G02339,"butter milk,frankfurter,margarine,rolls/buns,sausage"
+G02340,"other vegetables,pork,potted plants"
+G02341,"bottled beer,fruit/vegetable juice,pickled vegetables,salty snack,soda,yogurt"
+G02342,whipped/sour cream
+G02343,"chewing gum,shopping bags"
+G02344,"cake bar,whole milk"
+G02345,"butter,chewing gum,chocolate,curd,pip fruit,root vegetables,tropical fruit"
+G02346,"butter,chocolate,other vegetables,root vegetables"
+G02347,"bottled water,butter,coffee,frankfurter,hamburger meat,meat,other vegetables,rolls/buns,sausage,whole milk"
+G02348,white bread
+G02349,"bottled water,citrus fruit,domestic eggs,pastry,salty snack,tropical fruit,whole milk"
+G02350,"chocolate,root vegetables,sausage"
+G02351,"grapes,ham,other vegetables,whole milk"
+G02352,"UHT-milk,chocolate,napkins,pastry,shopping bags,tropical fruit"
+G02353,"beef,berries,brown bread,dessert,root vegetables,spread cheese,whole milk"
+G02354,napkins
+G02355,"bottled beer,shopping bags"
+G02356,chocolate marshmallow
+G02357,"coffee,instant coffee"
+G02358,"flower (seeds),frozen dessert,frozen vegetables,napkins,other vegetables,soda,soups,whole milk"
+G02359,"onions,pork,yogurt"
+G02360,"processed cheese,shopping bags,soda"
+G02361,canned beer
+G02362,"frozen meals,fruit/vegetable juice,long life bakery product,other vegetables,pastry,shopping bags,whole milk"
+G02363,"bottled water,butter,citrus fruit,curd,dishes,flour,tropical fruit,whole milk,yogurt"
+G02364,brown bread
+G02365,"butter milk,coffee,cream cheese,whole milk"
+G02366,"candy,canned vegetables,hard cheese,napkins,other vegetables,pip fruit,rolls/buns,sausage,whole milk"
+G02367,"cleaner,female sanitary products"
+G02368,"brown bread,citrus fruit,pastry,pip fruit,waffles,white bread"
+G02369,"chewing gum,long life bakery product,pastry,salty snack,whipped/sour cream,whole milk"
+G02370,"chewing gum,chicken,coffee,frankfurter,frozen meals,hygiene articles,light bulbs,male cosmetics,napkins,other vegetables,salt,sausage,soups,sugar"
+G02371,coffee
+G02372,"canned vegetables,hard cheese,pastry,potted plants,rolls/buns,tropical fruit,whole milk"
+G02373,"hamburger meat,pastry,soft cheese,white bread"
+G02374,"beef,bottled beer,butter,cat food,rolls/buns,whole milk"
+G02375,"fruit/vegetable juice,whole milk"
+G02376,"shopping bags,tropical fruit"
+G02377,"canned fish,ham,mustard"
+G02378,"UHT-milk,fruit/vegetable juice,turkey,whole milk"
+G02379,misc. beverages
+G02380,flower (seeds)
+G02381,"dental care,domestic eggs,frozen fish,hygiene articles,misc. beverages,pork,shopping bags,sugar"
+G02382,"baking powder,berries,brown bread,butter,chicken,condensed milk,curd,long life bakery product,oil,other vegetables,rolls/buns,root vegetables,salty snack,white bread,whole milk"
+G02383,"bottled water,ham,soda"
+G02384,"bottled water,fruit/vegetable juice,other vegetables,pickled vegetables,root vegetables"
+G02385,"ice cream,long life bakery product,specialty bar,specialty chocolate"
+G02386,"chocolate,mayonnaise,other vegetables,root vegetables,soda,specialty chocolate"
+G02387,"other vegetables,pickled vegetables,pork,rolls/buns,sausage,shopping bags,specialty bar"
+G02388,yogurt
+G02389,frozen potato products
+G02390,"bottled beer,candy,chicken,coffee,domestic eggs,margarine,oil,other vegetables,specialty bar,sugar,whole milk"
+G02391,chicken
+G02392,"berries,whole milk"
+G02393,"UHT-milk,bottled water,canned beer,pork,soda"
+G02394,"photo/film,rolls/buns"
+G02395,"fruit/vegetable juice,male cosmetics,meat,rolls/buns,sausage,shopping bags,soda"
+G02396,whole milk
+G02397,"coffee,ice cream,waffles"
+G02398,"bottled water,newspapers,rolls/buns,sausage,shopping bags,soda"
+G02399,"beef,citrus fruit,domestic eggs,root vegetables,rubbing alcohol,whole milk"
+G02400,sausage
+G02401,"newspapers,pastry,sugar,whole milk"
+G02402,"butter milk,canned fish,long life bakery product,misc. beverages,mustard,pickled vegetables,rolls/buns,shopping bags,soda,specialty chocolate,sweet spreads,white bread,whole milk,yogurt"
+G02403,"brown bread,cereals,curd,pastry,pip fruit,tropical fruit,whole milk,yogurt"
+G02404,"coffee,pip fruit"
+G02405,"sausage,yogurt"
+G02406,"baking powder,cream cheese,long life bakery product,other vegetables,tropical fruit"
+G02407,chewing gum
+G02408,root vegetables
+G02409,"bottled beer,brown bread,whole milk"
+G02410,"beef,brown bread,cream cheese,hard cheese,napkins,other vegetables,pork,rolls/buns"
+G02411,"bottled water,frozen vegetables,whole milk"
+G02412,"candles,citrus fruit,long life bakery product,other vegetables,white wine"
+G02413,"butter milk,root vegetables,specialty bar,specialty cheese"
+G02414,"bottled water,canned vegetables,instant coffee,other vegetables,red/blush wine,turkey,whipped/sour cream"
+G02415,canned beer
+G02416,"bottled beer,detergent,napkins,pork,salty snack"
+G02417,"fruit/vegetable juice,rolls/buns,sausage"
+G02418,"frankfurter,margarine,shopping bags,white bread"
+G02419,shopping bags
+G02420,"pastry,rolls/buns,root vegetables"
+G02421,"butter,candy,citrus fruit,coffee,newspapers,pastry,semi-finished bread,shopping bags,whole milk"
+G02422,"bottled beer,bottled water,citrus fruit,herbs,other vegetables,root vegetables,tropical fruit,whole milk,yogurt"
+G02423,"bottled water,cake bar,mayonnaise,rolls/buns,soda,tidbits"
+G02424,"frankfurter,other vegetables,pip fruit,whole milk"
+G02425,red/blush wine
+G02426,"bottled water,sausage"
+G02427,"Instant food products,hamburger meat,oil,rolls/buns,sausage,sliced cheese,soda,tropical fruit,whole milk"
+G02428,"rolls/buns,sausage,yogurt"
+G02429,"brown bread,frozen meals,napkins,other vegetables,rolls/buns,whole milk"
+G02430,"UHT-milk,bottled water,canned beer,chewing gum,dessert,shopping bags,soda,softener"
+G02431,"berries,frozen vegetables,instant coffee,pet care"
+G02432,"brown bread,whole milk"
+G02433,chocolate
+G02434,bottled beer
+G02435,"citrus fruit,pork"
+G02436,"bottled beer,other vegetables,potted plants,rolls/buns,tropical fruit,white bread"
+G02437,"baking powder,candy,cocoa drinks,coffee,cream cheese,curd,domestic eggs,napkins,pork,salty snack,sugar,waffles,whipped/sour cream,white bread,whole milk,yogurt"
+G02438,"cling film/bags,coffee,dish cleaner,oil,pastry,pip fruit,rolls/buns,root vegetables,sausage,shopping bags,specialty bar,tropical fruit,whole milk,yogurt"
+G02439,frozen meals
+G02440,"baking powder,canned fruit,curd,other vegetables,pastry,whipped/sour cream"
+G02441,napkins
+G02442,"beef,canned fruit,chocolate,newspapers,other vegetables,root vegetables,soda,white bread"
+G02443,"bottled water,newspapers,other vegetables,rolls/buns,sliced cheese"
+G02444,waffles
+G02445,"UHT-milk,beef,domestic eggs,mayonnaise,newspapers,other vegetables,pork,root vegetables,shopping bags,spread cheese,toilet cleaner,zwieback"
+G02446,"brown bread,domestic eggs,rolls/buns,sausage"
+G02447,"Instant food products,hamburger meat,other vegetables,pasta,rolls/buns,sausage,shopping bags"
+G02448,"curd,tropical fruit,whipped/sour cream,whole milk,yogurt"
+G02449,"coffee,shopping bags"
+G02450,"beef,hygiene articles,root vegetables"
+G02451,pastry
+G02452,"oil,other vegetables"
+G02453,"bottled beer,liquor (appetizer),other vegetables,pip fruit,soda,tropical fruit"
+G02454,"UHT-milk,berries,bottled water,citrus fruit,fruit/vegetable juice,grapes,other vegetables,tropical fruit,whole milk"
+G02455,"butter,chicken,citrus fruit,coffee,other vegetables,root vegetables,sweet spreads"
+G02456,"pip fruit,whipped/sour cream"
+G02457,"mayonnaise,napkins,rolls/buns,soda,yogurt"
+G02458,"root vegetables,yogurt"
+G02459,whipped/sour cream
+G02460,shopping bags
+G02461,"fruit/vegetable juice,soda,specialty bar"
+G02462,"UHT-milk,brown bread,butter milk,frankfurter,margarine,other vegetables,pork,sliced cheese"
+G02463,pastry
+G02464,"domestic eggs,pastry"
+G02465,"berries,beverages,hamburger meat,hard cheese,other vegetables,pastry,sauces,soft cheese,waffles,whole milk"
+G02466,beverages
+G02467,"frozen meals,margarine,red/blush wine,sliced cheese"
+G02468,chewing gum
+G02469,"other vegetables,red/blush wine"
+G02470,"liquor,rolls/buns"
+G02471,"bottled beer,bottled water,cat food,hygiene articles,soda,tropical fruit,white wine"
+G02472,"bottled beer,dental care,liquor (appetizer),newspapers"
+G02473,"bottled water,cling film/bags,liquor,napkins,pip fruit"
+G02474,bottled beer
+G02475,"fruit/vegetable juice,other vegetables,pip fruit"
+G02476,"pet care,yogurt"
+G02477,"canned beer,pip fruit"
+G02478,house keeping products
+G02479,"instant coffee,soda,whole milk"
+G02480,"flower (seeds),nut snack,soda"
+G02481,soda
+G02482,whole milk
+G02483,"chocolate,chocolate marshmallow,cream cheese,other vegetables,tea"
+G02484,"UHT-milk,domestic eggs,frozen dessert,margarine,pickled vegetables,pip fruit,root vegetables"
+G02485,newspapers
+G02486,whipped/sour cream
+G02487,"canned fish,chicken,herbs,misc. beverages,napkins,newspapers,other vegetables,pork"
+G02488,"chocolate,citrus fruit,frozen vegetables,margarine,processed cheese,rolls/buns,whole milk,yogurt"
+G02489,"citrus fruit,onions"
+G02490,"butter,chicken,citrus fruit,detergent,hamburger meat,oil,other vegetables,pasta,root vegetables,tropical fruit"
+G02491,"bottled beer,bottled water,cream cheese,frozen dessert,fruit/vegetable juice,misc. beverages,root vegetables,soda,spread cheese,white bread"
+G02492,"beef,butter,chocolate,coffee,frankfurter,fruit/vegetable juice,hygiene articles,newspapers,other vegetables,pastry,pork,rolls/buns,root vegetables,tropical fruit"
+G02493,"bottled water,cream cheese,dessert,hard cheese,margarine,newspapers,other vegetables,pastry,ready soups,salty snack,shopping bags,sliced cheese,soda,sugar,whole milk"
+G02494,"butter,newspapers,rolls/buns"
+G02495,canned beer
+G02496,beverages
+G02497,"butter,cream cheese,margarine,misc. beverages,other vegetables,rolls/buns,sliced cheese,soda"
+G02498,"UHT-milk,domestic eggs,newspapers,whole milk"
+G02499,"frankfurter,margarine,rolls/buns,soda"
+G02500,"UHT-milk,baking powder,beef,dog food,frozen vegetables,other vegetables,pork,rice,root vegetables,soda,whole milk"
+G02501,"butter,frankfurter,frozen meals,fruit/vegetable juice,other vegetables,tropical fruit,whole milk"
+G02502,"canned beer,soda"
+G02503,house keeping products
+G02504,"fruit/vegetable juice,yogurt"
+G02505,bottled water
+G02506,"chocolate,other vegetables,soda,whole milk"
+G02507,"bottled water,candy,fruit/vegetable juice,light bulbs,misc. beverages,newspapers,yogurt"
+G02508,"beef,citrus fruit,meat,other vegetables,pickled vegetables,pork,root vegetables,whole milk"
+G02509,"coffee,sausage,soft cheese"
+G02510,"herbs,yogurt"
+G02511,"UHT-milk,canned beer,dessert,pastry,rolls/buns"
+G02512,"cat food,chocolate,coffee,misc. beverages,pet care,soda,whole milk"
+G02513,"bottled water,cat food,kitchen towels,napkins,salty snack,soda,white wine"
+G02514,"bottled water,cat food,chocolate,citrus fruit,soft cheese,specialty chocolate,tropical fruit,whole milk,yogurt"
+G02515,"butter,rolls/buns,salt"
+G02516,other vegetables
+G02517,tropical fruit
+G02518,"coffee,whole milk,yogurt"
+G02519,"chocolate,citrus fruit,cream cheese,napkins,other vegetables,salty snack,specialty bar,waffles"
+G02520,"bottled beer,bottled water,domestic eggs,ham,tea,whole milk"
+G02521,"berries,butter,domestic eggs,fruit/vegetable juice,hard cheese,hygiene articles,other vegetables,rolls/buns,root vegetables,sparkling wine"
+G02522,"ham,hard cheese,sauces,sausage"
+G02523,canned beer
+G02524,"domestic eggs,napkins,rolls/buns,specialty bar"
+G02525,"chocolate,yogurt"
+G02526,"curd,fruit/vegetable juice,specialty chocolate"
+G02527,"brown bread,canned beer,chicken,pickled vegetables,soda,tropical fruit"
+G02528,"fruit/vegetable juice,sausage"
+G02529,"beef,bottled water,canned beer,oil,packaged fruit/vegetables,pastry,rolls/buns,root vegetables,soda,whole milk"
+G02530,"pork,root vegetables,shopping bags"
+G02531,"brown bread,rolls/buns,specialty bar"
+G02532,"bottled beer,bottled water,misc. beverages,napkins,other vegetables,red/blush wine,soda,whole milk"
+G02533,"UHT-milk,fruit/vegetable juice,newspapers,whipped/sour cream,yogurt"
+G02534,house keeping products
+G02535,whole milk
+G02536,"canned fish,curd cheese,hard cheese,root vegetables,sugar,tropical fruit,whole milk"
+G02537,"other vegetables,whole milk"
+G02538,whole milk
+G02539,"chewing gum,dishes,meat,onions,other vegetables"
+G02540,"bottled beer,detergent,frankfurter,meat,mustard,other vegetables"
+G02541,"butter,candy,fruit/vegetable juice,whole milk"
+G02542,bottled water
+G02543,"Instant food products,hamburger meat,meat,soda"
+G02544,"berries,curd,long life bakery product,sausage,specialty bar,whipped/sour cream"
+G02545,"citrus fruit,tropical fruit"
+G02546,whole milk
+G02547,"UHT-milk,bottled beer,domestic eggs,pickled vegetables,rolls/buns,root vegetables,soda,whipped/sour cream,yogurt"
+G02548,soda
+G02549,"canned beer,citrus fruit,frozen meals,other vegetables,rice,salty snack"
+G02550,brown bread
+G02551,other vegetables
+G02552,"UHT-milk,brown bread,citrus fruit,cookware,curd,fruit/vegetable juice,house keeping products,meat,pork,sausage,soda,sugar"
+G02553,"chewing gum,whisky"
+G02554,"butter milk,other vegetables,yogurt"
+G02555,"candy,salt"
+G02556,soda
+G02557,"other vegetables,shopping bags"
+G02558,"beverages,rolls/buns"
+G02559,"canned vegetables,dessert,other vegetables,sausage"
+G02560,"citrus fruit,pastry,rolls/buns,yogurt"
+G02561,"beef,instant coffee"
+G02562,"butter milk,cat food,cling film/bags,flour,instant coffee,newspapers,other vegetables,pork,rolls/buns,root vegetables,waffles,whipped/sour cream,whole milk,yogurt"
+G02563,"frankfurter,pip fruit,pork"
+G02564,flower soil/fertilizer
+G02565,"candles,candy,canned beer,long life bakery product,pastry,salty snack,specialty chocolate"
+G02566,whole milk
+G02567,"bottled water,newspapers,pastry"
+G02568,canned beer
+G02569,canned beer
+G02570,"berries,butter,chewing gum,dessert,fruit/vegetable juice,hygiene articles,long life bakery product,pastry,sausage,soda,tropical fruit,whole milk"
+G02571,"canned beer,ice cream,pip fruit,rolls/buns,root vegetables,syrup"
+G02572,"pastry,rolls/buns,soda"
+G02573,"beef,cling film/bags,flour,flower soil/fertilizer,herbs"
+G02574,"bottled beer,canned beer,chicken,chocolate,newspapers,other vegetables,potted plants,sparkling wine"
+G02575,chocolate
+G02576,"chocolate,salty snack"
+G02577,"bottled water,dish cleaner,dog food,oil,onions,shopping bags"
+G02578,"curd,liquor (appetizer),other vegetables,root vegetables,tropical fruit,turkey,whipped/sour cream"
+G02579,"hamburger meat,house keeping products,newspapers,other vegetables,root vegetables,soft cheese,whole milk"
+G02580,soda
+G02581,"bottled water,candy,chocolate marshmallow,coffee,domestic eggs,margarine,oil,organic products,other vegetables,pastry,rolls/buns,seasonal products,semi-finished bread,snack products,soda,tropical fruit,waffles,yogurt,zwieback"
+G02582,"butter,napkins"
+G02583,"canned beer,yogurt"
+G02584,"UHT-milk,bottled water,canned fish,frankfurter,pork,rolls/buns,soda"
+G02585,"bottled beer,bottled water,citrus fruit,curd,pip fruit,shopping bags,specialty chocolate,whipped/sour cream,whole milk"
+G02586,"napkins,pork,root vegetables,shopping bags,sliced cheese,specialty bar,specialty chocolate"
+G02587,"hamburger meat,pastry,sausage,shopping bags,whole milk"
+G02588,"bottled beer,bottled water,other vegetables,soups,whole milk"
+G02589,"UHT-milk,beverages,soda,whole milk"
+G02590,"domestic eggs,rolls/buns"
+G02591,"chocolate,coffee,ham,hard cheese,long life bakery product,sausage,soda,soft cheese"
+G02592,"bottled water,napkins,whole milk"
+G02593,"berries,shopping bags,yogurt"
+G02594,"margarine,rolls/buns"
+G02595,"domestic eggs,rolls/buns"
+G02596,"bottled beer,chewing gum,liquor (appetizer),yogurt"
+G02597,ice cream
+G02598,"beef,bottled water,chicken,other vegetables,pork,salt"
+G02599,"other vegetables,rolls/buns"
+G02600,"citrus fruit,whole milk"
+G02601,"bottled beer,liquor,red/blush wine,soda"
+G02602,"beef,bottled water,brown bread,butter,canned beer,canned vegetables,fruit/vegetable juice,long life bakery product,onions,rolls/buns,sauces,specialty chocolate,tropical fruit,whole milk,yogurt"
+G02603,"cream cheese,instant coffee,kitchen towels,salty snack,shopping bags,waffles"
+G02604,"curd,frozen vegetables,yogurt"
+G02605,"berries,canned beer,domestic eggs,frankfurter,ketchup,margarine,meat,misc. beverages,other vegetables,salty snack,tropical fruit,whipped/sour cream,whole milk"
+G02606,"beef,butter,candles,coffee,domestic eggs,hard cheese,other vegetables,pasta,root vegetables,soft cheese,whole milk"
+G02607,shopping bags
+G02608,"chicken,white bread,whole milk"
+G02609,herbs
+G02610,"frankfurter,hard cheese,other vegetables,rolls/buns,sausage"
+G02611,"frozen vegetables,onions,other vegetables,pastry,pip fruit,root vegetables"
+G02612,"baking powder,beverages,bottled water,brown bread,canned beer,cream cheese,detergent,dog food,fruit/vegetable juice,hard cheese,potted plants,soda,tropical fruit,turkey,whole milk,yogurt"
+G02613,"brown bread,canned fish,other vegetables,salt,sausage,shopping bags"
+G02614,"bottled beer,bottled water,canned beer,citrus fruit,pastry,sausage,soda,whole milk"
+G02615,Instant food products
+G02616,"baking powder,fruit/vegetable juice,newspapers,sugar,yogurt"
+G02617,"berries,bottled water,butter,citrus fruit,flower (seeds),frozen vegetables,herbs,hygiene articles,napkins,pickled vegetables,pip fruit,root vegetables,rubbing alcohol,sauces,tropical fruit,turkey,whole milk"
+G02618,"UHT-milk,bottled beer,kitchen towels,sausage"
+G02619,"detergent,ice cream,oil,packaged fruit/vegetables,pork"
+G02620,cat food
+G02621,"citrus fruit,other vegetables,pip fruit,shopping bags,tropical fruit,zwieback"
+G02622,"canned beer,coffee,instant coffee,margarine,soda"
+G02623,frankfurter
+G02624,"bottled beer,cling film/bags,curd,soda,whole milk"
+G02625,soda
+G02626,"bottled water,butter,condensed milk,fruit/vegetable juice,grapes,oil,roll products,root vegetables,whipped/sour cream,whole milk"
+G02627,"other vegetables,soda"
+G02628,"bottled beer,sausage,soft cheese"
+G02629,fruit/vegetable juice
+G02630,"canned beer,liquor (appetizer),newspapers,pork,soda,tropical fruit"
+G02631,"UHT-milk,domestic eggs,margarine,oil"
+G02632,salty snack
+G02633,soda
+G02634,"beef,frozen vegetables,other vegetables,pork,tropical fruit,yogurt"
+G02635,"beverages,bottled water,brown bread,butter milk,citrus fruit,cream cheese,curd,dessert,meat,other vegetables,rolls/buns,tea"
+G02636,"newspapers,rolls/buns,whole milk"
+G02637,"brown bread,canned beer,chicken,flower (seeds),grapes,hamburger meat,other vegetables,sparkling wine,whipped/sour cream"
+G02638,"bottled water,canned beer,fruit/vegetable juice,margarine,pastry,rolls/buns,soda,turkey,yogurt"
+G02639,newspapers
+G02640,"rolls/buns,whipped/sour cream"
+G02641,"bottled beer,bottled water"
+G02642,"canned beer,chocolate,hamburger meat,other vegetables,soda,specialty bar,spread cheese,whole milk"
+G02643,"baking powder,coffee,frozen meals,hamburger meat,other vegetables,pork,whipped/sour cream,whole milk"
+G02644,"curd,root vegetables,whole milk,yogurt"
+G02645,"beef,brown bread,canned vegetables,herbs,packaged fruit/vegetables,root vegetables"
+G02646,"citrus fruit,frozen vegetables,ice cream,napkins,newspapers,other vegetables,rolls/buns,root vegetables,salt,soda,sugar,tropical fruit,whipped/sour cream,yogurt"
+G02647,"brown bread,butter,butter milk,candy,citrus fruit,curd,flour,fruit/vegetable juice,grapes,other vegetables,packaged fruit/vegetables,sausage,shopping bags,tropical fruit,waffles,yogurt"
+G02648,"other vegetables,rolls/buns"
+G02649,hygiene articles
+G02650,bottled beer
+G02651,"female sanitary products,frankfurter,soda,syrup,whole milk"
+G02652,"bottled beer,other vegetables,root vegetables,sausage,seasonal products,whole milk"
+G02653,coffee
+G02654,"brown bread,citrus fruit,cream cheese,curd,frozen vegetables,herbs,margarine,meat,onions,other vegetables,pastry,pip fruit,root vegetables,sausage,semi-finished bread,soft cheese,tropical fruit,turkey,whipped/sour cream,whole milk,yogurt"
+G02655,"long life bakery product,margarine,whipped/sour cream"
+G02656,soda
+G02657,canned beer
+G02658,"beef,bottled beer,butter,coffee,domestic eggs,frozen vegetables,rolls/buns,skin care,whole milk,yogurt"
+G02659,"citrus fruit,pip fruit,salty snack,sliced cheese,whole milk"
+G02660,"chocolate,frankfurter,frozen meals,nuts/prunes,rolls/buns"
+G02661,"Instant food products,beef,berries,brown bread,butter,chicken,chocolate,domestic eggs,finished products,flour,flower (seeds),hamburger meat,hygiene articles,pastry,pork,rolls/buns,salty snack,soda,specialty chocolate"
+G02662,"brown bread,canned beer,domestic eggs,soda,tropical fruit,whole milk"
+G02663,"bottled water,coffee,detergent,grapes,margarine,oil,other vegetables,pasta,roll products,root vegetables"
+G02664,"frankfurter,ham,hamburger meat,margarine,other vegetables,specialty chocolate"
+G02665,"citrus fruit,liquor,shopping bags,specialty bar,white bread"
+G02666,canned beer
+G02667,"cling film/bags,cream cheese,dishes,napkins,roll products,whole milk"
+G02668,"beverages,chocolate,soda"
+G02669,"newspapers,pastry,whole milk"
+G02670,"citrus fruit,other vegetables,pip fruit,rolls/buns"
+G02671,"canned beer,chicken,curd,herbs,napkins,oil,soda"
+G02672,"frozen vegetables,misc. beverages,pastry,pork"
+G02673,"candy,dessert"
+G02674,"bottled water,dishes,other vegetables,shopping bags,waffles"
+G02675,"berries,citrus fruit,frozen meals,newspapers,other vegetables,whole milk"
+G02676,coffee
+G02677,"cream cheese,dental care,napkins,newspapers,rolls/buns,zwieback"
+G02678,"dessert,white bread"
+G02679,"other vegetables,whole milk"
+G02680,salty snack
+G02681,"chocolate,newspapers,nuts/prunes,rolls/buns,waffles,whole milk"
+G02682,"baking powder,cleaner,newspapers,waffles,whole milk"
+G02683,canned beer
+G02684,"bottled beer,other vegetables,soda"
+G02685,"bottled beer,other vegetables,red/blush wine"
+G02686,"house keeping products,liquor,shopping bags"
+G02687,"berries,citrus fruit,curd,soda,yogurt"
+G02688,"baking powder,bathroom cleaner,butter,cream cheese,liver loaf,long life bakery product,margarine,other vegetables,whipped/sour cream,yogurt"
+G02689,"pork,sliced cheese,whole milk"
+G02690,"butter,dessert,frankfurter,whole milk"
+G02691,"beverages,chocolate,margarine,meat,napkins,newspapers,other vegetables,rolls/buns,whole milk"
+G02692,"beverages,bottled beer,chocolate marshmallow,frozen meals,frozen vegetables,kitchen towels,pork,potato products,rolls/buns,yogurt"
+G02693,"specialty bar,whole milk"
+G02694,canned beer
+G02695,brown bread
+G02696,"beef,curd,pastry,pork,rolls/buns,whole milk"
+G02697,salty snack
+G02698,"berries,brandy,cream cheese,rolls/buns,soda,yogurt"
+G02699,"napkins,soap"
+G02700,"beef,butter milk,coffee,frankfurter,hard cheese,other vegetables,photo/film,whole milk,yogurt"
+G02701,"baking powder,citrus fruit,cream cheese,domestic eggs,other vegetables,pastry,rolls/buns,sausage,sliced cheese,sugar,whipped/sour cream,whole milk"
+G02702,"bottled beer,bottled water,brown bread,canned fish,dessert,fruit/vegetable juice,mayonnaise,onions,popcorn,root vegetables,salt"
+G02703,"butter milk,ham,hard cheese,margarine,pastry,pip fruit,rolls/buns,salty snack,sausage,shopping bags,spread cheese,whole milk,yogurt"
+G02704,pip fruit
+G02705,bottled beer
+G02706,"bottled water,citrus fruit,newspapers,pickled vegetables,pip fruit"
+G02707,"beef,berries,bottled beer,flour,mustard,onions,popcorn,root vegetables,salty snack,soda"
+G02708,"butter milk,hard cheese,napkins,other vegetables,pip fruit,rolls/buns,seasonal products"
+G02709,shopping bags
+G02710,canned beer
+G02711,whole milk
+G02712,canned beer
+G02713,frankfurter
+G02714,"chewing gum,citrus fruit,frankfurter,tropical fruit,white bread,whole milk"
+G02715,detergent
+G02716,"brown bread,cake bar,dessert,light bulbs,long life bakery product,pastry,soda,yogurt"
+G02717,"bottled beer,brandy,rolls/buns"
+G02718,"napkins,other vegetables,rolls/buns,salt,sparkling wine,yogurt"
+G02719,"bottled beer,instant coffee,whole milk"
+G02720,"cream cheese,fruit/vegetable juice,hamburger meat,sausage,tropical fruit"
+G02721,ice cream
+G02722,"chocolate,coffee,cream cheese,jam,pasta,soda,sweet spreads"
+G02723,"butter milk,whole milk"
+G02724,"chicken,tropical fruit"
+G02725,"butter,sausage"
+G02726,"citrus fruit,hamburger meat,sausage,white bread,whole milk,yogurt"
+G02727,"citrus fruit,pastry,rolls/buns,soft cheese"
+G02728,"sausage,sparkling wine"
+G02729,"chicken,whole milk"
+G02730,"photo/film,seasonal products"
+G02731,bottled beer
+G02732,"citrus fruit,coffee"
+G02733,"candy,chicken,margarine,misc. beverages,other vegetables,rolls/buns,soda"
+G02734,"pastry,rolls/buns,tropical fruit"
+G02735,"cake bar,cat food,cereals,frozen vegetables,fruit/vegetable juice,napkins,newspapers,other vegetables,pork,shopping bags,specialty bar,specialty chocolate,whipped/sour cream"
+G02736,"white bread,whole milk"
+G02737,other vegetables
+G02738,"ice cream,soda"
+G02739,pip fruit
+G02740,"artif. sweetener,bottled water,frozen fish,hygiene articles,newspapers,other vegetables,pork,ready soups,rolls/buns,sausage,semi-finished bread"
+G02741,roll products
+G02742,"other vegetables,sugar"
+G02743,grapes
+G02744,"brown bread,sugar,whole milk"
+G02745,"rolls/buns,whole milk"
+G02746,"berries,domestic eggs,sausage,whole milk,yogurt"
+G02747,"chocolate,napkins"
+G02748,frozen vegetables
+G02749,canned beer
+G02750,"UHT-milk,brandy,brown bread,canned beer,oil,sausage,shopping bags"
+G02751,"chocolate,chocolate marshmallow,frankfurter,margarine,other vegetables,pastry,rolls/buns,sugar,waffles,yogurt"
+G02752,"UHT-milk,candy,oil,pasta,salt,salty snack,tropical fruit,whipped/sour cream"
+G02753,"rolls/buns,soda"
+G02754,"berries,brown bread,butter,butter milk,tropical fruit,whole milk"
+G02755,spread cheese
+G02756,"baking powder,napkins,other vegetables"
+G02757,"rolls/buns,sausage"
+G02758,"canned beer,soda"
+G02759,"berries,chocolate,citrus fruit,coffee,hamburger meat,onions,pork,rice,whipped/sour cream"
+G02760,whole milk
+G02761,"beef,chocolate,citrus fruit,cream cheese,dessert,pip fruit,rolls/buns,tropical fruit"
+G02762,"butter milk,specialty chocolate"
+G02763,"bottled beer,whole milk"
+G02764,canned beer
+G02765,"pip fruit,yogurt"
+G02766,pastry
+G02767,rolls/buns
+G02768,"fruit/vegetable juice,grapes,processed cheese,rolls/buns,white bread,whole milk"
+G02769,"beverages,curd,grapes,nut snack,other vegetables,pastry,tropical fruit"
+G02770,"bottled water,chocolate,other vegetables,tropical fruit,white bread"
+G02771,sliced cheese
+G02772,misc. beverages
+G02773,"butter,cake bar,cat food,frozen meals,ham,kitchen towels,pastry,roll products,semi-finished bread,shopping bags,soda,specialty chocolate,tropical fruit,turkey,waffles,whole milk"
+G02774,"canned beer,male cosmetics,pork,soda"
+G02775,"brown bread,rolls/buns"
+G02776,"dessert,frozen dessert,frozen meals,ham,hygiene articles,long life bakery product,newspapers,shopping bags,soda,specialty bar,sweet spreads,white bread"
+G02777,"berries,frozen vegetables,hard cheese,pip fruit,popcorn,whole milk,yogurt"
+G02778,"canned beer,instant coffee,rolls/buns,soda,waffles,yogurt"
+G02779,"frankfurter,shopping bags,soda"
+G02780,"rolls/buns,specialty bar,whole milk"
+G02781,"hard cheese,pastry"
+G02782,sparkling wine
+G02783,"citrus fruit,whole milk"
+G02784,"canned beer,cat food,newspapers"
+G02785,"cat food,domestic eggs,frozen vegetables,hamburger meat,meat spreads,misc. beverages,rolls/buns,soda,tropical fruit,yogurt"
+G02786,soda
+G02787,newspapers
+G02788,"coffee,cookware,cream cheese,meat spreads,pip fruit,seasonal products,shopping bags,specialty chocolate,yogurt"
+G02789,"herbs,root vegetables"
+G02790,cooking chocolate
+G02791,butter milk
+G02792,"bottled water,cat food,dish cleaner,hard cheese,rolls/buns,tropical fruit,whole milk"
+G02793,"soda,waffles"
+G02794,"canned fish,pip fruit,whole milk"
+G02795,"citrus fruit,rolls/buns"
+G02796,"candy,oil"
+G02797,"butter milk,flour,herbs,hygiene articles,root vegetables,tropical fruit,whipped/sour cream,whole milk"
+G02798,"chocolate,citrus fruit,coffee,pastry,pip fruit,tropical fruit"
+G02799,"bottled beer,finished products,frozen vegetables,other vegetables"
+G02800,"margarine,pastry,shopping bags,whipped/sour cream,whole milk"
+G02801,"finished products,frozen meals,ham,long life bakery product,salty snack,sausage,shopping bags,waffles"
+G02802,"bottled beer,dessert,domestic eggs,napkins,red/blush wine,rolls/buns,salty snack,sausage,soda"
+G02803,"beef,citrus fruit,hamburger meat,mustard,soap,whole milk"
+G02804,"canned beer,newspapers"
+G02805,"dessert,misc. beverages"
+G02806,"UHT-milk,bottled beer,cat food,coffee,shopping bags,sparkling wine,white wine"
+G02807,"chewing gum,kitchen towels,other vegetables,pip fruit,root vegetables,whole milk"
+G02808,"brown bread,curd,ketchup,oil,other vegetables,pork,salty snack,sugar,whipped/sour cream"
+G02809,"brown bread,sausage"
+G02810,potted plants
+G02811,"chewing gum,chicken,cling film/bags,coffee,hygiene articles,kitchen towels,light bulbs,napkins,other vegetables,root vegetables"
+G02812,"rolls/buns,soda"
+G02813,"coffee,rolls/buns,soda,sugar"
+G02814,"newspapers,rolls/buns,soda,waffles"
+G02815,"beef,butter,curd,herbs,margarine,other vegetables,pastry,rolls/buns,root vegetables,whipped/sour cream,whole milk"
+G02816,"canned fish,yogurt"
+G02817,liquor
+G02818,rolls/buns
+G02819,"rolls/buns,specialty bar,yogurt"
+G02820,"brown bread,butter,candy,chicken,cream cheese,domestic eggs,frozen vegetables,ham,meat,newspapers,other vegetables,rolls/buns,sausage,semi-finished bread,tropical fruit,whole milk,yogurt"
+G02821,"UHT-milk,canned fish,coffee,frankfurter,meat,mustard,newspapers,oil,onions,other vegetables,rolls/buns,root vegetables,shopping bags,whole milk,yogurt"
+G02822,"candy,chocolate marshmallow,curd,newspapers,whole milk,yogurt"
+G02823,"bottled beer,margarine,rolls/buns,root vegetables,soda"
+G02824,"bottled water,napkins,onions,other vegetables,pastry,soda"
+G02825,"berries,grapes,napkins,other vegetables,pastry,sausage,shopping bags,soda,specialty chocolate,tropical fruit"
+G02826,soda
+G02827,rolls/buns
+G02828,sausage
+G02829,"dessert,fruit/vegetable juice,nut snack,specialty bar"
+G02830,shopping bags
+G02831,"chocolate,cling film/bags,cocoa drinks,hard cheese,ketchup,margarine,meat,other vegetables,pasta,pip fruit,pork,root vegetables,white bread,whole milk"
+G02832,"newspapers,pork"
+G02833,"canned fish,other vegetables,root vegetables,shopping bags"
+G02834,"baking powder,citrus fruit,nut snack,sweet spreads"
+G02835,"hamburger meat,rolls/buns"
+G02836,chicken
+G02837,sliced cheese
+G02838,"artif. sweetener,coffee"
+G02839,"Instant food products,cake bar,chewing gum,curd,napkins,other vegetables,pastry,salty snack"
+G02840,canned beer
+G02841,specialty bar
+G02842,ice cream
+G02843,mustard
+G02844,"brown bread,white bread"
+G02845,canned fruit
+G02846,canned beer
+G02847,bottled beer
+G02848,"beef,frozen vegetables,hamburger meat,margarine,other vegetables,pork,rolls/buns,shopping bags,whole milk"
+G02849,chicken
+G02850,"bottled water,hamburger meat,hygiene articles,napkins,other vegetables,rolls/buns,spices"
+G02851,"beef,citrus fruit,other vegetables,pickled vegetables,root vegetables,tropical fruit"
+G02852,"onions,rolls/buns,root vegetables,sugar,white bread"
+G02853,"UHT-milk,cling film/bags,frozen fish,frozen vegetables,house keeping products,other vegetables,sausage,shopping bags,whole milk"
+G02854,"chewing gum,sausage,shopping bags,soda,white wine"
+G02855,"bottled water,curd,onions,other vegetables,root vegetables,soda,spread cheese,tropical fruit,whipped/sour cream,white bread"
+G02856,"curd cheese,margarine,pork,processed cheese,root vegetables"
+G02857,"hair spray,other vegetables,rolls/buns"
+G02858,"potted plants,rolls/buns,whipped/sour cream,whole milk"
+G02859,"bottled beer,sausage,white bread"
+G02860,"coffee,hamburger meat,onions,other vegetables,rolls/buns,sausage"
+G02861,"bottled water,butter,hygiene articles,make up remover,soda,yogurt"
+G02862,"bottled beer,hard cheese,whole milk"
+G02863,"bottled water,chewing gum,hygiene articles,misc. beverages,packaged fruit/vegetables,pastry,potted plants,shopping bags,soda,specialty bar,whole milk"
+G02864,"bottled beer,rolls/buns"
+G02865,"candy,pasta,tropical fruit"
+G02866,beef
+G02867,rolls/buns
+G02868,"citrus fruit,frozen meals,fruit/vegetable juice,hard cheese,meat,napkins,newspapers,sausage,soda,yogurt"
+G02869,"rolls/buns,shopping bags,whole milk"
+G02870,"berries,tropical fruit,whipped/sour cream"
+G02871,"frozen meals,pastry,rolls/buns,soda,sugar,whole milk"
+G02872,"canned beer,soda,whole milk,yogurt"
+G02873,"butter,rolls/buns,soda,yogurt"
+G02874,photo/film
+G02875,canned beer
+G02876,bottled beer
+G02877,"frankfurter,mustard,rolls/buns"
+G02878,"chicken,whipped/sour cream,yogurt"
+G02879,"bottled water,canned beer,frankfurter,hygiene articles,root vegetables"
+G02880,"UHT-milk,bottled water,brown bread,pastry,rolls/buns,root vegetables"
+G02881,"bottled water,dish cleaner,dog food,liquor"
+G02882,turkey
+G02883,citrus fruit
+G02884,"abrasive cleaner,candles,candy,cling film/bags,dessert,dishes,other vegetables"
+G02885,"canned fish,rolls/buns,soda"
+G02886,rolls/buns
+G02887,"frankfurter,napkins,pastry,root vegetables,sausage,whipped/sour cream,yogurt"
+G02888,"canned beer,liquor (appetizer),newspapers,soda,whole milk"
+G02889,"Instant food products,canned vegetables,salty snack"
+G02890,"chicken,citrus fruit,sausage"
+G02891,"brown bread,domestic eggs,rolls/buns,shopping bags,specialty chocolate,whole milk"
+G02892,"baking powder,chewing gum,flour,frozen fish,long life bakery product,other vegetables,pip fruit,pork,sugar,whole milk,yogurt"
+G02893,"domestic eggs,root vegetables"
+G02894,light bulbs
+G02895,"beverages,bottled water,newspapers,whole milk"
+G02896,"candy,coffee,fruit/vegetable juice,pip fruit,rolls/buns,tropical fruit"
+G02897,"domestic eggs,sliced cheese,tropical fruit,zwieback"
+G02898,"pastry,soda"
+G02899,"canned beer,male cosmetics,newspapers,pastry"
+G02900,"bottled water,rolls/buns,whole milk"
+G02901,"chicken,grapes,mayonnaise,whipped/sour cream,whole milk"
+G02902,"beef,butter,frankfurter"
+G02903,"UHT-milk,brown bread,cream cheese,dessert,frozen vegetables,other vegetables,pastry,rolls/buns,sausage,specialty bar,yogurt"
+G02904,"long life bakery product,potted plants"
+G02905,"bottled beer,brown bread,butter,ice cream,rum"
+G02906,"bottled water,chicken,chocolate,newspapers,pastry,red/blush wine,rolls/buns,tropical fruit"
+G02907,"frankfurter,pastry,soda"
+G02908,"brown bread,butter,newspapers,pastry,soda,sweet spreads,whole milk"
+G02909,"chicken,citrus fruit,onions,other vegetables,pet care,potted plants,yogurt"
+G02910,"beef,canned vegetables,cat food,citrus fruit,margarine,other vegetables,pip fruit,root vegetables,shopping bags,whipped/sour cream"
+G02911,"bottled beer,dog food,fruit/vegetable juice,napkins,roll products,soda"
+G02912,"pickled vegetables,whole milk"
+G02913,"beef,brown bread,citrus fruit,hygiene articles,long life bakery product,margarine,napkins,potted plants,sausage,soda,yogurt"
+G02914,"frozen vegetables,napkins,newspapers,potted plants,yogurt"
+G02915,"bottled water,ham,napkins,sliced cheese,whole milk"
+G02916,"bottled beer,root vegetables,sausage,skin care"
+G02917,"bottled beer,shopping bags"
+G02918,"ham,pastry,specialty bar,tropical fruit,waffles,white bread"
+G02919,"UHT-milk,bottled beer,bottled water,citrus fruit,fruit/vegetable juice,instant coffee,newspapers,onions,salty snack,soda,specialty fat,tropical fruit"
+G02920,canned beer
+G02921,"bottled water,rolls/buns,specialty chocolate"
+G02922,"butter,detergent,pastry,semi-finished bread,white wine"
+G02923,"baking powder,canned fish,cream cheese,long life bakery product,mayonnaise,ready soups,rolls/buns,tropical fruit,white bread"
+G02924,"beverages,dessert"
+G02925,"domestic eggs,pastry,rolls/buns,tropical fruit"
+G02926,"bottled beer,bottled water"
+G02927,soda
+G02928,"brown bread,potted plants,rolls/buns,sausage,whole milk,yogurt"
+G02929,"coffee,curd,long life bakery product,pudding powder,whipped/sour cream"
+G02930,"bottled beer,citrus fruit,frozen vegetables,hygiene articles,margarine,other vegetables,sausage,whipped/sour cream"
+G02931,"UHT-milk,fruit/vegetable juice,ice cream,napkins,pork,sliced cheese,soda,whole milk,yogurt"
+G02932,"UHT-milk,bottled water,canned beer,chicken,citrus fruit,domestic eggs,female sanitary products,hamburger meat,margarine,meat,onions,other vegetables,pork,rolls/buns,shopping bags,spread cheese,yogurt"
+G02933,rolls/buns
+G02934,"chicken,dessert,newspapers,other vegetables,pastry,root vegetables,tropical fruit,whole milk,yogurt"
+G02935,specialty chocolate
+G02936,"citrus fruit,cookware,soda,whipped/sour cream,yogurt"
+G02937,"newspapers,whole milk"
+G02938,"ice cream,rolls/buns,semi-finished bread,soda,whipped/sour cream"
+G02939,"brown bread,butter,curd,long life bakery product,misc. beverages,processed cheese,rolls/buns,whole milk"
+G02940,yogurt
+G02941,"bottled beer,frankfurter"
+G02942,canned beer
+G02943,"detergent,long life bakery product,other vegetables,sweet spreads"
+G02944,newspapers
+G02945,"canned beer,chewing gum,flower (seeds),grapes,ice cream,pastry,salty snack,seasonal products,shopping bags,soda"
+G02946,"beverages,specialty bar"
+G02947,"Instant food products,hamburger meat,mayonnaise,pastry,whole milk"
+G02948,yogurt
+G02949,fruit/vegetable juice
+G02950,shopping bags
+G02951,pastry
+G02952,"citrus fruit,cling film/bags,margarine,rolls/buns,whipped/sour cream,whole milk"
+G02953,"canned beer,margarine,salt"
+G02954,"bottled water,brown bread,citrus fruit,rolls/buns,tropical fruit,whole milk"
+G02955,"bottled water,butter milk,cream cheese"
+G02956,"berries,bottled water,chocolate,citrus fruit,fruit/vegetable juice,shopping bags,soda,specialty bar,yogurt"
+G02957,canned beer
+G02958,"domestic eggs,pip fruit,whole milk"
+G02959,"other vegetables,pickled vegetables,tropical fruit"
+G02960,"candy,misc. beverages,specialty chocolate"
+G02961,whole milk
+G02962,bottled beer
+G02963,"beef,bottled water,brown bread,cat food,chicken,margarine,root vegetables,soda"
+G02964,"bottled beer,coffee,frankfurter,ham,long life bakery product,other vegetables,potato products,processed cheese,rolls/buns,white bread"
+G02965,"butter,curd,rolls/buns,whipped/sour cream,whole milk,yogurt"
+G02966,"bottled water,frozen potato products,fruit/vegetable juice,pasta,pip fruit,root vegetables,sausage,whole milk,yogurt"
+G02967,soda
+G02968,"UHT-milk,berries,butter milk,chicken,dessert,domestic eggs,hamburger meat,other vegetables,pip fruit,salty snack,sausage,whole milk"
+G02969,"cocoa drinks,newspapers,pastry,whole milk"
+G02970,soda
+G02971,"bathroom cleaner,grapes,pastry,pork,rolls/buns,sausage,soda,specialty bar,whole milk"
+G02972,"newspapers,pork,tropical fruit,waffles"
+G02973,rolls/buns
+G02974,chocolate
+G02975,"citrus fruit,hygiene articles,pastry,pip fruit,red/blush wine,rolls/buns,tropical fruit,white wine,whole milk,yogurt"
+G02976,"beverages,curd,pastry,potted plants"
+G02977,"canned fish,pastry,salty snack,waffles"
+G02978,"berries,cream cheese,curd,frozen vegetables,fruit/vegetable juice,napkins,sausage,shopping bags,tea,whipped/sour cream,yogurt"
+G02979,"butter,cream cheese,frozen fish,root vegetables,shopping bags,whole milk,yogurt"
+G02980,"canned fish,cat food,condensed milk,dessert,frozen vegetables,hard cheese,ice cream,nut snack,other vegetables,pickled vegetables,pork,root vegetables,salty snack,seasonal products,specialty cheese,waffles"
+G02981,"bottled beer,potted plants"
+G02982,fruit/vegetable juice
+G02983,canned beer
+G02984,"cocoa drinks,shopping bags,whole milk"
+G02985,"berries,dessert,rolls/buns,soda,white wine"
+G02986,"butter milk,kitchen towels,onions,other vegetables,pickled vegetables,tropical fruit,whole milk"
+G02987,"bottled water,coffee,cream cheese"
+G02988,pip fruit
+G02989,sugar
+G02990,"newspapers,pip fruit,whole milk"
+G02991,"berries,cake bar,chocolate,curd,flour,margarine,mayonnaise,other vegetables,rolls/buns,sausage,sugar,tropical fruit,whole milk"
+G02992,brown bread
+G02993,"berries,bottled water,cream cheese,rolls/buns,root vegetables,soda,tropical fruit,whole milk,yogurt"
+G02994,"rolls/buns,sausage,shopping bags"
+G02995,bottled beer
+G02996,"beverages,cling film/bags,coffee,frozen vegetables,fruit/vegetable juice,soda"
+G02997,"Instant food products,hamburger meat,semi-finished bread"
+G02998,"Instant food products,rolls/buns"
+G02999,"pork,whole milk"
+G03000,coffee

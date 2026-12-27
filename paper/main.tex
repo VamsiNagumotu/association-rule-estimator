@@ -1,0 +1,140 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\begin{document}
+
+\title{Scalable Association-Rule Mining Estimator with Apriori Baseline}
+
+\author{\IEEEauthorblockN{Nagumotu Vamsi Krishna}
+\IEEEauthorblockA{\textit{Department of Computer Science and Engineering} \\
+\textit{KL University}\\
+2300030922@kluniversity.in}
+}
+
+\maketitle
+
+\begin{abstract}
+Association rule mining (ARM) relies heavily on selecting an appropriate minimum support threshold, yet traditional tools execute mining algorithms first and report computational cost only after completion. This paper presents \textit{AprioriSense}, a full-stack cost-estimation platform introducing a strictly pre-execution machine-learning prediction stage before invoking the Apriori algorithm: Dataset Characterization $\rightarrow$ ML Cost Estimation $\rightarrow$ Apriori Execution $\rightarrow$ Estimated vs.\ Actual Validation. Five regression models (Linear Regression, Decision Tree, Random Forest, Gradient Boosting, and RBF SVR) wrapped with $\ln(1+y)$ target transforms predict execution time, peak Python heap memory, candidate itemsets, and frequent itemsets using seven statistical and threshold features. Across 33 datasets (15 real-world and 18 synthetic; 180 configurations; 3 repeats each) spanning $N \in [100, 9835]$, $M \in [12, 169]$, and density $d \in [0.0261, 0.3481]$, strict 5-fold family-level GroupKFold evaluation shows Gradient Boosting achieves the best overall generalization across all targets: runtime $R^2 = 0.5364$ (MedAPE $= 16.52\%$), peak memory $R^2 = 0.6029$ (MedAPE $= 34.08\%$), candidate itemsets $R^2 = 0.8258$ (MedAPE $= 22.82\%$), and frequent itemsets $R^2 = 0.7159$ (MedAPE $= 20.11\%$). Under zero-shot Leave-One-Real-Family-Out testing, Gradient Boosting achieves runtime $R^2 = 0.827$ (MedAPE $= 13.3\%$) on Groceries ($N=9835$) and $R^2 = 0.955$ (MedAPE $= 9.9\%$) on Market Basket Optimisation ($N=7501$). Furthermore, head-to-head benchmarking in \texttt{mlxtend 0.25.0} reveals that vectorized NumPy Apriori outperformed recursive-tree FP-Growth across 100\% of tested configurations (overall median 22.26~ms vs.\ 108.82~ms).
+\end{abstract}
+
+\begin{IEEEkeywords}
+Association Rule Mining, Apriori Algorithm, FP-Growth, Cost Estimation, Machine Learning Regression, Market Basket Analysis.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Association rule mining (ARM) discovers co-occurrence rules $X \Rightarrow Y$ inside transactional databases \cite{agrawal1993}. While Apriori \cite{agrawal1994} remains a foundational baseline due to its anti-monotone pruning property, its computational cost rises sharply as minimum support $\sigma_{\min}$ drops on dense or wide datasets. Analysts typically discover timeouts or memory spikes only \textit{after} launching the algorithm.
+
+We present \textit{AprioriSense}, a full-stack research system that inserts a dedicated, strictly pre-execution ML estimation stage before Apriori runs. Key contributions include: (1) a multi-service React, Spring Boot, FastAPI, and MySQL architecture isolating ML inference from Apriori execution; (2) leakage-free 5-fold family-level GroupKFold and Leave-One-Real-Family-Out (LORO) evaluation of five regressors across four cost targets; (3) exact prefix-join candidate counting paired with genuine 3-repeat \texttt{perf\_counter} and \texttt{tracemalloc} measurements; and (4) an empirical comparison of \texttt{mlxtend} Apriori versus FP-Growth \cite{han2000}.
+
+\section{Related Work}
+Agrawal and Srikant \cite{agrawal1994} proposed level-wise candidate generation and pruning in Apriori. Han et al.\ \cite{han2000} eliminated candidate generation via FP-tree compression in FP-Growth. Luo \cite{luo2017} motivated pre-execution cost estimators and progress indicators for long-running machine-learning and data-mining jobs including Apriori. Our estimator applies tabular regression models---Random Forests \cite{breiman2001}, Gradient Boosting \cite{friedman2001}, and SVR \cite{smola2004}---via \texttt{scikit-learn} \cite{pedregosa2011} and \texttt{mlxtend} \cite{raschka2018}, evaluated on public retail benchmarks including Groceries \cite{hahsler2005} and Online Retail \cite{chen2012}.
+
+\section{Methodology}
+\subsection{Feature Representation \& Density}
+For a transactional database $D = \{T_1, \dots, T_N\}$ over $M$ unique items, transaction density is
+\begin{equation}
+d = \frac{\sum_{i=1}^{N} |T_i|}{N \times M}.
+\end{equation}
+Each run is represented by the 7-feature vector $\mathbf{x} = [N, M, \bar{L}, L_{\max}, d, \sigma_{\min}, c_{\min}]$. Targets are strongly right-skewed and non-negative, so each regressor applies $z = \ln(1+y)$ during fitting and $\hat{y} = \max(0, e^{\hat{z}} - 1)$ at inference; all reported metrics are computed on original unscaled units.
+
+\subsection{Zero-Safe Error \& Exact Candidate Counting}
+Percentage error handles zero actuals safely as $\mathrm{Error}(\%) = |y - \hat{y}| / |y| \times 100$ when $|y| > 0$, $0$ if $y=\hat{y}=0$, and N/A otherwise. Following \cite{agrawal1994}, exact Apriori candidate counts $C = \sum_k |C_k|$ are derived from discovered frequent itemsets $F$ via prefix joining and $k$-subset pruning.
+
+\section{Experimental Setup}
+All benchmarks ran on a 4-core \texttt{x86\_64} Linux host (15.64~GB RAM, Python 3.12.16, \texttt{mlxtend 0.25.0}, \texttt{scikit-learn 1.10.0}, \texttt{pandas 3.1.2}, \texttt{numpy 2.5.5}). We evaluated 33 datasets across 26 independent source families (180 configurations, 3 repeats each after garbage collection): 15 real-world CSVs (Groceries \cite{hahsler2005}, Market Basket Optimisation, Classic Supermarket, UCI Online Retail \cite{chen2012} France/Germany/EIRE/UK, and UCI Mushroom) plus 18 synthetic datasets. Validation used strict 5-fold family-level GroupKFold so subsamples of the same source dataset never cross train/test splits.
+
+\section{Results and Discussion}
+\begin{table}[t]
+\caption{5-Fold Family-Level GroupKFold Results (180 Configs)}
+\centering
+\scriptsize
+\begin{tabular}{llrrr}
+\toprule
+Target & Model & $R^2$ & MAE & MedAPE \\
+\midrule
+Runtime (ms) & Linear Reg. & 0.0761 & 14.56 & 30.29\% \\
+ & Decision Tree & 0.4613 & 11.27 & 25.80\% \\
+ & Random Forest & 0.4998 & 8.90 & 18.30\% \\
+ & \textbf{Gradient Boosting} & \textbf{0.5364} & \textbf{8.24} & \textbf{16.52\%} \\
+ & SVR (RBF) & 0.3356 & 10.88 & 20.94\% \\
+\midrule
+Memory (MB) & Linear Reg. & 0.2077 & 3.60 & 90.17\% \\
+ & Decision Tree & 0.5220 & 2.34 & 43.85\% \\
+ & Random Forest & 0.5148 & 2.26 & 40.00\% \\
+ & \textbf{Gradient Boosting} & \textbf{0.6029} & \textbf{1.95} & \textbf{34.08\%} \\
+ & SVR (RBF) & 0.2191 & 3.13 & 54.38\% \\
+\midrule
+Candidates & Linear Reg. & 0.1565 & 409.39 & 37.78\% \\
+ & Decision Tree & 0.2704 & 395.05 & 31.28\% \\
+ & Random Forest & 0.6394 & 256.46 & \textbf{22.20\%} \\
+ & \textbf{Gradient Boosting} & \textbf{0.8258} & \textbf{216.94} & 22.82\% \\
+ & SVR (RBF) & 0.2968 & 357.97 & 26.54\% \\
+\midrule
+Frequent & Linear Reg. & 0.1797 & 29.83 & 42.26\% \\
+ & Decision Tree & 0.3086 & 27.93 & 32.68\% \\
+ & Random Forest & 0.6916 & 17.27 & 24.35\% \\
+ & \textbf{Gradient Boosting} & \textbf{0.7159} & \textbf{16.70} & \textbf{20.11\%} \\
+ & SVR (RBF) & 0.5316 & 21.60 & 28.27\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centerline{\includegraphics[width=\columnwidth]{figures/fig1_model_comparison_r2.png}}
+\caption{Model generalization ($R^2$) across all four computational cost targets under family-level 5-fold GroupKFold.}
+\end{figure}
+
+Table~I and Fig.~1 show Gradient Boosting achieving the highest $R^2$ across all four targets. Under Leave-One-Real-Family-Out testing, Gradient Boosting generalized well to sparse retail baskets: Groceries ($R^2=0.827$, MedAPE $=13.3\%$), Market Basket ($R^2=0.955$, MedAPE $=9.9\%$), and Online Retail France ($R^2=0.955$, MedAPE $=12.3\%$). Structurally distinct dense categorical data (UCI Mushroom, runtime $R^2=-1.865$) remained challenging using global summary features alone.
+
+\begin{figure}[t]
+\centerline{\includegraphics[width=\columnwidth]{figures/fig2_predicted_vs_actual.png}}
+\caption{Out-of-fold log-log predicted vs.\ actual cost targets for Gradient Boosting.}
+\end{figure}
+
+\begin{figure}[t]
+\centerline{\includegraphics[width=\columnwidth]{figures/fig4_feature_importance.png}}
+\caption{Normalized feature importance across all four cost targets (Gradient Boosting).}
+\end{figure}
+
+Feature importance (Fig.~3) confirms minimum support $\sigma_{\min}$ dominates every target (65.0\%--84.7\%), followed by transaction density for runtime (20.9\%) and frequent itemsets (14.6\%), and transaction count $N$ for peak memory (13.2\%). Minimum confidence contributes $<1\%$.
+
+\begin{figure}[t]
+\centerline{\includegraphics[width=\columnwidth]{figures/fig3_apriori_vs_fpgrowth.png}}
+\caption{Apriori vs.\ FP-Growth median runtime (3 repeats $\pm$ std) on real retail datasets in \texttt{mlxtend 0.25.0}.}
+\end{figure}
+
+Surprisingly, in \texttt{mlxtend 0.25.0}, Apriori outperformed FP-Growth on 100\% of the 180 configurations (overall median 22.26~ms vs.\ 108.82~ms; real-only median 20.08~ms vs.\ 167.90~ms), reflecting vectorized NumPy matrix operations in Apriori versus recursive Python FP-tree object overhead at medium scale (Fig.~4).
+
+\begin{figure}[t]
+\centerline{\includegraphics[width=\columnwidth]{figures/fig5_scaling_vs_n.png}}
+\caption{Empirical Apriori runtime scaling across controlled subsamples of real Groceries and Market Basket datasets.}
+\end{figure}
+
+\section{Limitations \& Future Work}
+Limitations include host-specific hardware calibration, a depth cap of \texttt{max\_len=5}, and distribution shift on dense categorical benchmarks (Mushroom). Future work will add item-frequency entropy features, lightweight micro-benchmark hardware normalization, C-compiled algorithm comparisons, and automatic budget-aware threshold recommendation.
+
+\section{Conclusion}
+\textit{AprioriSense} demonstrates that lightweight statistical dataset characterization coupled with Gradient Boosting regression can reliably estimate Apriori computational costs prior to execution on unseen real-world retail datasets, while exposing implementation-level runtime dynamics between Apriori and FP-Growth.
+
+\begin{thebibliography}{00}
+\bibitem{agrawal1993} R. Agrawal, T. Imielinski, and A. Swami, ``Mining association rules between sets of items in large databases,'' in \textit{Proc. ACM SIGMOD}, 1993, pp. 207--216.
+\bibitem{agrawal1994} R. Agrawal and R. Srikant, ``Fast algorithms for mining association rules,'' in \textit{Proc. VLDB}, 1994, pp. 487--499.
+\bibitem{han2000} J. Han, J. Pei, and Y. Yin, ``Mining frequent patterns without candidate generation,'' in \textit{Proc. ACM SIGMOD}, 2000, pp. 1--12.
+\bibitem{luo2017} G. Luo, ``Toward a progress indicator for machine learning model building and data mining algorithm execution: A position paper,'' \textit{ACM SIGKDD Explor. Newsl.}, vol. 19, no. 2, pp. 13--24, 2017.
+\bibitem{breiman2001} L. Breiman, ``Random forests,'' \textit{Mach. Learn.}, vol. 45, no. 1, pp. 5--32, 2001.
+\bibitem{friedman2001} J. H. Friedman, ``Greedy function approximation: A gradient boosting machine,'' \textit{Ann. Statist.}, vol. 29, no. 5, pp. 1189--1232, 2001.
+\bibitem{smola2004} A. J. Smola and B. Sch\"olkopf, ``A tutorial on support vector regression,'' \textit{Stat. Comput.}, vol. 14, no. 3, pp. 199--222, 2004.
+\bibitem{pedregosa2011} F. Pedregosa et al., ``Scikit-learn: Machine learning in Python,'' \textit{J. Mach. Learn. Res.}, vol. 12, pp. 2825--2830, 2011.
+\bibitem{raschka2018} S. Raschka, ``MLxtend: Providing machine learning and data science utilities and extensions to Python's scientific computing stack,'' \textit{J. Open Source Softw.}, vol. 3, no. 24, 2018.
+\bibitem{hahsler2005} M. Hahsler, B. Gr\"un, and K. Hornik, ``arules --- A computational environment for mining association rules and frequent item sets,'' \textit{J. Stat. Softw.}, vol. 14, no. 15, pp. 1--25, 2005.
+\bibitem{chen2012} D. Chen, S. L. Sain, and K. Guo, ``Data mining for the online retail industry: A case study of RFM model-based customer segmentation using data mining,'' \textit{J. Database Mark. Cust. Strategy Manag.}, vol. 19, no. 3, pp. 197--208, 2012.
+\end{thebibliography}
+
+\end{document}

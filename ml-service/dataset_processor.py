@@ -240,9 +240,18 @@ def parse_transactions(file_path: str | Path) -> dict[str, Any]:
 
     # Case 4: Format 2a (Wide item columns: Item1, Item2, ..., one transaction per row)
     if not transactions and len(cols) >= 2:
-        # Ignore a leading ID column if clearly present
+        # Ignore a leading ID or item-count column (e.g., "TransactionID", "Item(s)", "Count") if present
         item_cols = list(cols)
-        if _is_tx_id_column(cols[0], df[cols[0]]) and df[cols[0]].nunique() >= max(1, int(len(df) * 0.9)):
+        first_low = cols[0].strip().lower()
+        looks_like_count = (
+            first_low in {"item(s)", "items_count", "item_count", "count", "num_items", "total_items", "n_items", "qty"}
+            or all(re.match(r"^\d+$", _clean_item(v)) for v in df[cols[0]].head(30) if _clean_item(v))
+        )
+        if looks_like_count and not all(re.match(r"^\d+$", _clean_item(v)) for v in df[cols[1]].head(30) if _clean_item(v)):
+            item_cols = cols[1:]
+            column_mapping["ignored_count_column"] = cols[0]
+            validation_notes.append(f"Ignored numeric count column '{cols[0]}'.")
+        elif _is_tx_id_column(cols[0], df[cols[0]]) and df[cols[0]].nunique() >= max(1, int(len(df) * 0.9)):
             item_cols = cols[1:]
             column_mapping["transaction_id_column"] = cols[0]
         if item_cols:
